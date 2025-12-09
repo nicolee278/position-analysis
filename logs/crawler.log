@@ -1,0 +1,796 @@
+2025-12-07 22:27:30,367 - __main__ - INFO - Starting crawler test...
+2025-12-07 22:27:30,546 - src.data_collection.zhihu_crawler - ERROR - Request failed: 403 Client Error: Forbidden for url: https://www.zhihu.com/api/v4/questions/535699706/answers?include=data%5B*%5D.is_normal%2Cadmin_closed_comment%2Creward_info%2Cis_collapsed%2Cannotation_action%2Cannotation_detail%2Ccollapse_reason%2Cis_sticky%2Ccollapsed_by%2Csuggest_edit%2Ccomment_count%2Ccan_comment%2Ccontent%2Ceditable_content%2Cvoteup_count%2Creshipment_settings%2Ccomment_permission%2Ccreated_time%2Cupdated_time%2Creview_info%2Crelevant_info%2Cquestion%2Cexcerpt%2Cis_labeled%2Cpaid_info%2Cpaid_info_content%2Crelationship.is_authorized%2Cis_author%2Cvoting%2Cis_thanked%2Cis_nothelp%2Cis_recognized%3Bdata%5B*%5D.mark_infos%5B*%5D.url%3Bdata%5B*%5D.author.follower_count%2Cbadge%5B*%5D.topics&limit=20&offset=0&platform=desktop&sort_by=default
+2025-12-07 22:27:30,547 - src.data_collection.zhihu_crawler - INFO - Retrying in 4 seconds...
+2025-12-07 22:27:34,626 - src.data_collection.zhihu_crawler - ERROR - Request failed: 403 Client Error: Forbidden for url: https://www.zhihu.com/api/v4/questions/535699706/answers?include=data%5B*%5D.is_normal%2Cadmin_closed_comment%2Creward_info%2Cis_collapsed%2Cannotation_action%2Cannotation_detail%2Ccollapse_reason%2Cis_sticky%2Ccollapsed_by%2Csuggest_edit%2Ccomment_count%2Ccan_comment%2Ccontent%2Ceditable_content%2Cvoteup_count%2Creshipment_settings%2Ccomment_permission%2Ccreated_time%2Cupdated_time%2Creview_info%2Crelevant_info%2Cquestion%2Cexcerpt%2Cis_labeled%2Cpaid_info%2Cpaid_info_content%2Crelationship.is_authorized%2Cis_author%2Cvoting%2Cis_thanked%2Cis_nothelp%2Cis_recognized%3Bdata%5B*%5D.mark_infos%5B*%5D.url%3Bdata%5B*%5D.author.follower_count%2Cbadge%5B*%5D.topics&limit=20&offset=0&platform=desktop&sort_by=default
+2025-12-07 22:27:34,626 - src.data_collection.zhihu_crawler - INFO - Retrying in 4 seconds...
+2025-12-07 22:27:38,800 - src.data_collection.zhihu_crawler - ERROR - Request failed: 403 Client Error: Forbidden for url: https://www.zhihu.com/api/v4/questions/535699706/answers?include=data%5B*%5D.is_normal%2Cadmin_closed_comment%2Creward_info%2Cis_collapsed%2Cannotation_action%2Cannotation_detail%2Ccollapse_reason%2Cis_sticky%2Ccollapsed_by%2Csuggest_edit%2Ccomment_count%2Ccan_comment%2Ccontent%2Ceditable_content%2Cvoteup_count%2Creshipment_settings%2Ccomment_permission%2Ccreated_time%2Cupdated_time%2Creview_info%2Crelevant_info%2Cquestion%2Cexcerpt%2Cis_labeled%2Cpaid_info%2Cpaid_info_content%2Crelationship.is_authorized%2Cis_author%2Cvoting%2Cis_thanked%2Cis_nothelp%2Cis_recognized%3Bdata%5B*%5D.mark_infos%5B*%5D.url%3Bdata%5B*%5D.author.follower_count%2Cbadge%5B*%5D.topics&limit=20&offset=0&platform=desktop&sort_by=default
+2025-12-07 22:27:38,801 - src.data_collection.zhihu_crawler - ERROR - Max retries reached. Exiting...
+2025-12-07 22:27:38,801 - __main__ - ERROR - No comments were crawled.
+2025-12-07 22:27:38,804 - __main__ - ERROR - Crawler test failed!
+2025-12-07 22:48:21,408 - __main__ - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-07 22:48:21,644 - __main__ - INFO - ≥…π¶¥¥Ω®À˘”– ˝æ›ø‚±Ì
+2025-12-07 22:48:21,645 - __main__ - ERROR - ªÒ»° ˝æ›ø‚Õ≥º∆ ß∞‹: Class <class '__main__.InteractionData'> does not have a mapped column named 'anon_source_user_id'
+2025-12-07 22:48:21,646 - __main__ - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-07 22:51:06,074 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-07 22:51:06,080 - __main__ - ERROR - ”√ªß¡¢≥°ºÏ≤‚≤‚ ‘ ß∞‹: Textual SQL expression 'SELECT anon_user_id FROM ...' should be explicitly declared as text('SELECT anon_user_id FROM ...')
+2025-12-07 22:52:08,802 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-07 22:52:08,803 - __main__ - ERROR - ”√ªß¡¢≥°ºÏ≤‚≤‚ ‘ ß∞‹: 'str' object is not callable
+2025-12-07 22:52:08,804 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-07 22:54:20,149 - __main__ - INFO - ≥…π¶ππΩ®◊‹ÃÂÕ¯¬Á£∫8∏ˆΩ⁄µ„£¨10Ãı±ﬂ
+2025-12-07 22:54:20,167 - __main__ - INFO - ≥…π¶ππΩ®ªÿ∏¥Õ¯¬Á£∫8∏ˆΩ⁄µ„£¨8Ãı±ﬂ
+2025-12-07 22:54:20,168 - __main__ - INFO - ≥…π¶ππΩ®◊™∑¢Õ¯¬Á£∫4∏ˆΩ⁄µ„£¨2Ãı±ﬂ
+2025-12-07 22:54:20,170 - __main__ - INFO - ÕÍ≥…totalÕ¯¬ÁµƒΩ⁄µ„Ãÿ’˜º∆À„
+2025-12-07 22:54:20,175 - __main__ - INFO - ÕÍ≥…replyÕ¯¬ÁµƒΩ⁄µ„Ãÿ’˜º∆À„
+2025-12-07 22:54:20,176 - __main__ - INFO - ÕÍ≥…forwardÕ¯¬ÁµƒΩ⁄µ„Ãÿ’˜º∆À„
+2025-12-07 22:54:20,177 - __main__ - INFO - totalÕ¯¬Á…Á«¯ºÏ≤‚ÕÍ≥…£∫3∏ˆ…Á«¯£¨ƒ£øÈ∂»=0.2812
+2025-12-07 22:54:20,178 - __main__ - INFO - replyÕ¯¬Á…Á«¯ºÏ≤‚ÕÍ≥…£∫3∏ˆ…Á«¯£¨ƒ£øÈ∂»=0.2812
+2025-12-07 22:54:20,179 - __main__ - INFO - forwardÕ¯¬Á…Á«¯ºÏ≤‚ÕÍ≥…£∫2∏ˆ…Á«¯£¨ƒ£øÈ∂»=0.5000
+2025-12-07 22:54:20,186 - __main__ - INFO - totalÕ¯¬Áº´ªØ÷∏±Íº∆À„ÕÍ≥…£∫Assortativity=0.2381, E-I Index=0.0000
+2025-12-07 22:54:20,187 - __main__ - INFO - replyÕ¯¬Áº´ªØ÷∏±Íº∆À„ÕÍ≥…£∫Assortativity=0.2381, E-I Index=0.0000
+2025-12-07 22:54:20,188 - __main__ - INFO - forwardÕ¯¬Áº´ªØ÷∏±Íº∆À„ÕÍ≥…£∫Assortativity=1.0000, E-I Index=-1.0000
+2025-12-07 23:06:49,351 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-07 23:06:49,488 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-07 23:06:49,488 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-07 23:06:49,552 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-07 23:06:54,002 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-07 23:06:54,144 - werkzeug - WARNING -  * Debugger is active!
+2025-12-07 23:06:54,167 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-07 23:09:58,112 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:09:58] "GET /?ide_webview_request_time=1765120198045 HTTP/1.1" 200 -
+2025-12-07 23:09:58,428 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:09:58] "GET /static/js/overview.js HTTP/1.1" 200 -
+2025-12-07 23:09:58,428 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:09:58] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-12-07 23:09:59,684 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:09:59] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-12-07 23:09:59,733 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-07 23:09:59,736 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-07 23:09:59,736 - __main__ - ERROR - ªÒ»°Õ≥º∆ ˝æ› ß∞‹£∫Textual SQL expression 'SELECT COUNT(*) FROM user...' should be explicitly declared as text('SELECT COUNT(*) FROM user...')
+2025-12-07 23:09:59,737 - __main__ - ERROR - ªÒ»°”√ªß¡–±Ì ß∞‹£∫Textual SQL expression 'SELECT ui.anon_user_id, u...' should be explicitly declared as text('SELECT ui.anon_user_id, u...')
+2025-12-07 23:09:59,738 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-07 23:09:59,739 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-07 23:09:59,741 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:09:59] "[35m[1mGET /api/stats HTTP/1.1[0m" 500 -
+2025-12-07 23:09:59,742 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:09:59] "[35m[1mGET /api/users?page=1&per_page=20&stance= HTTP/1.1[0m" 500 -
+2025-12-07 23:10:23,066 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:10:23] "GET /network HTTP/1.1" 200 -
+2025-12-07 23:10:23,102 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:10:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-07 23:10:23,105 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:10:23] "GET /static/js/network.js HTTP/1.1" 200 -
+2025-12-07 23:10:40,941 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:10:40] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-12-07 23:10:44,525 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:10:44] "GET /polarization HTTP/1.1" 200 -
+2025-12-07 23:10:44,550 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:10:44] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-07 23:10:44,554 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:10:44] "GET /static/js/polarization.js HTTP/1.1" 200 -
+2025-12-07 23:10:56,423 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:10:56] "[33mGET /api/polarization_metrics?network_type=overall&time_range=all HTTP/1.1[0m" 404 -
+2025-12-07 23:11:19,701 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:11:19] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-12-07 23:20:49,893 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-07 23:20:50,075 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-07 23:20:50,076 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-07 23:20:50,133 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-07 23:20:51,980 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-07 23:20:51,999 - werkzeug - WARNING -  * Debugger is active!
+2025-12-07 23:20:52,018 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-07 23:25:32,078 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-07 23:25:32,190 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-07 23:25:32,190 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-07 23:25:32,225 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-07 23:25:33,820 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-07 23:25:33,840 - werkzeug - WARNING -  * Debugger is active!
+2025-12-07 23:25:33,846 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-07 23:25:57,396 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:25:57] "GET / HTTP/1.1" 200 -
+2025-12-07 23:25:58,081 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:25:58] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-12-07 23:25:58,143 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:25:58] "GET /static/js/overview.js HTTP/1.1" 200 -
+2025-12-07 23:25:59,189 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:25:59] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-07 23:25:59,309 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-07 23:25:59,315 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-07 23:25:59,316 - __main__ - ERROR - ªÒ»°Õ≥º∆ ˝æ› ß∞‹£∫Textual SQL expression 'SELECT COUNT(*) FROM user...' should be explicitly declared as text('SELECT COUNT(*) FROM user...')
+2025-12-07 23:25:59,317 - __main__ - ERROR - ªÒ»°”√ªß¡–±Ì ß∞‹£∫Textual SQL expression 'SELECT ui.anon_user_id, u...' should be explicitly declared as text('SELECT ui.anon_user_id, u...')
+2025-12-07 23:25:59,319 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-07 23:25:59,321 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-07 23:25:59,324 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:25:59] "[35m[1mGET /api/stats HTTP/1.1[0m" 500 -
+2025-12-07 23:25:59,327 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:25:59] "[35m[1mGET /api/users?page=1&per_page=20&stance= HTTP/1.1[0m" 500 -
+2025-12-07 23:26:05,490 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:05] "GET /network HTTP/1.1" 200 -
+2025-12-07 23:26:05,603 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-07 23:26:05,770 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:05] "GET /static/js/network.js HTTP/1.1" 200 -
+2025-12-07 23:26:15,248 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:15] "GET /polarization HTTP/1.1" 200 -
+2025-12-07 23:26:15,412 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:15] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-07 23:26:15,424 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:15] "GET /static/js/polarization.js HTTP/1.1" 200 -
+2025-12-07 23:26:19,816 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:19] "[33mGET /api/polarization_metrics?network_type=overall&time_range=all HTTP/1.1[0m" 404 -
+2025-12-07 23:26:22,820 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:22] "GET /overview HTTP/1.1" 200 -
+2025-12-07 23:26:22,892 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-07 23:26:22,901 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:22] "[36mGET /static/js/overview.js HTTP/1.1[0m" 304 -
+2025-12-07 23:26:23,029 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-07 23:26:23,031 - __main__ - ERROR - ªÒ»°Õ≥º∆ ˝æ› ß∞‹£∫Textual SQL expression 'SELECT COUNT(*) FROM user...' should be explicitly declared as text('SELECT COUNT(*) FROM user...')
+2025-12-07 23:26:23,033 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-07 23:26:23,034 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-07 23:26:23,035 - __main__ - ERROR - ªÒ»°”√ªß¡–±Ì ß∞‹£∫Textual SQL expression 'SELECT ui.anon_user_id, u...' should be explicitly declared as text('SELECT ui.anon_user_id, u...')
+2025-12-07 23:26:23,037 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:23] "[35m[1mGET /api/stats HTTP/1.1[0m" 500 -
+2025-12-07 23:26:23,039 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-07 23:26:23,041 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:23] "[35m[1mGET /api/users?page=1&per_page=20&stance= HTTP/1.1[0m" 500 -
+2025-12-07 23:26:23,832 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:23] "GET / HTTP/1.1" 200 -
+2025-12-07 23:26:23,934 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-07 23:26:23,962 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:23] "[36mGET /static/js/overview.js HTTP/1.1[0m" 304 -
+2025-12-07 23:26:24,073 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-07 23:26:24,074 - __main__ - ERROR - ªÒ»°Õ≥º∆ ˝æ› ß∞‹£∫Textual SQL expression 'SELECT COUNT(*) FROM user...' should be explicitly declared as text('SELECT COUNT(*) FROM user...')
+2025-12-07 23:26:24,076 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-07 23:26:24,077 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:24] "[35m[1mGET /api/stats HTTP/1.1[0m" 500 -
+2025-12-07 23:26:24,082 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-07 23:26:24,083 - __main__ - ERROR - ªÒ»°”√ªß¡–±Ì ß∞‹£∫Textual SQL expression 'SELECT ui.anon_user_id, u...' should be explicitly declared as text('SELECT ui.anon_user_id, u...')
+2025-12-07 23:26:24,086 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-07 23:26:24,091 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:24] "[35m[1mGET /api/users?page=1&per_page=20&stance= HTTP/1.1[0m" 500 -
+2025-12-07 23:26:51,275 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:51] "GET / HTTP/1.1" 200 -
+2025-12-07 23:26:51,393 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:51] "GET /static/js/overview.js HTTP/1.1" 200 -
+2025-12-07 23:26:51,397 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:51] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-12-07 23:26:52,874 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-07 23:26:52,877 - __main__ - ERROR - ªÒ»°Õ≥º∆ ˝æ› ß∞‹£∫Textual SQL expression 'SELECT COUNT(*) FROM user...' should be explicitly declared as text('SELECT COUNT(*) FROM user...')
+2025-12-07 23:26:52,881 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-07 23:26:52,882 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-07 23:26:52,884 - __main__ - ERROR - ªÒ»°”√ªß¡–±Ì ß∞‹£∫Textual SQL expression 'SELECT ui.anon_user_id, u...' should be explicitly declared as text('SELECT ui.anon_user_id, u...')
+2025-12-07 23:26:52,886 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:52] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-07 23:26:52,887 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:52] "[35m[1mGET /api/stats HTTP/1.1[0m" 500 -
+2025-12-07 23:26:52,890 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-07 23:26:52,894 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:52] "[35m[1mGET /api/users?page=1&per_page=20&stance= HTTP/1.1[0m" 500 -
+2025-12-07 23:26:57,643 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:57] "GET /network HTTP/1.1" 200 -
+2025-12-07 23:26:57,676 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:57] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-07 23:26:57,680 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:26:57] "GET /static/js/network.js HTTP/1.1" 200 -
+2025-12-07 23:27:06,260 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:06] "GET /polarization HTTP/1.1" 200 -
+2025-12-07 23:27:06,299 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:06] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-07 23:27:06,299 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:06] "GET /static/js/polarization.js HTTP/1.1" 200 -
+2025-12-07 23:27:08,257 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:08] "[33mGET /api/polarization_metrics?network_type=overall&time_range=all HTTP/1.1[0m" 404 -
+2025-12-07 23:27:15,657 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:15] "GET /overview HTTP/1.1" 200 -
+2025-12-07 23:27:15,704 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:15] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-07 23:27:15,708 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:15] "[36mGET /static/js/overview.js HTTP/1.1[0m" 304 -
+2025-12-07 23:27:16,070 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-07 23:27:16,074 - __main__ - ERROR - ªÒ»°Õ≥º∆ ˝æ› ß∞‹£∫Textual SQL expression 'SELECT COUNT(*) FROM user...' should be explicitly declared as text('SELECT COUNT(*) FROM user...')
+2025-12-07 23:27:16,078 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-07 23:27:16,081 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-07 23:27:16,083 - __main__ - ERROR - ªÒ»°”√ªß¡–±Ì ß∞‹£∫Textual SQL expression 'SELECT ui.anon_user_id, u...' should be explicitly declared as text('SELECT ui.anon_user_id, u...')
+2025-12-07 23:27:16,088 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:16] "[35m[1mGET /api/stats HTTP/1.1[0m" 500 -
+2025-12-07 23:27:16,089 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-07 23:27:16,094 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:16] "[35m[1mGET /api/users?page=1&per_page=20&stance= HTTP/1.1[0m" 500 -
+2025-12-07 23:27:41,137 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:41] "GET /network HTTP/1.1" 200 -
+2025-12-07 23:27:41,165 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:41] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-07 23:27:41,167 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:41] "[36mGET /static/js/network.js HTTP/1.1[0m" 304 -
+2025-12-07 23:27:42,973 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:42] "GET /polarization HTTP/1.1" 200 -
+2025-12-07 23:27:43,013 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:43] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-07 23:27:43,025 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:43] "[36mGET /static/js/polarization.js HTTP/1.1[0m" 304 -
+2025-12-07 23:27:43,139 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:43] "[33mGET /api/polarization_metrics?network_type=overall&time_range=all HTTP/1.1[0m" 404 -
+2025-12-07 23:27:50,373 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:50] "GET /overview HTTP/1.1" 200 -
+2025-12-07 23:27:50,423 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-07 23:27:50,426 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:50] "[36mGET /static/js/overview.js HTTP/1.1[0m" 304 -
+2025-12-07 23:27:50,692 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-07 23:27:50,694 - __main__ - ERROR - ªÒ»°Õ≥º∆ ˝æ› ß∞‹£∫Textual SQL expression 'SELECT COUNT(*) FROM user...' should be explicitly declared as text('SELECT COUNT(*) FROM user...')
+2025-12-07 23:27:50,700 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-07 23:27:50,702 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-07 23:27:50,702 - __main__ - ERROR - ªÒ»°”√ªß¡–±Ì ß∞‹£∫Textual SQL expression 'SELECT ui.anon_user_id, u...' should be explicitly declared as text('SELECT ui.anon_user_id, u...')
+2025-12-07 23:27:50,705 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:50] "[35m[1mGET /api/stats HTTP/1.1[0m" 500 -
+2025-12-07 23:27:50,707 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-07 23:27:50,709 - werkzeug - INFO - 127.0.0.1 - - [07/Dec/2025 23:27:50] "[35m[1mGET /api/users?page=1&per_page=20&stance= HTTP/1.1[0m" 500 -
+2025-12-09 09:38:20,984 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 09:38:21,066 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-09 09:38:21,067 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-09 09:38:21,096 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 09:38:22,602 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 09:38:22,622 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 09:38:22,626 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 09:38:58,653 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:38:58] "GET / HTTP/1.1" 200 -
+2025-12-09 09:38:59,416 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:38:59] "GET /static/js/overview.js HTTP/1.1" 200 -
+2025-12-09 09:38:59,420 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:38:59] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-12-09 09:39:20,182 - src.real_time_analysis.topic_analyzer - INFO - ªÒ»°»»√≈ª∞Ã‚£¨«∞10∏ˆ
+2025-12-09 09:39:20,203 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:39:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-09 09:39:20,336 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 09:39:20,337 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 09:39:20,338 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 09:39:20,341 - __main__ - ERROR - ªÒ»°Õ≥º∆ ˝æ› ß∞‹£∫Textual SQL expression 'SELECT COUNT(*) FROM user...' should be explicitly declared as text('SELECT COUNT(*) FROM user...')
+2025-12-09 09:39:20,342 - __main__ - ERROR - ªÒ»°”√ªß¡–±Ì ß∞‹£∫Textual SQL expression 'SELECT ui.anon_user_id, u...' should be explicitly declared as text('SELECT ui.anon_user_id, u...')
+2025-12-09 09:39:20,343 - src.real_time_analysis.topic_analyzer - ERROR - ªÒ»°»»√≈ª∞Ã‚ ß∞‹: Textual SQL expression '\n                SELECT \n...' should be explicitly declared as text('\n                SELECT \n...')
+2025-12-09 09:39:20,345 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 09:39:20,347 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 09:39:20,349 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 09:39:20,353 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:39:20] "[35m[1mGET /api/stats HTTP/1.1[0m" 500 -
+2025-12-09 09:39:20,354 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:39:20] "[35m[1mGET /api/users?page=1&per_page=20&stance= HTTP/1.1[0m" 500 -
+2025-12-09 09:39:20,355 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:39:20] "GET /api/topics/trending HTTP/1.1" 200 -
+2025-12-09 09:40:08,032 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:40:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-09 09:40:08,049 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:40:08] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-12-09 09:40:08,876 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:40:08] "[33mGET /bootstrap.min.css.map HTTP/1.1[0m" 404 -
+2025-12-09 09:41:13,043 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 09:41:13,084 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-09 09:41:13,085 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-09 09:41:13,099 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 09:41:14,717 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 09:41:14,743 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 09:41:14,751 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 09:41:32,255 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:41:32] "GET / HTTP/1.1" 200 -
+2025-12-09 09:41:32,408 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:41:32] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-12-09 09:41:32,410 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:41:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-09 09:41:32,416 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:41:32] "[36mGET /static/js/overview.js HTTP/1.1[0m" 304 -
+2025-12-09 09:41:32,925 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 09:41:32,928 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 09:41:32,930 - __main__ - ERROR - ªÒ»°Õ≥º∆ ˝æ› ß∞‹£∫Textual SQL expression 'SELECT COUNT(*) FROM user...' should be explicitly declared as text('SELECT COUNT(*) FROM user...')
+2025-12-09 09:41:32,931 - __main__ - ERROR - ªÒ»°”√ªß¡–±Ì ß∞‹£∫Textual SQL expression 'SELECT ui.anon_user_id, u...' should be explicitly declared as text('SELECT ui.anon_user_id, u...')
+2025-12-09 09:41:32,933 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 09:41:32,935 - src.real_time_analysis.topic_analyzer - INFO - ªÒ»°»»√≈ª∞Ã‚£¨«∞10∏ˆ
+2025-12-09 09:41:32,936 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 09:41:32,938 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:41:32] "[35m[1mGET /api/stats HTTP/1.1[0m" 500 -
+2025-12-09 09:41:32,939 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 09:41:32,941 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:41:32] "[35m[1mGET /api/users?page=1&per_page=20&stance= HTTP/1.1[0m" 500 -
+2025-12-09 09:41:32,944 - src.real_time_analysis.topic_analyzer - ERROR - ªÒ»°»»√≈ª∞Ã‚ ß∞‹: Textual SQL expression '\n                SELECT \n...' should be explicitly declared as text('\n                SELECT \n...')
+2025-12-09 09:41:32,947 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 09:41:32,949 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:41:32] "GET /api/topics/trending HTTP/1.1" 200 -
+2025-12-09 09:42:03,544 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:42:03] "GET /network HTTP/1.1" 200 -
+2025-12-09 09:42:03,608 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:42:03] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-12-09 09:42:03,614 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:42:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-09 09:42:03,637 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:42:03] "GET /static/js/network.js HTTP/1.1" 200 -
+2025-12-09 09:42:04,822 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:42:04] "GET /api/network_data HTTP/1.1" 200 -
+2025-12-09 09:42:28,512 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:42:28] "GET /polarization HTTP/1.1" 200 -
+2025-12-09 09:42:28,588 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:42:28] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-12-09 09:42:28,601 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:42:28] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-09 09:42:28,622 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:42:28] "GET /static/js/polarization.js HTTP/1.1" 200 -
+2025-12-09 09:42:30,529 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:42:30] "[33mGET /api/polarization_metrics?network_type=overall&time_range=all HTTP/1.1[0m" 404 -
+2025-12-09 09:43:03,597 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:43:03] "[33mGET /api/polarization_metrics?network_type=overall&time_range=all HTTP/1.1[0m" 404 -
+2025-12-09 09:43:14,371 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 09:43:14,373 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 09:43:14,373 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 09:43:14,375 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 09:43:15,035 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 09:43:15,298 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 09:43:16,448 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 09:43:16,467 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 09:43:16,471 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 09:43:16,622 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 09:43:16,642 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 09:43:16,647 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 09:43:35,258 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 09:43:35,290 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-09 09:43:35,291 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-09 09:43:35,300 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 09:43:36,724 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 09:43:36,747 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 09:43:36,751 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 09:44:49,692 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 09:44:49,692 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 09:44:49,692 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 09:44:49,695 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 09:44:49,695 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 09:44:49,697 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 09:44:49,697 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 09:44:49,698 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 09:44:50,356 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 09:44:51,289 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 09:44:51,328 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 09:44:57,319 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 09:44:57,410 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 09:44:57,425 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 09:44:58,047 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 09:44:58,109 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 09:44:58,138 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 09:44:58,158 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 09:44:58,195 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 09:44:58,210 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 09:46:05,224 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 09:46:05,267 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-09 09:46:05,267 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-09 09:46:05,279 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 09:46:06,995 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 09:46:07,022 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 09:46:07,034 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 09:46:26,135 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:46:26] "GET /overview HTTP/1.1" 200 -
+2025-12-09 09:46:36,586 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:46:36] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-12-09 09:46:36,648 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:46:36] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-12-09 09:46:36,907 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:46:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-09 09:46:37,255 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:46:37] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-09 09:46:37,265 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:46:37] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-12-09 09:46:37,292 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:46:37] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-12-09 09:46:47,956 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 09:46:47,957 - __main__ - ERROR - ªÒ»°Õ≥º∆ ˝æ› ß∞‹£∫Textual SQL expression 'SELECT COUNT(*) FROM user...' should be explicitly declared as text('SELECT COUNT(*) FROM user...')
+2025-12-09 09:46:47,959 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 09:46:47,960 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:46:47] "[35m[1mGET /api/stats HTTP/1.1[0m" 500 -
+2025-12-09 09:47:00,657 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:47:00] "GET / HTTP/1.1" 200 -
+2025-12-09 09:47:00,790 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:47:00] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-12-09 09:47:00,794 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:47:00] "GET /static/js/overview.js HTTP/1.1" 200 -
+2025-12-09 09:47:00,980 - src.real_time_analysis.topic_analyzer - INFO - ªÒ»°»»√≈ª∞Ã‚£¨«∞10∏ˆ
+2025-12-09 09:47:00,982 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 09:47:00,984 - src.real_time_analysis.topic_analyzer - ERROR - ªÒ»°»»√≈ª∞Ã‚ ß∞‹: Textual SQL expression '\n                SELECT \n...' should be explicitly declared as text('\n                SELECT \n...')
+2025-12-09 09:47:00,986 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 09:47:00,990 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:47:00] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-09 09:47:00,992 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:47:00] "GET /api/topics/trending HTTP/1.1" 200 -
+2025-12-09 09:47:01,067 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 09:47:01,070 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 09:47:01,071 - __main__ - ERROR - ªÒ»°Õ≥º∆ ˝æ› ß∞‹£∫Textual SQL expression 'SELECT COUNT(*) FROM user...' should be explicitly declared as text('SELECT COUNT(*) FROM user...')
+2025-12-09 09:47:01,072 - __main__ - ERROR - ªÒ»°”√ªß¡–±Ì ß∞‹£∫Textual SQL expression 'SELECT ui.anon_user_id, u...' should be explicitly declared as text('SELECT ui.anon_user_id, u...')
+2025-12-09 09:47:01,073 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 09:47:01,076 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 09:47:01,077 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:47:01] "[35m[1mGET /api/stats HTTP/1.1[0m" 500 -
+2025-12-09 09:47:01,079 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:47:01] "[35m[1mGET /api/users?page=1&per_page=20&stance= HTTP/1.1[0m" 500 -
+2025-12-09 09:47:25,184 - src.data_processing.data_importer - INFO - ø™ ºµº»Îª∞Ã‚: #œ„∏€ª‘÷#
+2025-12-09 09:47:25,186 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 09:47:25,188 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 09:47:25,189 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: #œ„∏€ª‘÷#
+2025-12-09 09:47:25,685 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 09:47:25,687 - weibo_crawler - INFO - ª∞Ã‚#œ„∏€ª‘÷#≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 09:47:25,692 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_#œ„∏€ª‘÷#_20251209_094725.json
+2025-12-09 09:47:25,695 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 09:47:25,698 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 09:47:25,701 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 09:47:25,702 - src.data_processing.data_importer - INFO - ª∞Ã‚#œ„∏€ª‘÷# ˝æ›µº»ÎÕÍ≥…
+2025-12-09 09:47:25,704 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:47:25] "GET /api/topic/import?topic=%23œ„∏€ª‘÷%23 HTTP/1.1" 200 -
+2025-12-09 09:47:33,218 - src.data_processing.data_importer - INFO - ø™ ºµº»Îª∞Ã‚: #œ„∏€ª‘÷#
+2025-12-09 09:47:33,221 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 09:47:33,222 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 09:47:33,224 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: #œ„∏€ª‘÷#
+2025-12-09 09:47:33,363 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 09:47:33,365 - weibo_crawler - INFO - ª∞Ã‚#œ„∏€ª‘÷#≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 09:47:33,368 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_#œ„∏€ª‘÷#_20251209_094733.json
+2025-12-09 09:47:33,369 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 09:47:33,372 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 09:47:33,373 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 09:47:33,375 - src.data_processing.data_importer - INFO - ª∞Ã‚#œ„∏€ª‘÷# ˝æ›µº»ÎÕÍ≥…
+2025-12-09 09:47:33,377 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:47:33] "GET /api/topic/import?topic=%23œ„∏€ª‘÷%23 HTTP/1.1" 200 -
+2025-12-09 09:47:40,917 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:47:40] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-09 09:47:40,949 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:47:40] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-12-09 09:47:49,516 - src.data_processing.data_importer - INFO - ø™ ºµº»Îª∞Ã‚: #œ„∏€ª‘÷#
+2025-12-09 09:47:49,518 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 09:47:49,520 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 09:47:49,521 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: #œ„∏€ª‘÷#
+2025-12-09 09:47:50,171 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 09:47:50,173 - weibo_crawler - INFO - ª∞Ã‚#œ„∏€ª‘÷#≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 09:47:50,177 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_#œ„∏€ª‘÷#_20251209_094750.json
+2025-12-09 09:47:50,179 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 09:47:50,180 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 09:47:50,183 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 09:47:50,183 - src.data_processing.data_importer - INFO - ª∞Ã‚#œ„∏€ª‘÷# ˝æ›µº»ÎÕÍ≥…
+2025-12-09 09:47:50,185 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:47:50] "GET /api/topic/import?topic=%23œ„∏€ª‘÷%23 HTTP/1.1" 200 -
+2025-12-09 09:48:15,165 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 09:48:15,252 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 09:48:15,256 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 09:48:16,098 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 09:48:16,517 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 09:48:23,643 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 09:48:23,655 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 09:48:23,731 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 09:48:23,745 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 09:48:23,749 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 09:48:23,764 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 09:48:26,217 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:48:26] "GET /network HTTP/1.1" 200 -
+2025-12-09 09:48:26,305 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:48:26] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-12-09 09:48:26,773 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:48:26] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-09 09:48:26,776 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:48:26] "GET /static/js/network.js HTTP/1.1" 200 -
+2025-12-09 09:48:26,869 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:48:26] "GET /api/network_data HTTP/1.1" 200 -
+2025-12-09 09:48:38,281 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:48:38] "GET /polarization HTTP/1.1" 200 -
+2025-12-09 09:48:38,313 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:48:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-09 09:48:38,316 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:48:38] "GET /static/js/polarization.js HTTP/1.1" 200 -
+2025-12-09 09:48:38,321 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:48:38] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-12-09 09:48:38,464 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:48:38] "[33mGET /api/polarization_metrics?network_type=overall&time_range=all HTTP/1.1[0m" 404 -
+2025-12-09 09:49:12,070 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 09:49:12,097 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-09 09:49:12,098 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-09 09:49:12,110 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 09:49:13,776 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 09:49:13,792 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 09:49:13,796 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:03:15,587 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:15] "GET /overview HTTP/1.1" 200 -
+2025-12-09 10:03:15,641 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:15] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-09 10:03:15,660 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:15] "[36mGET /static/js/overview.js HTTP/1.1[0m" 304 -
+2025-12-09 10:03:16,233 - src.real_time_analysis.topic_analyzer - INFO - ªÒ»°»»√≈ª∞Ã‚£¨«∞10∏ˆ
+2025-12-09 10:03:16,439 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:03:16,443 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:03:16,444 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:03:16,467 - src.real_time_analysis.topic_analyzer - ERROR - ªÒ»°»»√≈ª∞Ã‚ ß∞‹: Textual SQL expression '\n                SELECT \n...' should be explicitly declared as text('\n                SELECT \n...')
+2025-12-09 10:03:16,481 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:03:16,497 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:16] "GET /api/topics/trending HTTP/1.1" 200 -
+2025-12-09 10:03:16,553 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:03:16,567 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:03:16,568 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:16] "GET /api/users?page=1&per_page=20&stance= HTTP/1.1" 200 -
+2025-12-09 10:03:16,577 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:16] "GET /api/stats HTTP/1.1" 200 -
+2025-12-09 10:03:48,357 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:48] "GET /network HTTP/1.1" 200 -
+2025-12-09 10:03:48,397 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:48] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-09 10:03:48,404 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:48] "[36mGET /static/js/network.js HTTP/1.1[0m" 304 -
+2025-12-09 10:03:49,318 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:49] "GET /api/network_data HTTP/1.1" 200 -
+2025-12-09 10:04:20,342 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:04:20] "GET /api/network_data HTTP/1.1" 200 -
+2025-12-09 10:04:31,224 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:04:31] "GET /polarization HTTP/1.1" 200 -
+2025-12-09 10:04:31,281 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:04:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-09 10:04:31,297 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:04:31] "[36mGET /static/js/polarization.js HTTP/1.1[0m" 304 -
+2025-12-09 10:04:31,386 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:04:31] "[33mGET /api/polarization_metrics?network_type=overall&time_range=all HTTP/1.1[0m" 404 -
+2025-12-09 10:04:55,545 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:04:55] "GET /overview HTTP/1.1" 200 -
+2025-12-09 10:04:55,600 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:04:55] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-09 10:04:55,604 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:04:55] "[36mGET /static/js/overview.js HTTP/1.1[0m" 304 -
+2025-12-09 10:04:55,869 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:04:55,882 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:04:55,888 - src.real_time_analysis.topic_analyzer - INFO - ªÒ»°»»√≈ª∞Ã‚£¨«∞10∏ˆ
+2025-12-09 10:04:55,892 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:04:55,897 - src.real_time_analysis.topic_analyzer - ERROR - ªÒ»°»»√≈ª∞Ã‚ ß∞‹: Textual SQL expression '\n                SELECT \n...' should be explicitly declared as text('\n                SELECT \n...')
+2025-12-09 10:04:55,899 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:04:55,901 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:04:55,904 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:04:55] "GET /api/users?page=1&per_page=20&stance= HTTP/1.1" 200 -
+2025-12-09 10:04:55,907 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:04:55,908 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:04:55] "GET /api/topics/trending HTTP/1.1" 200 -
+2025-12-09 10:04:55,913 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:04:55] "GET /api/stats HTTP/1.1" 200 -
+2025-12-09 10:05:19,445 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:05:19,451 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:05:19,453 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:05:19] "GET /api/stats HTTP/1.1" 200 -
+2025-12-09 10:05:33,620 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:05:33] "GET /overview HTTP/1.1" 200 -
+2025-12-09 10:09:39,848 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\data_collection\\weibo_crawler.py', reloading
+2025-12-09 10:09:39,849 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\data_collection\\weibo_crawler.py', reloading
+2025-12-09 10:09:39,850 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\data_collection\\weibo_crawler.py', reloading
+2025-12-09 10:09:39,851 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\data_collection\\weibo_crawler.py', reloading
+2025-12-09 10:09:39,851 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\data_collection\\weibo_crawler.py', reloading
+2025-12-09 10:09:40,795 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:09:40,800 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:09:41,088 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:09:44,853 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 10:09:44,854 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 10:09:44,856 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 10:09:44,885 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 10:09:44,885 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 10:09:44,890 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:09:44,890 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:09:44,890 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:10:41,881 - werkzeug - INFO -  * Detected change in 'D:\\software\\python\\Lib\\site-packages\\bs4\\__init__.py', reloading
+2025-12-09 10:10:41,881 - werkzeug - INFO -  * Detected change in 'D:\\software\\python\\Lib\\site-packages\\bs4\\__init__.py', reloading
+2025-12-09 10:10:41,881 - werkzeug - INFO -  * Detected change in 'D:\\software\\python\\Lib\\site-packages\\bs4\\__init__.py', reloading
+2025-12-09 10:10:41,936 - werkzeug - INFO -  * Detected change in 'D:\\software\\python\\Lib\\site-packages\\bs4\\element.py', reloading
+2025-12-09 10:10:41,936 - werkzeug - INFO -  * Detected change in 'D:\\software\\python\\Lib\\site-packages\\bs4\\element.py', reloading
+2025-12-09 10:10:42,250 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:10:42,281 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:10:42,333 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:10:43,811 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 10:10:43,812 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 10:10:43,817 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 10:10:43,833 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 10:10:43,834 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 10:10:43,837 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 10:10:43,839 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:10:43,840 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:10:43,842 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:10:53,751 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 10:10:53,751 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 10:10:53,751 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 10:10:53,752 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 10:10:53,752 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\frontend\\app.py', reloading
+2025-12-09 10:10:54,384 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:10:54,385 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:10:54,394 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:10:55,895 - __main__ - INFO - ∆Ù∂Ø µ ±≈¿»°»ŒŒÒ
+2025-12-09 10:10:55,897 - __main__ - INFO -  µ ±≈¿»°»ŒŒÒø™ º‘À––
+2025-12-09 10:10:55,897 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 10:10:55,897 - __main__ - INFO - ø™ º µ ±≈¿»°ª∞Ã‚£∫Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:10:55,897 - src.data_processing.data_importer - INFO - ø™ ºµº»Îª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:10:55,912 - __main__ - INFO - ∆Ù∂Ø µ ±≈¿»°»ŒŒÒ
+2025-12-09 10:10:55,913 - __main__ - INFO -  µ ±≈¿»°»ŒŒÒø™ º‘À––
+2025-12-09 10:10:55,914 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 10:10:55,914 - __main__ - INFO - ø™ º µ ±≈¿»°ª∞Ã‚£∫Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:10:55,914 - src.data_processing.data_importer - INFO - ø™ ºµº»Îª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:10:55,918 - __main__ - INFO - ∆Ù∂Ø µ ±≈¿»°»ŒŒÒ
+2025-12-09 10:10:55,919 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:10:55,919 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 10:10:55,919 - __main__ - INFO -  µ ±≈¿»°»ŒŒÒø™ º‘À––
+2025-12-09 10:10:55,919 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 10:10:55,920 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:10:55,920 - __main__ - INFO - ø™ º µ ±≈¿»°ª∞Ã‚£∫Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:10:55,920 - src.data_processing.data_importer - INFO - ø™ ºµº»Îª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:10:55,934 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 10:10:55,937 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:10:55,937 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 10:10:55,937 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:10:55,938 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:10:55,944 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:10:55,945 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 10:10:55,945 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:10:55,955 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 10:10:55,958 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 10:10:55,960 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:10:55,962 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:10:56,698 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 10:10:56,699 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 10:10:56,699 - weibo_crawler - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 10:10:56,700 - weibo_crawler - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 10:10:56,701 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_Œ¢≤©ªÿ…˘ “–ß”¶_20251209_101056.json
+2025-12-09 10:10:56,702 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 10:10:56,702 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_Œ¢≤©ªÿ…˘ “–ß”¶_20251209_101056.json
+2025-12-09 10:10:56,703 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 10:10:56,703 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 10:10:56,704 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 10:10:56,704 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:10:56,705 - src.data_processing.data_importer - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ ˝æ›µº»ÎÕÍ≥…
+2025-12-09 10:10:56,705 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:10:56,706 - __main__ - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ µ ±≈¿»°ÕÍ≥…£¨Ω·π˚£∫{'topic': 'Œ¢≤©ªÿ…˘ “–ß”¶', 'users_imported': 0, 'texts_imported': 0, 'interactions_imported': 0, 'posts_collected': 0, 'comments_collected': 0, 'users_collected': 0, 'crawl_time': '2025-12-09 10:10:56'}
+2025-12-09 10:10:56,706 - src.data_processing.data_importer - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ ˝æ›µº»ÎÕÍ≥…
+2025-12-09 10:10:56,706 - __main__ - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ µ ±≈¿»°ÕÍ≥…£¨Ω·π˚£∫{'topic': 'Œ¢≤©ªÿ…˘ “–ß”¶', 'users_imported': 0, 'texts_imported': 0, 'interactions_imported': 0, 'posts_collected': 0, 'comments_collected': 0, 'users_collected': 0, 'crawl_time': '2025-12-09 10:10:56'}
+2025-12-09 10:10:56,732 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 10:10:56,733 - weibo_crawler - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 10:10:56,737 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_Œ¢≤©ªÿ…˘ “–ß”¶_20251209_101056.json
+2025-12-09 10:10:56,739 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 10:10:56,739 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 10:10:56,741 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:10:56,741 - src.data_processing.data_importer - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ ˝æ›µº»ÎÕÍ≥…
+2025-12-09 10:10:56,743 - __main__ - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ µ ±≈¿»°ÕÍ≥…£¨Ω·π˚£∫{'topic': 'Œ¢≤©ªÿ…˘ “–ß”¶', 'users_imported': 0, 'texts_imported': 0, 'interactions_imported': 0, 'posts_collected': 0, 'comments_collected': 0, 'users_collected': 0, 'crawl_time': '2025-12-09 10:10:56'}
+2025-12-09 10:11:21,420 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\network_analysis\\network_analyzer.py', reloading
+2025-12-09 10:11:21,420 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\network_analysis\\network_analyzer.py', reloading
+2025-12-09 10:11:21,422 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\data_preprocessing\\preprocessor.py', reloading
+2025-12-09 10:11:21,422 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\data_preprocessing\\preprocessor.py', reloading
+2025-12-09 10:11:21,422 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\data_preprocessing\\preprocessor.py', reloading
+2025-12-09 10:11:21,423 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\backend\\database.py', reloading
+2025-12-09 10:11:21,423 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\backend\\database.py', reloading
+2025-12-09 10:11:21,427 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\config\\config.py', reloading
+2025-12-09 10:11:21,427 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\config\\config.py', reloading
+2025-12-09 10:11:21,430 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\check_db.py', reloading
+2025-12-09 10:11:21,430 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\check_db.py', reloading
+2025-12-09 10:11:21,430 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\check_db.py', reloading
+2025-12-09 10:11:21,820 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:11:21,837 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:11:22,668 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:11:23,617 - __main__ - INFO - ∆Ù∂Ø µ ±≈¿»°»ŒŒÒ
+2025-12-09 10:11:23,617 - __main__ - INFO - ∆Ù∂Ø µ ±≈¿»°»ŒŒÒ
+2025-12-09 10:11:23,619 - __main__ - INFO -  µ ±≈¿»°»ŒŒÒø™ º‘À––
+2025-12-09 10:11:23,619 - __main__ - INFO -  µ ±≈¿»°»ŒŒÒø™ º‘À––
+2025-12-09 10:11:23,619 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 10:11:23,619 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 10:11:23,619 - __main__ - INFO - ø™ º µ ±≈¿»°ª∞Ã‚£∫Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:23,619 - __main__ - INFO - ø™ º µ ±≈¿»°ª∞Ã‚£∫Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:23,620 - src.data_processing.data_importer - INFO - ø™ ºµº»Îª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:23,620 - src.data_processing.data_importer - INFO - ø™ ºµº»Îª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:23,644 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:11:23,644 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 10:11:23,644 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:11:23,644 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 10:11:23,645 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:23,645 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:23,662 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 10:11:23,664 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 10:11:23,666 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:11:23,668 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:11:24,327 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 10:11:24,327 - weibo_crawler - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 10:11:24,330 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_Œ¢≤©ªÿ…˘ “–ß”¶_20251209_101124.json
+2025-12-09 10:11:24,330 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 10:11:24,331 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 10:11:24,332 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:11:24,332 - src.data_processing.data_importer - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ ˝æ›µº»ÎÕÍ≥…
+2025-12-09 10:11:24,333 - __main__ - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ µ ±≈¿»°ÕÍ≥…£¨Ω·π˚£∫{'topic': 'Œ¢≤©ªÿ…˘ “–ß”¶', 'users_imported': 0, 'texts_imported': 0, 'interactions_imported': 0, 'posts_collected': 0, 'comments_collected': 0, 'users_collected': 0, 'crawl_time': '2025-12-09 10:11:24'}
+2025-12-09 10:11:24,343 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 10:11:24,343 - weibo_crawler - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 10:11:24,345 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_Œ¢≤©ªÿ…˘ “–ß”¶_20251209_101124.json
+2025-12-09 10:11:24,346 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 10:11:24,346 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 10:11:24,346 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:11:24,347 - src.data_processing.data_importer - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ ˝æ›µº»ÎÕÍ≥…
+2025-12-09 10:11:24,347 - __main__ - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ µ ±≈¿»°ÕÍ≥…£¨Ω·π˚£∫{'topic': 'Œ¢≤©ªÿ…˘ “–ß”¶', 'users_imported': 0, 'texts_imported': 0, 'interactions_imported': 0, 'posts_collected': 0, 'comments_collected': 0, 'users_collected': 0, 'crawl_time': '2025-12-09 10:11:24'}
+2025-12-09 10:11:24,445 - __main__ - INFO - ∆Ù∂Ø µ ±≈¿»°»ŒŒÒ
+2025-12-09 10:11:24,447 - __main__ - INFO -  µ ±≈¿»°»ŒŒÒø™ º‘À––
+2025-12-09 10:11:24,448 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 10:11:24,448 - __main__ - INFO - ø™ º µ ±≈¿»°ª∞Ã‚£∫Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:24,449 - src.data_processing.data_importer - INFO - ø™ ºµº»Îª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:24,482 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:11:24,483 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 10:11:24,484 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:24,507 - werkzeug - INFO -  * Detected change in 'D:\\software\\python\\Lib\\site-packages\\fake_useragent\\__init__.py', reloading
+2025-12-09 10:11:24,508 - werkzeug - INFO -  * Detected change in 'D:\\software\\python\\Lib\\site-packages\\fake_useragent\\__init__.py', reloading
+2025-12-09 10:11:24,508 - werkzeug - INFO -  * Detected change in 'D:\\software\\python\\Lib\\site-packages\\fake_useragent\\fake.py', reloading
+2025-12-09 10:11:24,509 - werkzeug - INFO -  * Detected change in 'D:\\software\\python\\Lib\\site-packages\\fake_useragent\\fake.py', reloading
+2025-12-09 10:11:24,510 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 10:11:24,514 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:11:25,049 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:11:25,051 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:11:25,201 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 10:11:25,201 - weibo_crawler - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 10:11:25,203 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_Œ¢≤©ªÿ…˘ “–ß”¶_20251209_101125.json
+2025-12-09 10:11:25,203 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 10:11:25,204 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 10:11:25,204 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:11:25,205 - src.data_processing.data_importer - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ ˝æ›µº»ÎÕÍ≥…
+2025-12-09 10:11:25,205 - __main__ - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ µ ±≈¿»°ÕÍ≥…£¨Ω·π˚£∫{'topic': 'Œ¢≤©ªÿ…˘ “–ß”¶', 'users_imported': 0, 'texts_imported': 0, 'interactions_imported': 0, 'posts_collected': 0, 'comments_collected': 0, 'users_collected': 0, 'crawl_time': '2025-12-09 10:11:25'}
+2025-12-09 10:11:26,958 - __main__ - INFO - ∆Ù∂Ø µ ±≈¿»°»ŒŒÒ
+2025-12-09 10:11:26,960 - __main__ - INFO -  µ ±≈¿»°»ŒŒÒø™ º‘À––
+2025-12-09 10:11:26,960 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 10:11:26,960 - __main__ - INFO - ø™ º µ ±≈¿»°ª∞Ã‚£∫Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:26,960 - src.data_processing.data_importer - INFO - ø™ ºµº»Îª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:26,968 - __main__ - INFO - ∆Ù∂Ø µ ±≈¿»°»ŒŒÒ
+2025-12-09 10:11:26,969 - __main__ - INFO -  µ ±≈¿»°»ŒŒÒø™ º‘À––
+2025-12-09 10:11:26,969 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 10:11:26,969 - __main__ - INFO - ø™ º µ ±≈¿»°ª∞Ã‚£∫Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:26,970 - src.data_processing.data_importer - INFO - ø™ ºµº»Îª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:26,985 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:11:26,986 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 10:11:26,986 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:26,998 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:11:26,998 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 10:11:26,999 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:27,004 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 10:11:27,010 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:11:27,021 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 10:11:27,027 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:11:27,643 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 10:11:27,645 - weibo_crawler - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 10:11:27,646 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_Œ¢≤©ªÿ…˘ “–ß”¶_20251209_101127.json
+2025-12-09 10:11:27,648 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 10:11:27,648 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 10:11:27,649 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:11:27,649 - src.data_processing.data_importer - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ ˝æ›µº»ÎÕÍ≥…
+2025-12-09 10:11:27,651 - __main__ - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ µ ±≈¿»°ÕÍ≥…£¨Ω·π˚£∫{'topic': 'Œ¢≤©ªÿ…˘ “–ß”¶', 'users_imported': 0, 'texts_imported': 0, 'interactions_imported': 0, 'posts_collected': 0, 'comments_collected': 0, 'users_collected': 0, 'crawl_time': '2025-12-09 10:11:27'}
+2025-12-09 10:11:27,769 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 10:11:27,769 - weibo_crawler - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 10:11:27,771 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_Œ¢≤©ªÿ…˘ “–ß”¶_20251209_101127.json
+2025-12-09 10:11:27,772 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 10:11:27,773 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 10:11:27,774 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:11:27,774 - src.data_processing.data_importer - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ ˝æ›µº»ÎÕÍ≥…
+2025-12-09 10:11:27,775 - __main__ - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ µ ±≈¿»°ÕÍ≥…£¨Ω·π˚£∫{'topic': 'Œ¢≤©ªÿ…˘ “–ß”¶', 'users_imported': 0, 'texts_imported': 0, 'interactions_imported': 0, 'posts_collected': 0, 'comments_collected': 0, 'users_collected': 0, 'crawl_time': '2025-12-09 10:11:27'}
+2025-12-09 10:11:53,575 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\config\\config.py', reloading
+2025-12-09 10:11:53,577 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\config\\config.py', reloading
+2025-12-09 10:11:53,578 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\config\\config.py', reloading
+2025-12-09 10:11:53,578 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\config\\config.py', reloading
+2025-12-09 10:11:53,579 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\config\\config.py', reloading
+2025-12-09 10:11:53,580 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\config\\config.py', reloading
+2025-12-09 10:11:53,580 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\config\\config.py', reloading
+2025-12-09 10:11:53,581 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\config\\config.py', reloading
+2025-12-09 10:11:54,329 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:11:54,847 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:11:54,855 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:11:55,928 - __main__ - INFO - ∆Ù∂Ø µ ±≈¿»°»ŒŒÒ
+2025-12-09 10:11:55,929 - __main__ - INFO -  µ ±≈¿»°»ŒŒÒø™ º‘À––
+2025-12-09 10:11:55,929 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 10:11:55,929 - __main__ - INFO - ø™ º µ ±≈¿»°ª∞Ã‚£∫Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:55,930 - src.data_processing.data_importer - INFO - ø™ ºµº»Îª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:55,954 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:11:55,955 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 10:11:55,956 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:55,973 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 10:11:55,979 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:11:56,383 - __main__ - INFO - ∆Ù∂Ø µ ±≈¿»°»ŒŒÒ
+2025-12-09 10:11:56,385 - __main__ - INFO -  µ ±≈¿»°»ŒŒÒø™ º‘À––
+2025-12-09 10:11:56,385 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 10:11:56,385 - __main__ - INFO - ø™ º µ ±≈¿»°ª∞Ã‚£∫Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:56,386 - src.data_processing.data_importer - INFO - ø™ ºµº»Îª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:56,409 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:11:56,409 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 10:11:56,410 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:56,428 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 10:11:56,435 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:11:56,505 - __main__ - INFO - ∆Ù∂Ø µ ±≈¿»°»ŒŒÒ
+2025-12-09 10:11:56,506 - __main__ - INFO -  µ ±≈¿»°»ŒŒÒø™ º‘À––
+2025-12-09 10:11:56,506 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-09 10:11:56,507 - __main__ - INFO - ø™ º µ ±≈¿»°ª∞Ã‚£∫Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:56,507 - src.data_processing.data_importer - INFO - ø™ ºµº»Îª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:56,535 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:11:56,535 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 10:11:56,536 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: Œ¢≤©ªÿ…˘ “–ß”¶
+2025-12-09 10:11:56,566 - werkzeug - WARNING -  * Debugger is active!
+2025-12-09 10:11:56,573 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-09 10:11:56,970 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 10:11:56,971 - weibo_crawler - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 10:11:56,974 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_Œ¢≤©ªÿ…˘ “–ß”¶_20251209_101156.json
+2025-12-09 10:11:56,974 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 10:11:56,975 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 10:11:56,976 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:11:56,977 - src.data_processing.data_importer - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ ˝æ›µº»ÎÕÍ≥…
+2025-12-09 10:11:56,978 - __main__ - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ µ ±≈¿»°ÕÍ≥…£¨Ω·π˚£∫{'topic': 'Œ¢≤©ªÿ…˘ “–ß”¶', 'users_imported': 0, 'texts_imported': 0, 'interactions_imported': 0, 'posts_collected': 0, 'comments_collected': 0, 'users_collected': 0, 'crawl_time': '2025-12-09 10:11:56'}
+2025-12-09 10:11:57,041 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 10:11:57,042 - weibo_crawler - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 10:11:57,043 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 10:11:57,044 - weibo_crawler - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 10:11:57,044 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_Œ¢≤©ªÿ…˘ “–ß”¶_20251209_101157.json
+2025-12-09 10:11:57,045 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 10:11:57,045 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 10:11:57,046 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_Œ¢≤©ªÿ…˘ “–ß”¶_20251209_101157.json
+2025-12-09 10:11:57,047 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:11:57,047 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 10:11:57,048 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 10:11:57,048 - src.data_processing.data_importer - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ ˝æ›µº»ÎÕÍ≥…
+2025-12-09 10:11:57,049 - __main__ - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ µ ±≈¿»°ÕÍ≥…£¨Ω·π˚£∫{'topic': 'Œ¢≤©ªÿ…˘ “–ß”¶', 'users_imported': 0, 'texts_imported': 0, 'interactions_imported': 0, 'posts_collected': 0, 'comments_collected': 0, 'users_collected': 0, 'crawl_time': '2025-12-09 10:11:57'}
+2025-12-09 10:11:57,049 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:11:57,050 - src.data_processing.data_importer - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ ˝æ›µº»ÎÕÍ≥…
+2025-12-09 10:11:57,050 - __main__ - INFO - ª∞Ã‚Œ¢≤©ªÿ…˘ “–ß”¶ µ ±≈¿»°ÕÍ≥…£¨Ω·π˚£∫{'topic': 'Œ¢≤©ªÿ…˘ “–ß”¶', 'users_imported': 0, 'texts_imported': 0, 'interactions_imported': 0, 'posts_collected': 0, 'comments_collected': 0, 'users_collected': 0, 'crawl_time': '2025-12-09 10:11:57'}
+2025-12-09 10:12:44,418 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:12:44] "GET /network HTTP/1.1" 200 -
+2025-12-09 10:12:44,993 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:12:44] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-09 10:12:44,998 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:12:44] "[36mGET /static/js/network.js HTTP/1.1[0m" 304 -
+2025-12-09 10:12:45,240 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:12:45] "GET /api/network_data HTTP/1.1" 200 -
+2025-12-09 10:12:56,988 - __main__ - INFO - ø™ º µ ±≈¿»°ª∞Ã‚£∫”ﬂ¬€º´ªØ
+2025-12-09 10:12:56,991 - src.data_processing.data_importer - INFO - ø™ ºµº»Îª∞Ã‚: ”ﬂ¬€º´ªØ
+2025-12-09 10:12:56,994 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:12:56,995 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 10:12:56,996 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: ”ﬂ¬€º´ªØ
+2025-12-09 10:12:57,051 - __main__ - INFO - ø™ º µ ±≈¿»°ª∞Ã‚£∫”ﬂ¬€º´ªØ
+2025-12-09 10:12:57,052 - src.data_processing.data_importer - INFO - ø™ ºµº»Îª∞Ã‚: ”ﬂ¬€º´ªØ
+2025-12-09 10:12:57,053 - src.data_processing.data_importer - INFO - ø™ ºµº»Îª∞Ã‚: ”ﬂ¬€º´ªØ
+2025-12-09 10:12:57,055 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:12:57,055 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProjects\py_practice\WebA\data\weibo_analysis.db
+2025-12-09 10:12:57,055 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 10:12:57,056 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 10:12:57,056 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: ”ﬂ¬€º´ªØ
+2025-12-09 10:12:57,057 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: ”ﬂ¬€º´ªØ
+2025-12-09 10:12:57,252 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:12:57] "GET /polarization HTTP/1.1" 200 -
+2025-12-09 10:12:57,284 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:12:57] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-09 10:12:57,288 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:12:57] "[36mGET /static/js/polarization.js HTTP/1.1[0m" 304 -
+2025-12-09 10:12:57,304 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 10:12:57,304 - weibo_crawler - INFO - ª∞Ã‚”ﬂ¬€º´ªØ≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 10:12:57,310 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_”ﬂ¬€º´ªØ_20251209_101257.json
+2025-12-09 10:12:57,313 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 10:12:57,315 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 10:12:57,317 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:12:57,319 - src.data_processing.data_importer - INFO - ª∞Ã‚”ﬂ¬€º´ªØ ˝æ›µº»ÎÕÍ≥…
+2025-12-09 10:12:57,320 - __main__ - INFO - ª∞Ã‚”ﬂ¬€º´ªØ µ ±≈¿»°ÕÍ≥…£¨Ω·π˚£∫{'topic': '”ﬂ¬€º´ªØ', 'users_imported': 0, 'texts_imported': 0, 'interactions_imported': 0, 'posts_collected': 0, 'comments_collected': 0, 'users_collected': 0, 'crawl_time': '2025-12-09 10:12:57'}
+2025-12-09 10:12:57,401 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 10:12:57,402 - weibo_crawler - INFO - ª∞Ã‚”ﬂ¬€º´ªØ≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 10:12:57,408 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_”ﬂ¬€º´ªØ_20251209_101257.json
+2025-12-09 10:12:57,410 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 10:12:57,412 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 10:12:57,413 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:12:57,414 - src.data_processing.data_importer - INFO - ª∞Ã‚”ﬂ¬€º´ªØ ˝æ›µº»ÎÕÍ≥…
+2025-12-09 10:12:57,415 - __main__ - INFO - ª∞Ã‚”ﬂ¬€º´ªØ µ ±≈¿»°ÕÍ≥…£¨Ω·π˚£∫{'topic': '”ﬂ¬€º´ªØ', 'users_imported': 0, 'texts_imported': 0, 'interactions_imported': 0, 'posts_collected': 0, 'comments_collected': 0, 'users_collected': 0, 'crawl_time': '2025-12-09 10:12:57'}
+2025-12-09 10:12:57,431 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:12:57] "[33mGET /api/polarization_metrics?network_type=overall&time_range=all HTTP/1.1[0m" 404 -
+2025-12-09 10:12:57,756 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 10:12:57,758 - weibo_crawler - INFO - ª∞Ã‚”ﬂ¬€º´ªØ≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 10:12:57,768 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_”ﬂ¬€º´ªØ_20251209_101257.json
+2025-12-09 10:12:57,774 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 10:12:57,780 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 10:12:57,787 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-09 10:12:57,791 - src.data_processing.data_importer - INFO - ª∞Ã‚”ﬂ¬€º´ªØ ˝æ›µº»ÎÕÍ≥…
+2025-12-09 10:12:57,800 - __main__ - INFO - ª∞Ã‚”ﬂ¬€º´ªØ µ ±≈¿»°ÕÍ≥…£¨Ω·π˚£∫{'topic': '”ﬂ¬€º´ªØ', 'users_imported': 0, 'texts_imported': 0, 'interactions_imported': 0, 'posts_collected': 0, 'comments_collected': 0, 'users_collected': 0, 'crawl_time': '2025-12-09 10:12:57'}
+2025-12-09 10:13:12,146 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\data_collection\\weibo_crawler.py', reloading
+2025-12-09 10:13:12,152 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\data_collection\\weibo_crawler.py', reloading
+2025-12-09 10:13:12,156 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\data_collection\\weibo_crawler.py', reloading
+2025-12-09 10:13:12,162 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\data_collection\\weibo_crawler.py', reloading
+2025-12-09 10:13:12,162 - werkzeug - INFO -  * Detected change in 'D:\\GitProjects\\py_practice\\WebA\\src\\data_collection\\weibo_crawler.py', reloading
+2025-12-09 10:13:13,474 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:13:14,238 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:13:14,303 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-09 10:14:09,200 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 10:14:09,201 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: #Œ¢≤©ªÿ…˘ “–ß”¶#
+2025-12-09 10:14:09,766 - weibo_crawler - WARNING - µ⁄1“≥Œ¥’“µΩŒ¢≤©ƒ⁄»›
+2025-12-09 10:14:09,766 - weibo_crawler - INFO - ª∞Ã‚#Œ¢≤©ªÿ…˘ “–ß”¶#≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 10:14:09,768 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: d:\GitProjects\py_practice\WebA\data\raw/weibo_posts_#Œ¢≤©ªÿ…˘ “–ß”¶#_20251209_101409.json
+2025-12-09 10:14:09,768 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 10:14:09,769 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 10:14:09,769 - weibo_crawler - INFO - ≤‚ ‘≤…ºØÕÍ≥…: 0ÃıŒ¢≤©
+2025-12-09 10:16:29,929 - weibo_crawler - INFO - “—ÃÌº”ƒ¨»œCookies
+2025-12-09 10:16:29,934 - weibo_crawler - INFO - Œ¢≤©≈¿≥Êø™ º‘À––
+2025-12-09 10:16:29,934 - weibo_crawler - INFO - ø™ º≤…ºØª∞Ã‚: #Œ¢≤©ªÿ…˘ “–ß”¶#
+2025-12-09 10:16:38,407 - weibo_crawler - INFO - ª∞Ã‚#Œ¢≤©ªÿ…˘ “–ß”¶#≤…ºØÕÍ≥…£¨π≤≤…ºØ0ÃıŒ¢≤©
+2025-12-09 10:16:38,410 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/weibo_posts_#Œ¢≤©ªÿ…˘ “–ß”¶#_20251209_101638.json
+2025-12-09 10:16:38,411 - weibo_crawler - INFO - Œ¢≤©≈¿≥Ê‘À––Ω· ¯
+2025-12-09 10:16:38,412 - weibo_crawler - INFO - ◊‹≤…ºØ: 0ÃıŒ¢≤©, 0Ãı∆¿¬€, 0∏ˆ”√ªß
+2025-12-09 10:16:38,412 - weibo_crawler - INFO - ≤‚ ‘≤…ºØÕÍ≥…: 0ÃıŒ¢≤©
+2025-12-09 10:23:54,587 - WDM - INFO - ====== WebDriver manager ======
+2025-12-09 10:23:57,053 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-09 10:29:48,856 - WDM - INFO - ====== WebDriver manager ======
+2025-12-09 10:29:51,029 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-09 10:31:51,107 - weibo_crawler - INFO - ≥¢ ‘ π”√œµÕ≥ChromeDriver
+2025-12-09 10:31:55,348 - weibo_crawler - ERROR - Selenium WebDriver≥ı ºªØ ß∞‹: Message: Unable to obtain driver for chrome; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+
+2025-12-09 10:31:55,348 - weibo_crawler - WARNING - Ω´Ω˚”√JS‰÷»æπ¶ƒ‹£¨ π”√∆’Õ®HTTP«Î«Û
+2025-12-09 10:31:55,349 - weibo_crawler - INFO - “—ÃÌº”ƒ¨»œCookies
+2025-12-09 10:31:55,364 - weibo_crawler - INFO - ø™ º≤…ºØŒ¢≤©»»À—∞Ò
+2025-12-09 10:31:55,365 - weibo_crawler - INFO - ø™ º≤…ºØŒ¢≤©»»À—∞Ò ˝æ›
+2025-12-09 10:31:55,663 - weibo_crawler - ERROR - ≤…ºØ»»À—∞Ò ˝æ› ß∞‹: 'realpos'
+2025-12-09 10:31:55,664 - weibo_crawler - WARNING - Œ¥≤…ºØµΩ»»À—∞Ò ˝æ›
+2025-12-09 10:58:04,111 - weibo_crawler - INFO - ≥¢ ‘ π”√œµÕ≥ChromeDriver
+2025-12-09 10:58:04,585 - weibo_crawler - ERROR - Selenium WebDriver≥ı ºªØ ß∞‹: Message: Unable to obtain driver for chrome; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+
+2025-12-09 10:58:04,586 - weibo_crawler - WARNING - Ω´Ω˚”√JS‰÷»æπ¶ƒ‹£¨ π”√∆’Õ®HTTP«Î«Û
+2025-12-09 10:58:04,587 - weibo_crawler - INFO - “—ÃÌº”ƒ¨»œCookies
+2025-12-09 10:58:04,602 - weibo_crawler - INFO - ø™ º≤…ºØŒ¢≤©»»À—∞Ò
+2025-12-09 10:58:04,604 - weibo_crawler - INFO - ø™ º≤…ºØŒ¢≤©»»À—∞Ò ˝æ›
+2025-12-09 10:58:04,948 - weibo_crawler - INFO - ≥…π¶≤…ºØ52Ãı»»À—∞Ò ˝æ›
+2025-12-09 10:58:04,954 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/./hotsearch_result.json_20251209_105804.json
+2025-12-09 10:58:04,956 - weibo_crawler - INFO - »»À—∞Ò≤…ºØÕÍ≥…£¨π≤52Ãı ˝æ›£¨±£¥Ê÷¡D:\GitProjects\py_practice\WebA\data\raw/./hotsearch_result.json_20251209_105804.json
+2025-12-09 17:49:56,204 - weibo_crawler - INFO - ≥¢ ‘ π”√œµÕ≥ChromeDriver
+2025-12-09 17:49:57,440 - weibo_crawler - ERROR - Selenium WebDriver≥ı ºªØ ß∞‹: Message: Unable to obtain driver for chrome; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+
+2025-12-09 17:49:57,440 - weibo_crawler - WARNING - Ω´Ω˚”√JS‰÷»æπ¶ƒ‹£¨ π”√∆’Õ®HTTP«Î«Û
+2025-12-09 17:49:57,441 - weibo_crawler - INFO - “—ÃÌº”ƒ¨»œCookies
+2025-12-09 17:49:57,445 - weibo_crawler - INFO - ø™ º≤…ºØŒ¢≤©»»À—∞Ò
+2025-12-09 17:49:57,445 - weibo_crawler - INFO - ø™ º≤…ºØŒ¢≤©»»À—∞Ò ˝æ›
+2025-12-09 17:49:57,703 - weibo_crawler - INFO - ≥…π¶≤…ºØ53Ãı»»À—∞Ò ˝æ›
+2025-12-09 17:49:57,706 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/hotsearch_result_20251209_174957.json
+2025-12-09 17:49:57,706 - weibo_crawler - INFO - »»À—∞Ò≤…ºØÕÍ≥…£¨π≤53Ãı ˝æ›£¨±£¥Ê÷¡D:\GitProjects\py_practice\WebA\data\raw/hotsearch_result_20251209_174957.json
+2025-12-09 17:49:58,379 - weibo_crawler - INFO - ≥¢ ‘ π”√œµÕ≥ChromeDriver
+2025-12-09 17:49:58,799 - weibo_crawler - ERROR - Selenium WebDriver≥ı ºªØ ß∞‹: Message: Unable to obtain driver for chrome; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+
+2025-12-09 17:49:58,800 - weibo_crawler - WARNING - Ω´Ω˚”√JS‰÷»æπ¶ƒ‹£¨ π”√∆’Õ®HTTP«Î«Û
+2025-12-09 17:49:58,800 - weibo_crawler - INFO - “—ÃÌº”ƒ¨»œCookies
+2025-12-09 17:49:58,803 - weibo_crawler - INFO - ø™ º≤…ºØŒ¢≤©»»À—∞Ò
+2025-12-09 17:49:58,803 - weibo_crawler - INFO - ø™ º≤…ºØŒ¢≤©»»À—∞Ò ˝æ›
+2025-12-09 17:49:59,021 - weibo_crawler - INFO - ≥…π¶≤…ºØ52Ãı»»À—∞Ò ˝æ›
+2025-12-09 17:49:59,023 - weibo_crawler - INFO -  ˝æ›“—±£¥ÊµΩ: D:\GitProjects\py_practice\WebA\data\raw/hotsearch_result_20251209_174959.json
+2025-12-09 17:49:59,023 - weibo_crawler - INFO - »»À—∞Ò≤…ºØÕÍ≥…£¨π≤52Ãı ˝æ›£¨±£¥Ê÷¡D:\GitProjects\py_practice\WebA\data\raw/hotsearch_result_20251209_174959.json

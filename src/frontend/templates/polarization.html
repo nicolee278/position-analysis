@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>极化指标 - 网络极化分析平台</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- 自定义CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.7.0/dist/chart.min.js"></script>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="{{ url_for('overview') }}">
+                <i class="fas fa-chart-network"></i> 网络极化分析平台
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('overview') }}">
+                            <i class="fas fa-home"></i> 数据概览
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('network') }}">
+                            <i class="fas fa-project-diagram"></i> 网络可视化
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="{{ url_for('polarization') }}">
+                            <i class="fas fa-chart-line"></i> 极化指标
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主要内容 -->
+    <div class="container mt-4">
+        <!-- 页面标题 -->
+        <div class="mb-4">
+            <h1 class="page-title">
+                <i class="fas fa-chart-line"></i> 极化指标可视化
+            </h1>
+            <p class="text-muted">分析和可视化网络极化程度的各项指标</p>
+        </div>
+
+        <!-- 指标选择器 -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5 class="card-title">
+                    <i class="fas fa-filter"></i> 指标选择
+                </h5>
+            </div>
+            <div class="card-body">
+                <div class="row g-3">
+                    <div class="col-md-3">
+                        <label for="networkType" class="form-label">网络类型</label>
+                        <select class="form-select" id="networkType">
+                            <option value="overall">总体网络</option>
+                            <option value="reply">回复网络</option>
+                            <option value="retweet">转发网络</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="timeRange" class="form-label">时间范围</label>
+                        <select class="form-select" id="timeRange">
+                            <option value="all">全部时间</option>
+                            <option value="7days">最近7天</option>
+                            <option value="30days">最近30天</option>
+                            <option value="90days">最近90天</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="chartType" class="form-label">图表类型</label>
+                        <select class="form-select" id="chartType">
+                            <option value="bar">柱状图</option>
+                            <option value="line">折线图</option>
+                            <option value="radar">雷达图</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <button id="refreshCharts" class="btn btn-primary mt-4">
+                            <i class="fas fa-sync-alt"></i> 刷新数据
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 极化指标卡片 -->
+        <div class="row g-4 mb-4">
+            <!-- 同质性系数 -->
+            <div class="col-md-3">
+                <div class="card text-white bg-primary h-100">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h5 class="card-title">
+                                    <i class="fas fa-users"></i> 同质性系数
+                                </h5>
+                                <p class="card-text fs-3" id="assortativity">-</p>
+                            </div>
+                            <div class="icon-circle">
+                                <i class="fas fa-chart-pie fa-2x"></i>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <small>值越大表示网络同质性越强</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- E-I指标 -->
+            <div class="col-md-3">
+                <div class="card text-white bg-success h-100">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h5 class="card-title">
+                                    <i class="fas fa-arrows-alt-h"></i> E-I指标
+                                </h5>
+                                <p class="card-text fs-3" id="eiIndex">-</p>
+                            </div>
+                            <div class="icon-circle">
+                                <i class="fas fa-balance-scale fa-2x"></i>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <small>正值表示组内互动多，负值表示组间互动多</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 聚类系数 -->
+            <div class="col-md-3">
+                <div class="card text-white bg-warning h-100">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h5 class="card-title">
+                                    <i class="fas fa-network-wired"></i> 聚类系数
+                                </h5>
+                                <p class="card-text fs-3" id="clusteringCoefficient">-</p>
+                            </div>
+                            <div class="icon-circle">
+                                <i class="fas fa-circle-notch fa-2x"></i>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <small>值越大表示网络结构越紧密</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 模块度 -->
+            <div class="col-md-3">
+                <div class="card text-white bg-danger h-100">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h5 class="card-title">
+                                    <i class="fas fa-cubes"></i> 模块度
+                                </h5>
+                                <p class="card-text fs-3" id="modularity">-</p>
+                            </div>
+                            <div class="icon-circle">
+                                <i class="fas fa-layer-group fa-2x"></i>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <small>值越大表示社区结构越明显</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 图表区域 -->
+        <div class="row g-4">
+            <!-- 互动矩阵 -->
+            <div class="col-lg-6">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="card-title">
+                            <i class="fas fa-table"></i> 互动矩阵
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <canvas id="interactionMatrix" width="400" height="400"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 极化趋势 -->
+            <div class="col-lg-6">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="card-title">
+                            <i class="fas fa-chart-line"></i> 极化趋势
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <canvas id="polarizationTrend" width="400" height="200"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 立场分布 -->
+            <div class="col-lg-6">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="card-title">
+                            <i class="fas fa-pie-chart"></i> 立场分布
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <canvas id="stanceDistribution" width="400" height="400"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 指标雷达图 -->
+            <div class="col-lg-6">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="card-title">
+                            <i class="fas fa-chart-radar"></i> 指标综合雷达图
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <canvas id="polarizationRadar" width="400" height="400"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer mt-5 py-3 bg-dark text-white">
+        <div class="container text-center">
+            <span>&copy; 2023 网络极化分析平台 | 基于Python & Flask开发</span>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- 自定义JS -->
+    <script src="{{ url_for('static', filename='js/polarization.js') }}"></script>
+</body>
+</html>
