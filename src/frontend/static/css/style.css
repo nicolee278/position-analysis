@@ -1,181 +1,325 @@
-/* 全局样式 */
+/* Custom Styles for Echo Analysis Platform */
+
+/* Global Styles */
 body {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
     background-color: #f8f9fa;
     color: #343a40;
 }
 
-/* 导航栏 */
+/* Navbar Styles */
 .navbar {
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
 }
 
-/* 卡片样式 */
+.navbar-brand {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.navbar-brand i {
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    color: #495057;
+    font-weight: 500;
+    margin-left: 1rem;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #177ddc;
+}
+
+/* Card Styles */
 .card {
     border: none;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
     border-radius: 8px;
-    margin-bottom: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
 }
 
 .card-header {
     background-color: #ffffff;
     border-bottom: 1px solid #e9ecef;
     border-radius: 8px 8px 0 0 !important;
-    font-weight: 500;
 }
 
-/* 统计卡片 */
-.card.text-white.bg-primary, 
-.card.text-white.bg-success, 
-.card.text-white.bg-info, 
-.card.text-white.bg-warning {
-    border-radius: 8px;
-    overflow: hidden;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+.card-body {
+    padding: 1.5rem;
 }
 
-.card.text-white.bg-primary:hover, 
-.card.text-white.bg-success:hover, 
-.card.text-white.bg-info:hover, 
-.card.text-white.bg-warning:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+/* Stats Cards */
+.stat-icon {
+    font-size: 1.5rem;
 }
 
-/* 表格样式 */
-.table {
-    margin-bottom: 0;
+.stat-icon i {
+    font-size: 1.8rem;
 }
 
-.table th {
-    background-color: #f8f9fa;
-    border-top: none;
-    font-weight: 600;
-    text-align: center;
+/* Progress Bars */
+.progress {
+    border-radius: 3px;
+    background-color: #e9ecef;
 }
 
-.table td {
-    text-align: center;
-    vertical-align: middle;
+.progress-bar {
+    border-radius: 3px;
 }
 
-/* 分页样式 */
-.pagination .page-link {
-    color: #0d6efd;
-    border: 1px solid #dee2e6;
+/* Button Styles */
+.btn {
     border-radius: 6px;
-    margin: 0 2px;
+    font-weight: 500;
     transition: all 0.2s ease;
 }
 
-.pagination .page-link:hover {
-    color: #0b5ed7;
-    background-color: #e9ecef;
-    border-color: #dee2e6;
-    transform: translateY(-1px);
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+.btn-primary {
+    background-color: #177ddc;
+    border-color: #177ddc;
 }
 
-.pagination .page-item.active .page-link {
-    background-color: #0d6efd;
-    border-color: #0d6efd;
-    transform: translateY(-1px);
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+.btn-primary:hover {
+    background-color: #1368b3;
+    border-color: #1368b3;
 }
 
-/* 下拉菜单 */
-.dropdown-menu {
-    border-radius: 8px;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
-    border: none;
+.btn-outline-primary {
+    border-color: #177ddc;
+    color: #177ddc;
 }
 
-.dropdown-item {
-    transition: background-color 0.2s ease;
+.btn-outline-primary:hover {
+    background-color: #177ddc;
+    border-color: #177ddc;
+    color: white;
 }
 
-.dropdown-item:hover {
-    background-color: #f8f9fa;
+/* Chart Controls */
+.chart-controls {
+    display: flex;
+    gap: 0.5rem;
 }
 
-/* 图表容器 */
-.chart-container {
-    position: relative;
-    height: 300px;
-    width: 100%;
+.chart-controls .btn {
+    font-size: 0.875rem;
 }
 
-/* 网络可视化 */
-#network-container {
-    height: 600px;
-    border: 1px solid #e9ecef;
-    border-radius: 8px;
-    background-color: #ffffff;
+.chart-controls .btn.active {
+    background-color: #177ddc;
+    border-color: #177ddc;
+    color: white;
 }
 
-/* 极化指标卡片 */
-.metric-card {
-    background-color: #ffffff;
-    border-radius: 8px;
-    padding: 1.5rem;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+/* Network Controls */
+.network-controls {
+    display: flex;
+    gap: 0.5rem;
 }
 
-.metric-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+.network-controls .btn {
+    font-size: 0.875rem;
+}
+
+/* Form Controls */
+.form-control {
+    border-radius: 6px;
+    border: 1px solid #dee2e6;
+    transition: all 0.2s ease;
+}
+
+.form-control:focus {
+    border-color: #177ddc;
+    box-shadow: 0 0 0 0.2rem rgba(23, 125, 220, 0.25);
+}
+
+.form-select {
+    border-radius: 6px;
+    border: 1px solid #dee2e6;
+}
+
+.form-select:focus {
+    border-color: #177ddc;
+    box-shadow: 0 0 0 0.2rem rgba(23, 125, 220, 0.25);
+}
+
+/* Metric Items */
+.metric-item {
+    margin-bottom: 1.5rem;
 }
 
 .metric-value {
-    font-size: 2.5rem;
-    font-weight: 700;
-    color: #0d6efd;
-    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #2c3e50;
 }
 
-.metric-label {
-    font-size: 0.9rem;
-    color: #6c757d;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
+/* Event List */
+.event-item {
+    transition: background-color 0.2s ease;
 }
 
-/* 响应式设计 */
-@media (max-width: 768px) {
-    .card.text-white .card-text.display-4 {
-        font-size: 2rem;
-    }
-    
-    .metric-value {
-        font-size: 2rem;
-    }
-    
-    #network-container {
-        height: 400px;
-    }
+.event-item:hover {
+    background-color: #f8f9fa;
+    border-radius: 6px;
 }
 
-/* 加载动画 */
-.loading {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 200px;
-    font-size: 1.2rem;
-    color: #6c757d;
+.event-title {
+    font-weight: 600;
+    color: #2c3e50;
 }
 
-/* 数据为空提示 */
-.empty-state {
-    text-align: center;
-    padding: 3rem 1rem;
-    color: #6c757d;
+.event-description {
+    line-height: 1.5;
 }
 
-.empty-state i {
-    font-size: 4rem;
+/* Footer Styles */
+.footer {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    background-color: #ffffff;
+    border-top: 1px solid #e9ecef;
+}
+
+.footer h6 {
+    color: #495057;
+    font-weight: 600;
     margin-bottom: 1rem;
-    color: #dee2e6;
+}
+
+.footer a {
+    color: #6c757d;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer a:hover {
+    color: #177ddc;
+}
+
+.social-links a {
+    font-size: 1.2rem;
+    margin-right: 1rem;
+}
+
+/* Badge Styles */
+.badge {
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+/* Network Visualization */
+.network-placeholder {
+    opacity: 0.7;
+}
+
+/* Analysis Results */
+.analysis-results {
+    border: 1px solid #e9ecef;
+    border-radius: 6px;
+}
+
+.analysis-results .list-group-item {
+    transition: background-color 0.2s ease;
+}
+
+.analysis-results .list-group-item:hover {
+    background-color: #e9ecef;
+    cursor: pointer;
+}
+
+/* Chart Containers */
+.chart-container {
+    margin-bottom: 1.5rem;
+}
+
+/* Custom Colors */
+.text-primary {
+    color: #177ddc !important;
+}
+
+.text-purple {
+    color: #6f42c1 !important;
+}
+
+.text-green {
+    color: #28a745 !important;
+}
+
+.bg-primary {
+    background-color: #177ddc !important;
+}
+
+.bg-purple {
+    background-color: #6f42c1 !important;
+}
+
+.bg-green {
+    background-color: #28a745 !important;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .card-body {
+        padding: 1rem;
+    }
+    
+    .chart-controls,
+    .network-controls {
+        flex-wrap: wrap;
+    }
+    
+    .chart-controls .btn,
+    .network-controls .btn {
+        font-size: 0.75rem;
+        padding: 0.25rem 0.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .card {
+        margin-bottom: 1rem;
+    }
+    
+    .card-body {
+        padding: 1rem;
+    }
+    
+    h1 {
+        font-size: 1.75rem;
+    }
+    
+    h3 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Loading States */
+.loading {
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+.loading::after {
+    content: '';
+    display: inline-block;
+    width: 1rem;
+    height: 1rem;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #177ddc;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-left: 0.5rem;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
 }
