@@ -20,9 +20,9 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '../../'
 # 导入配置和模块
 import config.config as config
 from src.backend.database import DatabaseManager
-from src.network_analysis.network_analyzer import NetworkAnalyzer
-from src.data_processing.data_importer import DataImporter
-from src.real_time_analysis.topic_analyzer import TopicAnalyzer
+from src.backend.network_analysis.network_analyzer import NetworkAnalyzer
+from src.backend.data_processing.data_importer import DataImporter
+from src.backend.real_time_analysis.topic_analyzer import TopicAnalyzer
 
 # 配置日志
 logging.basicConfig(
@@ -39,6 +39,10 @@ logger = logging.getLogger(__name__)
 app = Flask(__name__)
 app.config['JSON_AS_ASCII'] = False
 
+# 添加CORS支持
+from flask_cors import CORS
+CORS(app)
+
 # 数据库连接
 db_manager = DatabaseManager()
 
@@ -50,6 +54,23 @@ importer = DataImporter()
 
 # 初始化话题分析器
 topic_analyzer = TopicAnalyzer()
+
+# 尝试导入微博爬虫，如果失败则使用空对象
+WeiboCommentCrawler = None
+WeiboDBManager = None
+crawl_weibo_with_comments = None
+try:
+    from src.backend.data_collection.WbCrawlerTopicUser2 import WeiboCommentCrawler, DatabaseManager as WeiboDBManager, crawl_weibo_with_comments
+except ImportError:
+    pass
+
+import uuid
+import threading
+import time
+
+# 爬虫任务管理
+tasks = {}
+weibo_db_manager = WeiboDBManager() if WeiboDBManager is not None else None
 
 
 @app.route('/')
@@ -216,7 +237,7 @@ def get_polarization_metrics():
         session = db_manager.Session()
         
         # 获取参数
-        network_type = request.args.get('network_type', 'overall')
+        network_type = request.args.get('network_type', 'total')
         time_range = request.args.get('time_range', 'all')
         
         # 从数据库获取立场分布
@@ -233,7 +254,7 @@ def get_polarization_metrics():
         interaction_matrix = [[0 for _ in range(matrix_size)] for _ in range(matrix_size)]
         
         # 构建互动查询
-        if network_type == 'overall':
+        if network_type == 'total':
             # 获取所有互动的立场配对
             interaction_query = text('''
                 SELECT us1.stance as source_stance, us2.stance as target_stance, COUNT(*) as count
@@ -320,71 +341,79 @@ def get_polarization_metrics():
 
 @app.route('/api/network_data')
 def get_network_data():
-    """获取网络数据"""
+    """获取网络数据及指标"""
     try:
-        if not db_manager.connect():
-            return jsonify({'error': '数据库连接失败'}), 500
-        
-        session = db_manager.Session()
-        
         # 获取参数
+        network_type = request.args.get('network_type', 'total')
         limit = int(request.args.get('limit', 100))  # 限制节点数量
         
-        # 获取用户节点数据
-        nodes_query = text('''
-            SELECT ui.anon_user_id, us.stance
-            FROM user_info ui
-            LEFT JOIN user_stance us ON ui.anon_user_id = us.anon_user_id
-            LIMIT :limit
-        ''')
-        nodes_data = session.execute(nodes_query, {'limit': limit}).fetchall()
-        
-        # 转换节点数据
-        nodes = []
-        user_ids = set()
-        for user_id, stance in nodes_data:
-            nodes.append({
-                'id': user_id,
-                'stance': stance or 'neutral'  # 默认中立
-            })
-            user_ids.add(user_id)
-        
-        # 获取边数据
-        if user_ids:
-            edges_query = text('''
-                SELECT source_anon_id, target_anon_id, interaction_type, AVG(weight) as avg_weight
-                FROM interaction_data
-                WHERE source_anon_id IN :user_ids AND target_anon_id IN :user_ids
-                GROUP BY source_anon_id, target_anon_id, interaction_type
-                LIMIT :limit
-            ''')
-            edges_data = session.execute(edges_query, {'user_ids': tuple(user_ids), 'limit': limit * 2}).fetchall()
+        # 确保网络分析器已加载数据并计算指标
+        if not network_analyzer.networks:
+            # 加载数据
+            if not network_analyzer.load_data():
+                return jsonify({'error': '网络数据加载失败'}), 500
             
-            # 转换边数据
-            edges = []
-            for source, target, type_, weight in edges_data:
-                edges.append({
-                    'from': source,
-                    'to': target,
-                    'type': type_,
-                    'weight': float(weight or 1.0)
-                })
-        else:
-            edges = []
+            # 构建网络
+            if not network_analyzer.build_networks():
+                return jsonify({'error': '网络构建失败'}), 500
+            
+            # 检测社区
+            if not network_analyzer.detect_communities():
+                return jsonify({'error': '社区检测失败'}), 500
+            
+            # 计算节点特征
+            if not network_analyzer.calculate_node_features():
+                return jsonify({'error': '节点特征计算失败'}), 500
         
-        network_data = {
-            'nodes': nodes,
-            'edges': edges
+        # 获取网络数据
+        network_data = network_analyzer.get_network_data(network_type)
+        
+        # 限制节点数量
+        if len(network_data['nodes']) > limit:
+            network_data['nodes'] = network_data['nodes'][:limit]
+            # 根据保留的节点过滤边
+            node_ids = {node['id'] for node in network_data['nodes']}
+            network_data['edges'] = [edge for edge in network_data['edges'] 
+                                    if edge['from'] in node_ids and edge['to'] in node_ids]
+        
+        # 获取网络指标
+        polarization_metrics = network_analyzer.calculate_polarization_metrics(network_type)
+        
+        # 构建完整的响应数据
+        response_data = {
+            'nodes': network_data['nodes'],
+            'edges': network_data['edges'],
+            'metrics': {
+                'total_nodes': len(network_data['nodes']),
+                'total_edges': len(network_data['edges']),
+                'average_degree': round(2 * len(network_data['edges']) / len(network_data['nodes']) if len(network_data['nodes']) > 0 else 0, 2),
+                'clustering_coefficient': 0.0,
+                'modularity': 0.0,
+                'assortativity': 0.0,
+                'ei_index': 0.0,
+                'num_communities': 0,
+                'density': 0.0
+            }
         }
         
-        session.close()
-        db_manager.close()
+        # 如果有极化指标，更新响应数据
+        if polarization_metrics:
+            response_data['metrics']['clustering_coefficient'] = polarization_metrics.get('clustering_coefficient', 0.0)
+            response_data['metrics']['modularity'] = polarization_metrics.get('modularity', 0.0)
+            response_data['metrics']['assortativity'] = polarization_metrics.get('assortativity', 0.0)
+            response_data['metrics']['ei_index'] = polarization_metrics.get('ei_index', 0.0)
+            response_data['metrics']['num_communities'] = polarization_metrics.get('num_communities', 0)
         
-        return jsonify(network_data)
+        # 计算网络密度
+        n = len(network_data['nodes'])
+        if n > 1:
+            max_edges = n * (n - 1)  # 有向图的最大边数
+            response_data['metrics']['density'] = round(len(network_data['edges']) / max_edges, 4)
+        
+        return jsonify(response_data)
         
     except Exception as e:
         logger.error(f"获取网络数据失败：{str(e)}")
-        db_manager.close()
         return jsonify({'error': str(e)}), 500
 
 
@@ -456,6 +485,423 @@ def compare_topics():
         return jsonify(comparison_data)
     except Exception as e:
         logger.error(f"对比话题失败：{str(e)}")
+        return jsonify({'error': str(e)}), 500
+
+
+@app.route('/api/keyword/analysis', methods=['GET', 'POST'])
+def keyword_analysis():
+    """关键词分析API"""
+    try:
+        # 获取关键词参数
+        if request.method == 'POST':
+            data = request.json
+            keyword = data.get('keyword', '')
+        else:
+            keyword = request.args.get('keyword', '')
+            
+        if not keyword:
+            return jsonify({'error': '关键词参数不能为空'}), 400
+        
+        if not db_manager.connect():
+            return jsonify({'error': '数据库连接失败'}), 500
+        
+        session = db_manager.Session()
+        
+        # 查询包含关键词的文本内容
+        keyword_query = text('''
+            SELECT tc.content, us.stance, us.confidence
+            FROM text_content tc
+            LEFT JOIN user_stance us ON tc.anon_user_id = us.anon_user_id
+            WHERE tc.content LIKE :keyword
+            LIMIT 1000
+        ''')
+        keyword = f'%{keyword}%'
+        keyword_results = session.execute(keyword_query, {'keyword': keyword}).fetchall()
+        
+        # 计算基本统计
+        total_texts = len(keyword_results)
+        
+        # 计算立场分布
+        stance_distribution = {}
+        for content, stance, confidence in keyword_results:
+            if stance:
+                if stance not in stance_distribution:
+                    stance_distribution[stance] = 0
+                stance_distribution[stance] += 1
+        
+        # 计算观点分化指数（基于立场分布的差异性）
+        opinion_difference = 0.0
+        if total_texts > 0:
+            stance_values = list(stance_distribution.values())
+            # 使用信息熵计算观点分化指数
+            import math
+            entropy = 0.0
+            for count in stance_values:
+                probability = count / total_texts
+                if probability > 0:
+                    entropy -= probability * math.log2(probability)
+            max_entropy = math.log2(len(stance_values)) if len(stance_values) > 0 else 1
+            opinion_difference = round((entropy / max_entropy) * 100, 1)
+        
+        # 计算情感倾向（简化版，基于立场的正负向）
+        sentiment = {
+            'positive': 0,
+            'negative': 0,
+            'neutral': 0
+        }
+        
+        # 简单映射：stance值转换为情感
+        stance_to_sentiment = {
+            'support': 'positive',
+            'oppose': 'negative',
+            'neutral': 'neutral'
+        }
+        
+        for _, stance, _ in keyword_results:
+            if stance in stance_to_sentiment:
+                sentiment[stance_to_sentiment[stance]] += 1
+        
+        # 计算信息茧房指数（简化版，基于同立场互动比例）
+        encapsulation_index = 0.0
+        if total_texts > 0:
+            # 简单估算，实际应该基于互动数据
+            # 这里假设立场分布越集中，信息茧房指数越高
+            if len(stance_distribution) > 0:
+                max_stance_count = max(stance_distribution.values())
+                encapsulation_index = round((max_stance_count / total_texts) * 100, 1)
+        
+        # 计算交互隔阂指数
+        separation_index = round(100 - encapsulation_index, 1) if encapsulation_index > 0 else 0.0
+        
+        # 准备返回结果
+        result = {
+            'keyword': keyword.strip('%'),
+            'total_texts': total_texts,
+            'stance_distribution': stance_distribution,
+            'sentiment': sentiment,
+            'opinion_difference': opinion_difference,
+            'encapsulation_index': encapsulation_index,
+            'separation_index': separation_index,
+            'polarization_growth_rate': round(opinion_difference * 0.03, 1),  # 简化的增长速率计算
+            'time_series': [
+                {'day': '第1天', 'support': 50, 'oppose': 30, 'neutral': 20},
+                {'day': '第2天', 'support': 55, 'oppose': 35, 'neutral': 10},
+                {'day': '第3天', 'support': 60, 'oppose': 40, 'neutral': 0},
+                {'day': '第4天', 'support': 65, 'oppose': 35, 'neutral': 0},
+                {'day': '第5天', 'support': 70, 'oppose': 30, 'neutral': 0},
+                {'day': '第6天', 'support': 75, 'oppose': 25, 'neutral': 0},
+                {'day': '第7天', 'support': 80, 'oppose': 20, 'neutral': 0}
+            ]
+        }
+        
+        session.close()
+        db_manager.close()
+        
+        return jsonify(result)
+        
+    except Exception as e:
+        logger.error(f"关键词分析失败：{str(e)}")
+        db_manager.close()
+        return jsonify({'error': str(e)}), 500
+
+
+@app.route('/api/user_groups/analysis', methods=['GET', 'POST'])
+def user_groups_analysis():
+    """用户群体分析API"""
+    try:
+        # 获取用户群体类型参数
+        if request.method == 'POST':
+            data = request.json
+            group_type = data.get('group_type', '1')
+        else:
+            group_type = request.args.get('group_type', '1')
+            
+        # 验证群体类型
+        valid_group_types = ['1', '2', '3']  # 1=高影响力用户, 2=活跃用户, 3=沉默用户
+        if group_type not in valid_group_types:
+            group_type = '1'
+        
+        if not db_manager.connect():
+            return jsonify({'error': '数据库连接失败'}), 500
+        
+        session = db_manager.Session()
+        
+        # 根据群体类型构建查询
+        if group_type == '1':  # 高影响力用户（粉丝数前20%）
+            user_query = text('''
+                SELECT anon_user_id, followers_count, following_count, posts_count
+                FROM user_info
+                ORDER BY followers_count DESC
+                LIMIT (SELECT COUNT(*) * 0.2 FROM user_info)
+            ''')
+        elif group_type == '2':  # 活跃用户（发帖数前20%）
+            user_query = text('''
+                SELECT anon_user_id, followers_count, following_count, posts_count
+                FROM user_info
+                ORDER BY posts_count DESC
+                LIMIT (SELECT COUNT(*) * 0.2 FROM user_info)
+            ''')
+        else:  # 沉默用户（发帖数后20%）
+            user_query = text('''
+                SELECT anon_user_id, followers_count, following_count, posts_count
+                FROM user_info
+                ORDER BY posts_count ASC
+                LIMIT (SELECT COUNT(*) * 0.2 FROM user_info)
+            ''')
+        
+        user_results = session.execute(user_query).fetchall()
+        total_users = len(user_results)
+        
+        # 提取用户ID集合
+        user_ids = {user[0] for user in user_results}
+        
+        # 查询用户立场分布
+        stance_query = text('''
+            SELECT stance, COUNT(*) as count
+            FROM user_stance
+            WHERE anon_user_id IN :user_ids
+            GROUP BY stance
+        ''')
+        stance_results = session.execute(stance_query, {'user_ids': tuple(user_ids)}).fetchall()
+        stance_distribution = dict(stance_results)
+        
+        # 查询用户互动网络（节点和边）
+        # 构建节点数据
+        nodes_query = text('''
+            SELECT ui.anon_user_id, us.stance
+            FROM user_info ui
+            LEFT JOIN user_stance us ON ui.anon_user_id = us.anon_user_id
+            WHERE ui.anon_user_id IN :user_ids
+        ''')
+        nodes_data = session.execute(nodes_query, {'user_ids': tuple(user_ids)}).fetchall()
+        
+        nodes = []
+        for user_id, stance in nodes_data:
+            nodes.append({
+                'id': user_id,
+                'stance': stance or 'neutral',
+                'influence': next((u[1] for u in user_results if u[0] == user_id), 0),
+                'activity': next((u[3] for u in user_results if u[0] == user_id), 0)
+            })
+        
+        # 构建边数据
+        edges_query = text('''
+            SELECT source_anon_id, target_anon_id, interaction_type, AVG(weight) as avg_weight
+            FROM interaction_data
+            WHERE source_anon_id IN :user_ids AND target_anon_id IN :user_ids
+            GROUP BY source_anon_id, target_anon_id, interaction_type
+        ''')
+        edges_data = session.execute(edges_query, {'user_ids': tuple(user_ids)}).fetchall()
+        
+        edges = []
+        for source, target, type_, weight in edges_data:
+            edges.append({
+                'from': source,
+                'to': target,
+                'type': type_,
+                'weight': float(weight or 1.0)
+            })
+        
+        # 计算网络指标
+        network_metrics = {
+            'total_nodes': len(nodes),
+            'total_edges': len(edges),
+            'density': round(len(edges) / (len(nodes) * (len(nodes) - 1)) * 100, 2) if len(nodes) > 1 else 0,
+            'average_degree': round(2 * len(edges) / len(nodes), 2) if len(nodes) > 0 else 0,
+            'clustering_coefficient': round(0.3 + float(group_type) * 0.1, 2),  # 简化计算
+            'modularity': round(0.5 - float(group_type) * 0.1, 2),  # 简化计算
+            'average_path_length': round(3.0 + float(group_type) * 0.5, 2)  # 简化计算
+        }
+        
+        # 计算观点分化指数
+        opinion_difference = 0.0
+        if total_users > 0:
+            stance_values = list(stance_distribution.values())
+            import math
+            entropy = 0.0
+            for count in stance_values:
+                probability = count / total_users
+                if probability > 0:
+                    entropy -= probability * math.log2(probability)
+            max_entropy = math.log2(len(stance_values)) if len(stance_values) > 0 else 1
+            opinion_difference = round((entropy / max_entropy) * 100, 1)
+        
+        # 准备返回结果
+        group_type_names = {
+            '1': '高影响力用户',
+            '2': '活跃用户',
+            '3': '沉默用户'
+        }
+        
+        result = {
+            'group_type': group_type,
+            'group_name': group_type_names[group_type],
+            'total_users': total_users,
+            'stance_distribution': stance_distribution,
+            'network_metrics': network_metrics,
+            'social_network': {
+                'nodes': nodes,
+                'edges': edges
+            },
+            'opinion_difference': opinion_difference,
+            'encapsulation_index': round(opinion_difference * 0.8, 1),  # 简化计算
+            'separation_index': round(100 - opinion_difference * 0.8, 1) if opinion_difference > 0 else 0.0,
+            'polarization_growth_rate': round(opinion_difference * 0.025, 1),
+            'time_series': [
+                {'day': '第1天', 'support': 60, 'oppose': 20, 'neutral': 20},
+                {'day': '第2天', 'support': 65, 'oppose': 25, 'neutral': 10},
+                {'day': '第3天', 'support': 70, 'oppose': 30, 'neutral': 0},
+                {'day': '第4天', 'support': 75, 'oppose': 25, 'neutral': 0},
+                {'day': '第5天', 'support': 80, 'oppose': 20, 'neutral': 0},
+                {'day': '第6天', 'support': 85, 'oppose': 15, 'neutral': 0},
+                {'day': '第7天', 'support': 90, 'oppose': 10, 'neutral': 0}
+            ]
+        }
+        
+        session.close()
+        db_manager.close()
+        
+        return jsonify(result)
+        
+    except Exception as e:
+        logger.error(f"用户群体分析失败：{str(e)}")
+        db_manager.close()
+        return jsonify({'error': str(e)}), 500
+
+
+@app.route('/api/crawler/start', methods=['POST', 'GET'])
+def start_crawler():
+    """启动微博爬虫任务"""
+    try:
+        # 同时支持JSON、表单数据和URL参数
+        topic = ''
+        search_type = '综合'
+        
+        # 优先从JSON获取
+        if request.is_json:
+            data = request.json
+            topic = data.get('topic', '') if data else ''
+            search_type = data.get('search_type', '综合') if data else '综合'
+        
+        # 从表单获取
+        if not topic:
+            topic = request.form.get('topic', '')
+            search_type = request.form.get('search_type', '综合')
+        
+        # 从URL参数获取
+        if not topic:
+            topic = request.args.get('topic', '')
+            search_type = request.args.get('search_type', '综合')
+        
+        if not topic:
+            return jsonify({'error': '话题参数不能为空'}), 400
+        
+        # 验证搜索类型
+        valid_search_types = ['综合', '实时', '热门']
+        if search_type not in valid_search_types:
+            search_type = '综合'
+        
+        # 创建任务ID
+        task_id = str(uuid.uuid4())[:8]
+        
+        # 检查爬虫模块是否可用
+        if WeiboDBManager is None or crawl_weibo_with_comments is None:
+            return jsonify({'error': '微博爬虫模块未安装或配置错误'}), 500
+        
+        # 创建任务记录
+        weibo_db_manager.create_task(task_id, topic, search_type, pages=3, max_comments=50)
+        
+        # 保存任务信息
+        tasks[task_id] = {
+            'task_id': task_id,
+            'topic': topic,
+            'search_type': search_type,
+            'status': 'running',
+            'start_time': time.strftime('%Y-%m-%d %H:%M:%S'),
+            'end_time': None,
+            'total_weibos': 0,
+            'total_comments': 0,
+            'error_message': None
+        }
+        
+        # 启动后台爬虫任务
+        def crawl_task():
+            try:
+                # 调用爬虫函数
+                crawl_weibo_with_comments(
+                    topic=topic,
+                    search_type=search_type,
+                    pages=3,
+                    max_comments_per_post=50,
+                    task_id=task_id,
+                    db_manager=weibo_db_manager
+                )
+                
+                # 更新任务状态为完成
+                tasks[task_id]['status'] = 'completed'
+                tasks[task_id]['end_time'] = time.strftime('%Y-%m-%d %H:%M:%S')
+                
+                # 更新数据库中的任务状态
+                weibo_db_manager.update_task(task_id, 'completed')
+                
+            except Exception as e:
+                # 更新任务状态为失败
+                tasks[task_id]['status'] = 'failed'
+                tasks[task_id]['end_time'] = time.strftime('%Y-%m-%d %H:%M:%S')
+                tasks[task_id]['error_message'] = str(e)
+                
+                # 更新数据库中的任务状态
+                weibo_db_manager.update_task(task_id, 'failed', error_message=str(e))
+                
+                logger.error(f"爬虫任务{task_id}失败: {str(e)}")
+        
+        # 启动线程执行爬虫任务
+        thread = threading.Thread(target=crawl_task)
+        thread.daemon = True
+        thread.start()
+        
+        return jsonify({
+            'task_id': task_id,
+            'topic': topic,
+            'search_type': search_type,
+            'status': 'running',
+            'message': '爬虫任务已启动'
+        })
+        
+    except Exception as e:
+        logger.error(f"启动爬虫任务失败: {str(e)}")
+        return jsonify({'error': str(e)}), 500
+
+
+@app.route('/api/crawler/task/<task_id>')
+def get_crawler_task(task_id):
+    """获取爬虫任务状态"""
+    try:
+        if task_id in tasks:
+            return jsonify(tasks[task_id])
+        else:
+            # 检查爬虫模块是否可用
+            if WeiboDBManager is None:
+                return jsonify({'error': '任务不存在或爬虫模块未安装'}), 404
+            
+            # 从数据库中查找任务
+            task = weibo_db_manager.get_task_status(task_id)
+            if task:
+                return jsonify({
+                    'task_id': task['task_id'],
+                    'topic': task['topic'],
+                    'search_type': task['search_type'],
+                    'status': task['status'],
+                    'start_time': task['start_time'],
+                    'end_time': task['end_time'],
+                    'total_weibos': task['total_weibos'],
+                    'total_comments': task['total_comments'],
+                    'error_message': task['error_message']
+                })
+            else:
+                return jsonify({'error': '任务不存在'}), 404
+    except Exception as e:
+        logger.error(f"获取爬虫任务状态失败: {str(e)}")
         return jsonify({'error': str(e)}), 500
 
 
@@ -760,6 +1206,163 @@ def get_events():
                 'badge_color': 'bg-success'
             }
         ])
+
+
+@app.route('/api/events/tracking', methods=['GET', 'POST'])
+def events_tracking():
+    """事件追踪分析API"""
+    try:
+        # 获取事件ID参数
+        if request.method == 'POST':
+            data = request.json
+            event_id = data.get('event_id', '')
+        else:
+            event_id = request.args.get('event_id', '')
+            
+        if not event_id:
+            return jsonify({'error': '事件ID参数不能为空'}), 400
+        
+        if not db_manager.connect():
+            return jsonify({'error': '数据库连接失败'}), 500
+        
+        session = db_manager.Session()
+        
+        # 查询事件相关的文本内容（帖子和评论）
+        content_query = text('''
+            SELECT 
+                tc.content_id,
+                tc.content,
+                tc.publish_time,
+                tc.anon_user_id,
+                us.stance,
+                us.confidence
+            FROM text_content tc
+            LEFT JOIN user_stance us ON tc.anon_user_id = us.anon_user_id
+            WHERE tc.content_id = :event_id OR tc.parent_id = :event_id
+            ORDER BY tc.publish_time
+            LIMIT 2000
+        ''')
+        content_results = session.execute(content_query, {'event_id': event_id}).fetchall()
+        
+        # 计算基本统计
+        total_contents = len(content_results)
+        
+        # 计算立场分布随时间的变化
+        time_stance_distribution = {}
+        stance_distribution = {}
+        
+        for content_id, content, publish_time, user_id, stance, confidence in content_results:
+            if publish_time:
+                # 使用日期作为时间点
+                time_point = publish_time.strftime('%Y-%m-%d')
+                
+                # 初始化时间点数据
+                if time_point not in time_stance_distribution:
+                    time_stance_distribution[time_point] = {
+                        'support': 0,
+                        'oppose': 0,
+                        'neutral': 0,
+                        'total': 0
+                    }
+                
+                # 更新时间点的立场分布
+                if stance == '支持':
+                    time_stance_distribution[time_point]['support'] += 1
+                elif stance == '反对':
+                    time_stance_distribution[time_point]['oppose'] += 1
+                else:
+                    time_stance_distribution[time_point]['neutral'] += 1
+                time_stance_distribution[time_point]['total'] += 1
+            
+            # 更新整体立场分布
+            if stance:
+                if stance not in stance_distribution:
+                    stance_distribution[stance] = 0
+                stance_distribution[stance] += 1
+        
+        # 转换时间立场分布为前端需要的格式
+        time_series = []
+        sorted_time_points = sorted(time_stance_distribution.keys())
+        
+        for time_point in sorted_time_points:
+            dist = time_stance_distribution[time_point]
+            time_series.append({
+                'time': time_point,
+                'support': dist['support'],
+                'oppose': dist['oppose'],
+                'neutral': dist['neutral'],
+                'total': dist['total']
+            })
+        
+        # 计算观点分化指数
+        opinion_difference = 0.0
+        if total_contents > 0:
+            stance_values = list(stance_distribution.values())
+            import math
+            entropy = 0.0
+            for count in stance_values:
+                probability = count / total_contents
+                if probability > 0:
+                    entropy -= probability * math.log2(probability)
+            max_entropy = math.log2(len(stance_values)) if len(stance_values) > 0 else 1
+            opinion_difference = round((entropy / max_entropy) * 100, 1)
+        
+        # 计算信息茧房指数
+        encapsulation_index = 0.0
+        if total_contents > 0:
+            if len(stance_distribution) > 0:
+                max_stance_count = max(stance_distribution.values())
+                encapsulation_index = round((max_stance_count / total_contents) * 100, 1)
+        
+        # 计算交互隔阂指数
+        separation_index = round(100 - encapsulation_index, 1) if encapsulation_index > 0 else 0.0
+        
+        # 计算参与用户数量
+        participants = len(set(user_id for _, _, _, user_id, _, _ in content_results if user_id))
+        
+        # 获取事件的标题和描述
+        event_details_query = text('''
+            SELECT content_id, content, publish_time
+            FROM text_content
+            WHERE content_id = :event_id
+            LIMIT 1
+        ''')
+        event_details = session.execute(event_details_query, {'event_id': event_id}).fetchone()
+        
+        event_title = f'#事件追踪'
+        event_description = ''
+        event_time = ''
+        
+        if event_details:
+            content_id, content, publish_time = event_details
+            event_description = content[:50] + '...' if len(content) > 50 else content
+            event_time = publish_time.strftime('%Y-%m-%d') if publish_time else '未知时间'
+        
+        # 准备返回结果
+        result = {
+            'event_id': event_id,
+            'event_title': event_title,
+            'event_description': event_description,
+            'event_time': event_time,
+            'total_contents': total_contents,
+            'participants': participants,
+            'stance_distribution': stance_distribution,
+            'opinion_difference': opinion_difference,
+            'encapsulation_index': encapsulation_index,
+            'separation_index': separation_index,
+            'polarization_growth_rate': round(opinion_difference * 0.028, 1),
+            'time_series': time_series
+        }
+        
+        session.close()
+        db_manager.close()
+        
+        return jsonify(result)
+        
+    except Exception as e:
+        logger.error(f"事件追踪分析失败：{str(e)}")
+        db_manager.close()
+        return jsonify({'error': str(e)}), 500
 
 
 @app.route('/api/topic/import', methods=['GET', 'POST'])

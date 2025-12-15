@@ -81,22 +81,7 @@
                 </div>
             </div>
             
-            <!-- Trending Polarization Events -->
-            <div class="card shadow-sm mt-4">
-                <div class="card-header">
-                    <h5 class="card-title mb-0">热点极化事件</h5>
-                    <a href="#" class="text-primary small float-end">查看全部</a>
-                </div>
-                <div class="card-body">
-                    <div class="event-list" id="eventList">
-                        <!-- 热点极化事件将通过JavaScript动态加载 -->
-                        <div class="text-center py-4">
-                            <i class="fa fa-spinner fa-spin text-muted"></i>
-                            <p class="text-muted small mt-2">正在加载热点事件...</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <!-- Removed Trending Polarization Events section -->
         </div>
     </div>
 {% endblock %}
@@ -164,55 +149,7 @@
                 });
         }
         
-        // 加载热点极化事件
-        function loadEvents() {
-            fetch('/api/events')
-                .then(response => response.json())
-                .then(events => {
-                    const eventList = document.getElementById('eventList');
-                    
-                    if (events.length === 0) {
-                        eventList.innerHTML = '<p class="text-muted small">暂无热点极化事件数据</p>';
-                        return;
-                    }
-                    
-                    // 生成事件列表HTML
-                    const eventsHTML = events.map(event => {
-                        // 根据热度获取对应的badge颜色
-                        let badgeColor = 'bg-secondary';
-                        if (event.hot_level === '高热') badgeColor = 'bg-danger';
-                        else if (event.hot_level === '中热') badgeColor = 'bg-warning';
-                        else if (event.hot_level === '低热') badgeColor = 'bg-success';
-                        
-                        // 格式化日期
-                        const publishDate = new Date(event.publish_time);
-                        const formattedDate = publishDate.toLocaleDateString('zh-CN');
-                        
-                        return `
-                            <div class="event-item mb-3 pb-3 border-bottom">
-                                <div class="d-flex justify-content-between align-items-start">
-                                    <h6 class="event-title">#${event.title}</h6>
-                                    <span class="badge ${badgeColor}">${event.hot_level}</span>
-                                </div>
-                                <p class="event-description text-muted small mt-1">
-                                    ${event.description}
-                                </p>
-                                <div class="event-meta d-flex justify-content-between text-muted small mt-2">
-                                    <span>${formattedDate}</span>
-                                    <span>参与用户：${event.participant_count.toLocaleString()}</span>
-                                </div>
-                            </div>
-                        `;
-                    }).join('');
-                    
-                    eventList.innerHTML = eventsHTML;
-                })
-                .catch(error => {
-                    console.error('加载热点事件失败:', error);
-                    const eventList = document.getElementById('eventList');
-                    eventList.innerHTML = '<p class="text-muted small">加载热点事件失败</p>';
-                });
-        }
+        // Removed loadEvents function for Trending Polarization Events section
         
         // 更新网络指标
         function updateNetworkMetrics() {
@@ -315,7 +252,6 @@
             loadNetworkData();
             loadStats();
             loadPolarizationMetrics();
-            loadEvents();
         });
         
         // 窗口大小变化时重新绘制网络

@@ -9,6 +9,52 @@
         </div>
     </div>
 
+    <!-- Topic Selection Card -->
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <h5 class="card-title">话题选择</h5>
+            <p class="card-text">选择话题，系统将进行分析。</p>
+            
+            <div class="row g-3">
+                <!-- Database Topics -->
+                <div class="col-md-6">
+                    <select id="databaseTopics" class="form-select">
+                        <option value="">选择话题</option>
+                        <!-- 话题将通过JavaScript动态加载 -->
+                    </select>
+                </div>
+                
+                <!-- CSV Upload -->
+                <div class="col-md-3">
+                    <input type="file" id="csvUpload" accept=".csv" class="d-none">
+                    <button id="uploadCsvBtn" class="btn btn-secondary w-100">
+                        <i class="fa fa-upload"></i> 导入CSV
+                    </button>
+                </div>
+                
+                <!-- Action Button -->
+                <div class="col-md-3">
+                    <button id="startAnalysisBtn" class="btn btn-primary w-100">
+                        <i class="fa fa-play"></i> 开始分析
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Popular Topics -->
+            <div class="mt-3">
+                <h6>热门话题推荐</h6>
+                <div id="popularTopics" class="d-flex flex-wrap gap-2 mt-2">
+                    <!-- 热门话题将通过JavaScript动态加载 -->
+                </div>
+            </div>
+            
+            <!-- Task Status -->
+            <div id="crawlTaskStatus" class="mt-4 alert alert-info d-none">
+                <i class="fa fa-spinner fa-spin"></i> 任务状态：<span id="taskStatusText">准备开始</span>
+            </div>
+        </div>
+    </div>
+
     <!-- Stats Cards -->
     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 mb-4">
         <!-- Total Users -->
@@ -43,21 +89,7 @@
             </div>
         </div>
         
-        <!-- Polarization Events -->
-        <div class="col">
-            <div class="card h-100 shadow-sm">
-                <div class="card-body d-flex justify-content-between align-items-center">
-                    <div>
-                        <h6 class="card-subtitle mb-1 text-muted">极化事件</h6>
-                        <h3 class="card-title" id="totalPolarization">加载中...</h3>
-                        <p class="text-success small"><i class="fa fa-arrow-up"></i> <span id="polarizationGrowth">0</span>% 较上月</p>
-                    </div>
-                    <div class="stat-icon bg-danger bg-opacity-10 rounded-circle p-3">
-                        <i class="fa fa-fire text-danger"></i>
-                    </div>
-                </div>
-            </div>
-        </div>
+
         
         <!-- Opinion Difference -->
         <div class="col">
@@ -131,7 +163,6 @@
                     // 更新统计卡片
                     document.getElementById('totalUsers').textContent = data.total_users.toLocaleString();
                     document.getElementById('totalInteractions').textContent = data.total_interactions.toLocaleString();
-                    document.getElementById('totalPolarization').textContent = data.total_stances;
                     document.getElementById('opinionDifference').textContent = data.opinion_difference + '%'; // 从API获取观点差异度
                     
                     // 更新立场分布图
@@ -282,5 +313,313 @@
             trendChart.resize();
             stanceChart.resize();
         });
+
+        // ====== Topic Selection and Crawler Functions ======
+        
+        // Load popular topics
+        function loadPopularTopics() {
+            fetch('/api/topics/trending?limit=10')
+                .then(response => response.json())
+                .then(data => {
+                    const topicsContainer = document.getElementById('popularTopics');
+                    topicsContainer.innerHTML = '';
+                    
+                    data.forEach(topic => {
+                        const topicBadge = document.createElement('span');
+                        topicBadge.className = 'badge bg-primary bg-opacity-75 cursor-pointer';
+                        topicBadge.textContent = topic.name;
+                        topicBadge.style.marginRight = '8px';
+                        topicBadge.style.marginBottom = '4px';
+                        topicBadge.style.cursor = 'pointer';
+                        
+                        topicBadge.addEventListener('click', function() {
+                            document.getElementById('topicInput').value = topic.name;
+                        });
+                        
+                        topicsContainer.appendChild(topicBadge);
+                    });
+                })
+                .catch(error => {
+                    console.error('加载热门话题失败:', error);
+                    const topicsContainer = document.getElementById('popularTopics');
+                    topicsContainer.innerHTML = '<span class="text-muted">加载失败</span>';
+                });
+        }
+        
+        // Start crawler task
+        function startCrawlerTask() {
+            const topic = document.getElementById('topicInput').value.trim();
+            const searchType = document.getElementById('searchType').value;
+            
+            if (!topic) {
+                alert('请输入或选择一个话题');
+                return;
+            }
+            
+            const crawlBtn = document.getElementById('startCrawlBtn');
+            const statusDiv = document.getElementById('crawlTaskStatus');
+            const statusText = document.getElementById('taskStatusText');
+            
+            // Disable button and show loading state
+            crawlBtn.disabled = true;
+            crawlBtn.innerHTML = '<i class="fa fa-spinner fa-spin"></i> 爬取中...';
+            
+            // Show status div
+            statusDiv.classList.remove('d-none');
+            statusDiv.classList.add('alert-info');
+            statusText.textContent = '正在初始化爬取任务...';
+            
+            // Send request to start crawler
+            fetch(`/api/crawler/start?topic=${encodeURIComponent(topic)}&search_type=${encodeURIComponent(searchType)}`, {
+                method: 'POST'
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.error) {
+                    statusDiv.classList.remove('alert-info');
+                    statusDiv.classList.add('alert-danger');
+                    statusText.textContent = `错误: ${data.error}`;
+                    crawlBtn.disabled = false;
+                    crawlBtn.innerHTML = '<i class="fa fa-search"></i> 开始爬取';
+                    return;
+                }
+                
+                const taskId = data.task_id;
+                statusText.textContent = `任务已启动，ID: ${taskId}，正在爬取数据...`;
+                
+                // Start polling task status
+                pollTaskStatus(taskId, statusDiv, statusText, crawlBtn);
+            })
+            .catch(error => {
+                console.error('启动爬虫失败:', error);
+                statusDiv.classList.remove('alert-info');
+                statusDiv.classList.add('alert-danger');
+                statusText.textContent = `启动失败: ${error.message}`;
+                crawlBtn.disabled = false;
+                crawlBtn.innerHTML = '<i class="fa fa-search"></i> 开始爬取';
+            });
+        }
+        
+        // Poll task status
+        function pollTaskStatus(taskId, statusDiv, statusText, crawlBtn) {
+            const pollInterval = setInterval(() => {
+                fetch(`/api/crawler/task/${taskId}`)
+                .then(response => response.json())
+                .then(data => {
+                    if (data.error) {
+                        clearInterval(pollInterval);
+                        statusDiv.classList.remove('alert-info');
+                        statusDiv.classList.add('alert-danger');
+                        statusText.textContent = `错误: ${data.error}`;
+                        crawlBtn.disabled = false;
+                        crawlBtn.innerHTML = '<i class="fa fa-search"></i> 开始爬取';
+                        return;
+                    }
+                    
+                    // Update status
+                    statusText.textContent = `状态: ${data.status} - 已爬取微博 ${data.total_weibos} 条，评论 ${data.total_comments} 条`;
+                    
+                    // Check if task is completed
+                    if (data.status === 'completed') {
+                        clearInterval(pollInterval);
+                        statusDiv.classList.remove('alert-info');
+                        statusDiv.classList.add('alert-success');
+                        statusText.textContent = `爬取完成! 共获取微博 ${data.total_weibos} 条，评论 ${data.total_comments} 条。正在更新分析数据...`;
+                        
+                        // Reload stats and charts to show new data
+                        setTimeout(() => {
+                            loadStats();
+                            loadPolarizationData();
+                            statusText.textContent = `爬取完成! 共获取微博 ${data.total_weibos} 条，评论 ${data.total_comments} 条。分析数据已更新。`;
+                            crawlBtn.disabled = false;
+                            crawlBtn.innerHTML = '<i class="fa fa-search"></i> 开始爬取';
+                        }, 2000);
+                    } else if (data.status === 'failed') {
+                        clearInterval(pollInterval);
+                        statusDiv.classList.remove('alert-info');
+                        statusDiv.classList.add('alert-danger');
+                        statusText.textContent = `爬取失败: ${data.error_message || '未知错误'}`;
+                        crawlBtn.disabled = false;
+                        crawlBtn.innerHTML = '<i class="fa fa-search"></i> 开始爬取';
+                    }
+                })
+                .catch(error => {
+                    console.error('获取任务状态失败:', error);
+                    clearInterval(pollInterval);
+                    statusDiv.classList.remove('alert-info');
+                    statusDiv.classList.add('alert-danger');
+                    statusText.textContent = `获取状态失败: ${error.message}`;
+                    crawlBtn.disabled = false;
+                    crawlBtn.innerHTML = '<i class="fa fa-search"></i> 开始爬取';
+                });
+            }, 3000); // Poll every 3 seconds
+        }
+        
+        // Load topics from database
+        function loadDatabaseTopics() {
+            fetch('/api/topics/database')
+                .then(response => response.json())
+                .then(data => {
+                    const topicsSelect = document.getElementById('databaseTopics');
+                    topicsSelect.innerHTML = '<option value="">从数据库选择话题</option>';
+                    
+                    data.forEach(topic => {
+                        const option = document.createElement('option');
+                        option.value = topic.id;
+                        option.textContent = topic.name;
+                        topicsSelect.appendChild(option);
+                    });
+                })
+                .catch(error => {
+                    console.error('加载数据库话题失败:', error);
+                });
+        }
+        
+        // Handle CSV upload
+        function handleCsvUpload() {
+            const fileInput = document.getElementById('csvUpload');
+            fileInput.click();
+        }
+        
+        // Handle file selection
+        document.getElementById('csvUpload').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                const formData = new FormData();
+                formData.append('file', file);
+                
+                fetch('/api/upload/csv', {
+                    method: 'POST',
+                    body: formData
+                })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        alert('CSV文件上传成功！');
+                    } else {
+                        alert('CSV文件上传失败：' + data.error);
+                    }
+                })
+                .catch(error => {
+                    console.error('上传CSV文件失败:', error);
+                    alert('上传失败，请重试！');
+                });
+            }
+        });
+        
+        // Handle start analysis
+        function startAnalysis() {
+            const selectedTopicId = document.getElementById('databaseTopics').value;
+            
+            if (!selectedTopicId) {
+                alert('请选择一个话题或上传CSV文件');
+                return;
+            }
+            
+            const analysisBtn = document.getElementById('startAnalysisBtn');
+            const statusDiv = document.getElementById('crawlTaskStatus');
+            const statusText = document.getElementById('taskStatusText');
+            
+            // Disable button and show loading state
+            analysisBtn.disabled = true;
+            analysisBtn.innerHTML = '<i class="fa fa-spinner fa-spin"></i> 分析中...';
+            
+            // Show status div
+            statusDiv.classList.remove('d-none');
+            statusDiv.classList.add('alert-info');
+            statusText.textContent = '正在准备分析...';
+            
+            // Send request to start analysis
+            fetch(`/api/analysis/start?topic_id=${encodeURIComponent(selectedTopicId)}`, {
+                method: 'POST'
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.error) {
+                    statusDiv.classList.remove('alert-info');
+                    statusDiv.classList.add('alert-danger');
+                    statusText.textContent = `错误: ${data.error}`;
+                    analysisBtn.disabled = false;
+                    analysisBtn.innerHTML = '<i class="fa fa-play"></i> 开始分析';
+                    return;
+                }
+                
+                const taskId = data.task_id;
+                statusText.textContent = `分析任务已启动，ID: ${taskId}`;
+                
+                // Start polling task status
+                pollAnalysisStatus(taskId, statusDiv, statusText, analysisBtn);
+            })
+            .catch(error => {
+                console.error('启动分析失败:', error);
+                statusDiv.classList.remove('alert-info');
+                statusDiv.classList.add('alert-danger');
+                statusText.textContent = `启动失败: ${error.message}`;
+                analysisBtn.disabled = false;
+                analysisBtn.innerHTML = '<i class="fa fa-play"></i> 开始分析';
+            });
+        }
+        
+        // Poll analysis status
+        function pollAnalysisStatus(taskId, statusDiv, statusText, analysisBtn) {
+            const pollInterval = setInterval(() => {
+                fetch(`/api/analysis/task/${taskId}`)
+                .then(response => response.json())
+                .then(data => {
+                    if (data.error) {
+                        clearInterval(pollInterval);
+                        statusDiv.classList.remove('alert-info');
+                        statusDiv.classList.add('alert-danger');
+                        statusText.textContent = `错误: ${data.error}`;
+                        analysisBtn.disabled = false;
+                        analysisBtn.innerHTML = '<i class="fa fa-play"></i> 开始分析';
+                        return;
+                    }
+                    
+                    // Update status
+                    statusText.textContent = `状态: ${data.status} - ${data.progress || '准备中'}`;
+                    
+                    // Check if task is completed
+                    if (data.status === 'completed') {
+                        clearInterval(pollInterval);
+                        statusDiv.classList.remove('alert-info');
+                        statusDiv.classList.add('alert-success');
+                        statusText.textContent = `分析完成! ${data.result_message || '结果已准备就绪'}`;
+                        
+                        // Reload stats and charts to show new data
+                        setTimeout(() => {
+                            loadStats();
+                            loadPolarizationData();
+                            analysisBtn.disabled = false;
+                            analysisBtn.innerHTML = '<i class="fa fa-play"></i> 开始分析';
+                        }, 2000);
+                    } else if (data.status === 'failed') {
+                        clearInterval(pollInterval);
+                        statusDiv.classList.remove('alert-info');
+                        statusDiv.classList.add('alert-danger');
+                        statusText.textContent = `分析失败: ${data.error_message || '未知错误'}`;
+                        analysisBtn.disabled = false;
+                        analysisBtn.innerHTML = '<i class="fa fa-play"></i> 开始分析';
+                    }
+                })
+                .catch(error => {
+                    console.error('获取分析状态失败:', error);
+                    clearInterval(pollInterval);
+                    statusDiv.classList.remove('alert-info');
+                    statusDiv.classList.add('alert-danger');
+                    statusText.textContent = `获取状态失败: ${error.message}`;
+                    analysisBtn.disabled = false;
+                    analysisBtn.innerHTML = '<i class="fa fa-play"></i> 开始分析';
+                });
+            }, 3000); // Poll every 3 seconds
+        }
+        
+        // Event listeners
+        document.getElementById('uploadCsvBtn').addEventListener('click', handleCsvUpload);
+        document.getElementById('startAnalysisBtn').addEventListener('click', startAnalysis);
+        
+        // Load topics on page load
+        loadPopularTopics();
+        loadDatabaseTopics();
     </script>
 {% endblock %}

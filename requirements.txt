@@ -12,10 +12,3 @@ flask
 flask-sqlalchemy
 pyvis
 pytz
-logging
-json
-csv
-re
-os
-datetime
-hashlib

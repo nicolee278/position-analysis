@@ -3,8 +3,6 @@
 """
 数据库管理模块
 功能：使用SQLAlchemy ORM创建和管理SQLite数据库，实现4张核心表的创建和数据操作
-作者：WebA项目组
-时间：2024-05-05
 """
 
 import os
@@ -43,6 +41,7 @@ class UserInfo(Base):
     anon_user_id = Column(String(32), unique=True, nullable=False, index=True)
     username = Column(String(255))
     gender = Column(String(10))
+    age = Column(Integer)
     location = Column(String(100))
     description = Column(Text)
     followers_count = Column(Integer, default=0)
@@ -51,8 +50,8 @@ class UserInfo(Base):
     crawl_time = Column(DateTime, default=datetime.now)
     
     # 关系定义
-    interactions_as_source = relationship('InteractionData', foreign_keys='InteractionData.anon_source_user_id', back_populates='source_user')
-    interactions_as_target = relationship('InteractionData', foreign_keys='InteractionData.anon_target_user_id', back_populates='target_user')
+    interactions_as_source = relationship('InteractionData', foreign_keys='InteractionData.source_anon_id', back_populates='source_user')
+    interactions_as_target = relationship('InteractionData', foreign_keys='InteractionData.target_anon_id', back_populates='target_user')
     text_contents = relationship('TextContent', back_populates='user')
     user_stance = relationship('UserStance', back_populates='user', uselist=False)
     
@@ -232,15 +231,47 @@ class DatabaseManager:
         inserted_count = 0
         
         try:
-            # 使用批量插入
-            session.bulk_insert_mappings(TextContent, text_data)
-            session.commit()
-            inserted_count = len(text_data)
-            logger.info(f"成功插入{inserted_count}条文本内容")
+            # 数据完整性校验
+            valid_texts = []
+            for text in text_data:
+                # 检查content_id和content是否为空
+                if not text.get('content_id'):
+                    logger.error("文本数据缺少content_id")
+                    continue
+                if not text.get('content'):
+                    logger.error(f"文本数据content_id={text.get('content_id')}缺少content")
+                    continue
+                if text.get('content_type') not in [0, 1]:
+                    logger.error(f"文本数据content_id={text.get('content_id')}content_type无效: {text.get('content_type')}")
+                    continue
+                valid_texts.append(text)
             
-        except Exception as e:
-            logger.error(f"插入文本内容失败: {str(e)}")
-            session.rollback()
+            # 使用批量插入，处理重复键
+            from sqlalchemy.exc import IntegrityError
+            try:
+                session.bulk_insert_mappings(TextContent, valid_texts)
+                session.commit()
+                inserted_count = len(valid_texts)
+                logger.info(f"成功插入{inserted_count}条文本内容")
+            except IntegrityError as e:
+                session.rollback()
+                # 单条插入，跳过重复键
+                for text in valid_texts:
+                    try:
+                        session.bulk_insert_mappings(TextContent, [text])
+                        session.commit()
+                        inserted_count += 1
+                        logger.info(f"单条插入成功: {text.get('content_id')}")
+                    except IntegrityError:
+                        # 跳过重复记录
+                        session.rollback()
+                        logger.info(f"跳过重复记录: {text.get('content_id')}")
+                    except Exception as single_e:
+                        session.rollback()
+                        logger.error(f"单条插入失败: {text.get('content_id')}, 错误: {str(single_e)}")
+            except Exception as e:
+                logger.error(f"插入文本内容失败: {str(e)}")
+                session.rollback()
         finally:
             session.close()
         
@@ -353,21 +384,16 @@ class DatabaseManager:
         Returns:
             dict: 各表记录数统计
         """
+        from sqlalchemy import text
         session = self.Session()
         stats = {}
         
         try:
-            # 获取用户信息表统计
-            stats['user_info'] = session.query(UserInfo).count()
-            
-            # 获取互动数据表统计
-            stats['interaction_data'] = session.query(InteractionData).count()
-            
-            # 获取文本内容表统计
-            stats['text_content'] = session.query(TextContent).count()
-            
-            # 获取用户立场表统计
-            stats['user_stance'] = session.query(UserStance).count()
+            # 使用SQL直接查询记录数，避免访问不存在的字段
+            stats['user_info'] = session.execute(text("SELECT COUNT(*) FROM user_info")).scalar()
+            stats['interaction_data'] = session.execute(text("SELECT COUNT(*) FROM interaction_data")).scalar()
+            stats['text_content'] = session.execute(text("SELECT COUNT(*) FROM text_content")).scalar()
+            stats['user_stance'] = session.execute(text("SELECT COUNT(*) FROM user_stance")).scalar()
             
             logger.info(f"数据库统计信息: {stats}")
             
