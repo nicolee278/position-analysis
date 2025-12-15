@@ -1,0 +1,6 @@
+{
+    "python.analysis.extraPaths": [
+        "./src/data_collection",
+        "./src/backend/data_collection"
+    ]
+}

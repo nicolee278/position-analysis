@@ -1,0 +1,26 @@
+2025-12-15 16:56:57,077 - weibo_api - INFO - Êı¾İ¿â³õÊ¼»¯Íê³É
+2025-12-15 16:56:57,078 - weibo_api - INFO - Î¢²©ÅÀ³æAPI·şÎñÆô¶¯
+2025-12-15 16:56:57,097 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.20.184.21:5000
+2025-12-15 16:56:57,097 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-15 16:56:57,104 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 16:56:57,810 - weibo_api - INFO - Êı¾İ¿â³õÊ¼»¯Íê³É
+2025-12-15 16:56:57,812 - weibo_api - INFO - Î¢²©ÅÀ³æAPI·şÎñÆô¶¯
+2025-12-15 16:56:57,819 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 16:56:57,823 - werkzeug - INFO -  * Debugger PIN: 521-035-103
+2025-12-15 17:09:53,604 - weibo_api - INFO - Êı¾İ¿â³õÊ¼»¯Íê³É
+2025-12-15 17:09:53,607 - weibo_api - INFO - Êı¾İ¿â³õÊ¼»¯Íê³É
+2025-12-15 17:15:34,471 - weibo_api - INFO - Êı¾İ¿â³õÊ¼»¯Íê³É
+2025-12-15 17:15:34,475 - weibo_api - INFO - Êı¾İ¿â³õÊ¼»¯Íê³É
+2025-12-15 17:21:54,128 - weibo_api - INFO - Êı¾İ¿â³õÊ¼»¯Íê³É
+2025-12-15 17:21:54,130 - weibo_api - INFO - Êı¾İ¿â³õÊ¼»¯Íê³É
+2025-12-15 17:30:27,440 - weibo_api - INFO - Êı¾İ¿â³õÊ¼»¯ºÍ½á¹¹Í¬²½Íê³É
+2025-12-15 17:30:27,524 - weibo_api - INFO - ÒÑ´´½¨È±ÉÙµÄ±í: crawl_tasks
+2025-12-15 17:30:27,538 - weibo_api - INFO - ÒÑÉ¾³ı¶àÓàµÄ±í: extra_table
+2025-12-15 17:30:27,539 - weibo_api - INFO - ±í weibo_posts ´æÔÚ¶àÓàÁĞ£¬ĞèÒªÖØ½¨±í½á¹¹
+2025-12-15 17:30:27,556 - weibo_api - INFO - ÒÑÖØ½¨±í weibo_posts£¬É¾³ıÁË¶àÓàÁĞ
+2025-12-15 17:30:27,569 - weibo_api - INFO - ±í weibo_comments ´æÔÚ¶àÓàÁĞ£¬ĞèÒªÖØ½¨±í½á¹¹
+2025-12-15 17:30:27,584 - weibo_api - INFO - ÒÑÖØ½¨±í weibo_comments£¬É¾³ıÁË¶àÓàÁĞ
+2025-12-15 17:30:27,609 - weibo_api - INFO - Êı¾İ¿â³õÊ¼»¯ºÍ½á¹¹Í¬²½Íê³É
