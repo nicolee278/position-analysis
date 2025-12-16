@@ -11,8 +11,10 @@ import os
 import sys
 import logging
 import pandas as pd
+import math
 from flask import Flask, render_template, jsonify, request
 from sqlalchemy import text
+from snownlp import SnowNLP
 
 # 添加项目根目录到导入路径
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '../../')))
@@ -104,6 +106,61 @@ def polarization():
     return render_template('polarization.html')
 
 
+@app.route('/api/topics/database')
+def get_database_topics():
+    """获取数据库中的话题列表"""
+    try:
+        if not db_manager.connect():
+            return jsonify({'error': '数据库连接失败'}), 500
+
+        session = db_manager.Session()
+
+        # 直接查询包含话题标签的内容，然后提取话题
+        content_query = text('SELECT content FROM text_content WHERE content LIKE "%#%%#%" LIMIT 100')
+        content_results = session.execute(content_query).fetchall()
+
+        # 提取话题标签
+        topics_dict = {}
+        import re
+
+        for (content,) in content_results:
+            # 使用正则表达式提取话题标签
+            hashtags = re.findall(r'#([^#]+)#', content)
+            for hashtag in hashtags:
+                hashtag = hashtag.strip()
+                if hashtag and len(hashtag) > 1 and len(hashtag) < 50:
+                    if hashtag not in topics_dict:
+                        topics_dict[hashtag] = 0
+                    topics_dict[hashtag] += 1
+
+        # 转换为列表并排序
+        topics = []
+        for topic_name, count in sorted(topics_dict.items(), key=lambda x: x[1], reverse=True)[:20]:
+            topics.append({
+                'id': topic_name,
+                'name': f'#{topic_name}#',
+                'count': count
+            })
+
+        # 如果没有找到话题，添加默认话题
+        if not topics:
+            topics = [
+                {'id': 'hongkong_fire', 'name': '#香港大火#', 'count': 1},
+                {'id': 'social_policy', 'name': '#社会政策#', 'count': 1},
+                {'id': 'public_health', 'name': '#公共卫生#', 'count': 1}
+            ]
+
+        session.close()
+        db_manager.close()
+
+        return jsonify(topics)
+
+    except Exception as e:
+        logger.error(f"获取数据库话题失败：{str(e)}")
+        db_manager.close()
+        return jsonify({'error': str(e)}), 500
+
+
 @app.route('/api/stats')
 def get_stats():
     """获取基础统计数据"""
@@ -129,24 +186,49 @@ def get_stats():
         interaction_dist = session.execute(text('SELECT interaction_type, COUNT(*) FROM interaction_data GROUP BY interaction_type')).fetchall()
         stats['interaction_distribution'] = dict(interaction_dist)
         
-        # 计算观点差异度（基于立场分布的差异性）
-        stance_values = list(stats['stance_distribution'].values())
-        total_stances = sum(stance_values)
-        if total_stances > 0:
-            # 使用简化的观点差异度计算方法
-            # 基于熵的计算方式：信息熵越高，观点差异度越大
-            import math
-            entropy = 0.0
-            for count in stance_values:
-                probability = count / total_stances
-                if probability > 0:
-                    entropy -= probability * math.log2(probability)
-            # 将熵值归一化到0-100%范围
-            max_entropy = math.log2(len(stance_values)) if len(stance_values) > 0 else 1
-            opinion_difference = (entropy / max_entropy) * 100 if max_entropy > 0 else 0
-            stats['opinion_difference'] = round(opinion_difference, 1)
+        # 计算观点差异度（使用SnowNLP分析评论情感分布）
+        # 获取评论数据（限制数量以提高性能）
+        comments_query = text('SELECT content FROM text_content WHERE content_type = 1 LIMIT 1000')
+        comments = session.execute(comments_query).fetchall()
+
+        if comments:
+            sentiment_scores = []
+            for (content,) in comments:
+                if content and len(content.strip()) > 0:
+                    try:
+                        s = SnowNLP(content)
+                        sentiment_scores.append(s.sentiments)  # 0-1之间的情感得分
+                    except Exception as e:
+                        logger.warning(f"SnowNLP分析失败: {e}")
+                        continue
+
+            if sentiment_scores:
+                # 计算情感得分的标准差
+                mean_score = sum(sentiment_scores) / len(sentiment_scores)
+                variance = sum((score - mean_score) ** 2 for score in sentiment_scores) / len(sentiment_scores)
+                std_dev = math.sqrt(variance)
+
+                # 将标准差归一化到0-100%范围（标准差最大为0.5，因为得分在0-1之间）
+                # 标准差越大，观点差异度越大
+                opinion_difference = (std_dev / 0.5) * 100
+                stats['opinion_difference'] = round(min(opinion_difference, 100.0), 1)
+            else:
+                stats['opinion_difference'] = 0.0
         else:
-            stats['opinion_difference'] = 0.0
+            # 如果没有评论数据，回退到基于立场分布的计算
+            stance_values = list(stats['stance_distribution'].values())
+            total_stances = sum(stance_values)
+            if total_stances > 0:
+                entropy = 0.0
+                for count in stance_values:
+                    probability = count / total_stances
+                    if probability > 0:
+                        entropy -= probability * math.log2(probability)
+                max_entropy = math.log2(len(stance_values)) if len(stance_values) > 0 else 1
+                opinion_difference = (entropy / max_entropy) * 100 if max_entropy > 0 else 0
+                stats['opinion_difference'] = round(opinion_difference, 1)
+            else:
+                stats['opinion_difference'] = 0.0
         
         session.close()
         db_manager.close()

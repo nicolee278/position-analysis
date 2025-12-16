@@ -5039,3 +5039,1640 @@ O
 2025-12-15 21:36:32,809 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 21:36:32] "GET /api/stats HTTP/1.1" 200 -
 2025-12-15 21:36:32,815 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
 2025-12-15 21:36:32,816 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 21:36:32] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 22:49:13,564 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 22:49:13,631 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-15 22:49:13,631 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-15 22:49:13,657 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 22:49:17,302 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 22:49:17,347 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 22:49:17,367 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 22:49:18,915 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:49:18] "GET /overview HTTP/1.1" 200 -
+2025-12-15 22:49:19,280 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:49:19] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 22:49:19,302 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:49:19] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 22:49:19,519 - src.backend.real_time_analysis.topic_analyzer - INFO - ªÒ»°»»√≈ª∞Ã‚£¨«∞10∏ˆ
+2025-12-15 22:49:19,523 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:49:19] "[33mGET /api/topics/database HTTP/1.1[0m" 404 -
+2025-12-15 22:49:19,589 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 22:49:19,590 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 22:49:19,592 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 22:49:19,592 - src.backend.real_time_analysis.topic_analyzer - ERROR - ªÒ»°»»√≈ª∞Ã‚ ß∞‹: Textual SQL expression '\n                SELECT \n...' should be explicitly declared as text('\n                SELECT \n...')
+2025-12-15 22:49:19,596 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 22:49:19,600 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:49:19] "GET /api/topics/trending?limit=10 HTTP/1.1" 200 -
+2025-12-15 22:49:19,609 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 22:49:19,610 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:49:19] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 22:49:19,620 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 22:49:19,621 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:49:19] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 22:50:38,640 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:38] "GET /analysis HTTP/1.1" 200 -
+2025-12-15 22:50:38,733 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 22:50:38,744 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:38] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 22:50:38,907 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:38] "[33mGET /api/keyword/wordcloud HTTP/1.1[0m" 404 -
+2025-12-15 22:50:42,428 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:42] "GET /network HTTP/1.1" 200 -
+2025-12-15 22:50:42,511 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:42] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 22:50:42,530 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:42] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 22:50:42,618 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 22:50:42,622 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 22:50:42,626 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 22:50:42,655 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 22:50:42,656 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 22:50:42,658 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:42] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 22:50:42,659 - src.backend.network_analysis.network_analyzer - INFO - ≥…π¶º”‘ÿ ˝æ›£∫0∏ˆ”√ªß¡¢≥°£¨535Ãıª•∂Ø
+2025-12-15 22:50:42,661 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 22:50:42,700 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:42] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 22:50:42,786 - src.backend.network_analysis.network_analyzer - INFO - ≥…π¶ππΩ®◊‹ÃÂÕ¯¬Á£∫0∏ˆΩ⁄µ„£¨0Ãı±ﬂ
+2025-12-15 22:50:42,949 - src.backend.network_analysis.network_analyzer - INFO - ≥…π¶ππΩ®ªÿ∏¥Õ¯¬Á£∫0∏ˆΩ⁄µ„£¨0Ãı±ﬂ
+2025-12-15 22:50:42,973 - src.backend.network_analysis.network_analyzer - INFO - ≥…π¶ππΩ®◊™∑¢Õ¯¬Á£∫0∏ˆΩ⁄µ„£¨0Ãı±ﬂ
+2025-12-15 22:50:42,989 - src.backend.network_analysis.network_analyzer - ERROR - …Á«¯ºÏ≤‚ ß∞‹£∫division by zero
+2025-12-15 22:50:42,992 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:42] "[35m[1mGET /api/network_data?limit=100 HTTP/1.1[0m" 500 -
+2025-12-15 22:50:44,074 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:44] "GET /user_profile HTTP/1.1" 200 -
+2025-12-15 22:50:44,143 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:44] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 22:50:44,164 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:44] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 22:50:44,217 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 22:50:44,224 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 22:50:44,228 - __main__ - ERROR - ªÒ»°”√ªß»Àø⁄Õ≥º∆—ß ˝æ› ß∞‹£∫(sqlite3.OperationalError) no such column: age
+[SQL: 
+            SELECT 
+                CASE 
+                    WHEN age BETWEEN 18 AND 24 THEN '18-24ÀÍ'
+                    WHEN age BETWEEN 25 AND 34 THEN '25-34ÀÍ'
+                    WHEN age BETWEEN 35 AND 44 THEN '35-44ÀÍ'
+                    WHEN age BETWEEN 45 AND 54 THEN '45-54ÀÍ'
+                    WHEN age >= 55 THEN '55ÀÍ“‘…œ'
+                    ELSE 'Œ¥÷™'
+                END as age_group,
+                COUNT(*) as count
+            FROM user_info
+            GROUP BY age_group
+        ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-15 22:50:44,230 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 22:50:44,232 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:44] "[35m[1mGET /api/user/demographics HTTP/1.1[0m" 500 -
+2025-12-15 22:50:44,245 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 22:50:44,251 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:44] "GET /api/user/behavior HTTP/1.1" 200 -
+2025-12-15 22:50:45,788 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:45] "GET /overview HTTP/1.1" 200 -
+2025-12-15 22:50:45,888 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 22:50:45,893 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:45] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 22:50:45,926 - src.backend.real_time_analysis.topic_analyzer - INFO - ªÒ»°»»√≈ª∞Ã‚£¨«∞10∏ˆ
+2025-12-15 22:50:45,928 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 22:50:45,930 - src.backend.real_time_analysis.topic_analyzer - ERROR - ªÒ»°»»√≈ª∞Ã‚ ß∞‹: Textual SQL expression '\n                SELECT \n...' should be explicitly declared as text('\n                SELECT \n...')
+2025-12-15 22:50:45,932 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:45] "[33mGET /api/topics/database HTTP/1.1[0m" 404 -
+2025-12-15 22:50:45,934 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 22:50:45,937 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:45] "GET /api/topics/trending?limit=10 HTTP/1.1" 200 -
+2025-12-15 22:50:45,940 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 22:50:45,944 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 22:50:45,982 - src.backend.network_analysis.network_analyzer - ERROR - º´ªØ÷∏±Íº∆À„ ß∞‹£∫division by zero
+2025-12-15 22:50:45,986 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 22:50:45,992 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:45] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 22:50:45,999 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 22:50:46,002 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:50:46] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 22:53:20,383 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:53:20] "[33mPOST /api/upload/csv HTTP/1.1[0m" 404 -
+2025-12-15 22:53:28,950 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:53:28] "[33mPOST /api/upload/csv HTTP/1.1[0m" 404 -
+2025-12-15 22:59:43,946 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:59:43] "GET /analysis HTTP/1.1" 200 -
+2025-12-15 22:59:44,052 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:59:44] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 22:59:44,054 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:59:44] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 22:59:44,217 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:59:44] "[33mGET /api/keyword/wordcloud HTTP/1.1[0m" 404 -
+2025-12-15 22:59:45,680 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:59:45] "GET /network HTTP/1.1" 200 -
+2025-12-15 22:59:45,765 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:59:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 22:59:45,767 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:59:45] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 22:59:45,852 - src.backend.network_analysis.network_analyzer - ERROR - º´ªØ÷∏±Íº∆À„ ß∞‹£∫division by zero
+2025-12-15 22:59:45,855 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:59:45] "GET /api/network_data?limit=100 HTTP/1.1" 200 -
+2025-12-15 22:59:45,859 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 22:59:45,865 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 22:59:45,891 - src.backend.network_analysis.network_analyzer - ERROR - º´ªØ÷∏±Íº∆À„ ß∞‹£∫division by zero
+2025-12-15 22:59:45,898 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 22:59:45,899 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 22:59:45,902 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:59:45] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 22:59:45,910 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:59:45] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 22:59:47,195 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:59:47] "GET /overview HTTP/1.1" 200 -
+2025-12-15 22:59:47,311 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:59:47] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 22:59:47,317 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:59:47] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 22:59:47,356 - src.backend.real_time_analysis.topic_analyzer - INFO - ªÒ»°»»√≈ª∞Ã‚£¨«∞10∏ˆ
+2025-12-15 22:59:47,358 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 22:59:47,362 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:59:47] "[33mGET /api/topics/database HTTP/1.1[0m" 404 -
+2025-12-15 22:59:47,363 - src.backend.real_time_analysis.topic_analyzer - ERROR - ªÒ»°»»√≈ª∞Ã‚ ß∞‹: Textual SQL expression '\n                SELECT \n...' should be explicitly declared as text('\n                SELECT \n...')
+2025-12-15 22:59:47,368 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 22:59:47,369 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 22:59:47,374 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:59:47] "GET /api/topics/trending?limit=10 HTTP/1.1" 200 -
+2025-12-15 22:59:47,390 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 22:59:47,419 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 22:59:47,426 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:59:47] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 22:59:47,428 - src.backend.network_analysis.network_analyzer - ERROR - º´ªØ÷∏±Íº∆À„ ß∞‹£∫division by zero
+2025-12-15 22:59:47,431 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 22:59:47,433 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 22:59:47] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:01:25,455 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\import_csv_data.py', reloading
+2025-12-15 23:01:26,367 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:01:30,977 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:01:31,019 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:01:31,039 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:02:04,143 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\import_csv_data.py', reloading
+2025-12-15 23:02:04,145 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\import_csv_data.py', reloading
+2025-12-15 23:02:04,692 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:02:08,639 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:02:08,676 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:02:08,696 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:02:34,035 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:02:34,041 - src.backend.database - INFO - ≥…π¶¥¥Ω®À˘”– ˝æ›ø‚±Ì
+2025-12-15 23:02:34,042 - __main__ - INFO - ’“µΩ 4 ∏ˆCSVŒƒº˛: ['#œ„∏€¥Ûª#_Œ¢≤© ˝æ›_99c9c0f6.csv', '#œ„∏€¥Ûª#_∆¿¬€ ˝æ›_99c9c0f6.csv', 'œ„∏€¥Ûª_Œ¢≤© ˝æ›.csv', 'œ„∏€¥Ûª_∆¿¬€ ˝æ›.csv']
+2025-12-15 23:02:34,043 - __main__ - INFO - ø™ ºµº»ÎŒ¢≤© ˝æ›: weibo_data\#œ„∏€¥Ûª#_Œ¢≤© ˝æ›_99c9c0f6.csv
+2025-12-15 23:02:34,064 - __main__ - INFO - ∂¡»°µΩ 43 ÃıŒ¢≤©º«¬º
+2025-12-15 23:02:34,070 - __main__ - INFO - ¥¶¿ÌÕÍ≥…: 31∏ˆ”√ªß, 42ÃıŒƒ±æ, 60Ãıª•∂Ø
+2025-12-15 23:02:34,072 - __main__ - INFO - ø™ ºµº»Î∆¿¬€ ˝æ›: weibo_data\#œ„∏€¥Ûª#_∆¿¬€ ˝æ›_99c9c0f6.csv
+2025-12-15 23:02:34,087 - __main__ - INFO - ∂¡»°µΩ 637 Ãı∆¿¬€º«¬º
+2025-12-15 23:02:34,152 - __main__ - INFO - ∆¿¬€¥¶¿ÌÕÍ≥…: 592∏ˆ”√ªß, 637ÃıŒƒ±æ, 637Ãıª•∂Ø
+2025-12-15 23:02:34,153 - __main__ - INFO - ø™ ºµº»ÎŒ¢≤© ˝æ›: weibo_data\œ„∏€¥Ûª_Œ¢≤© ˝æ›.csv
+2025-12-15 23:02:34,158 - __main__ - INFO - ∂¡»°µΩ 10 ÃıŒ¢≤©º«¬º
+2025-12-15 23:02:34,160 - __main__ - INFO - ¥¶¿ÌÕÍ≥…: 10∏ˆ”√ªß, 10ÃıŒƒ±æ, 17Ãıª•∂Ø
+2025-12-15 23:02:34,161 - __main__ - INFO - ø™ ºµº»Î∆¿¬€ ˝æ›: weibo_data\œ„∏€¥Ûª_∆¿¬€ ˝æ›.csv
+2025-12-15 23:02:34,165 - __main__ - INFO - ∂¡»°µΩ 90 Ãı∆¿¬€º«¬º
+2025-12-15 23:02:34,175 - __main__ - INFO - ∆¿¬€¥¶¿ÌÕÍ≥…: 72∏ˆ”√ªß, 90ÃıŒƒ±æ, 90Ãıª•∂Ø
+2025-12-15 23:02:34,176 - __main__ - INFO - ø™ ºµº»Î ˝æ›ø‚: 682∏ˆ”√ªß, 777ÃıŒƒ±æ, 804Ãıª•∂Ø
+2025-12-15 23:02:34,222 - src.backend.database - ERROR - ≤Â»Î”√ªß–≈œ¢ ß∞‹: (sqlite3.IntegrityError) UNIQUE constraint failed: user_info.anon_user_id
+[SQL: INSERT INTO user_info (anon_user_id, username, gender, location, description, followers_count, following_count, posts_count, crawl_time) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: [('43c321cd18a1169771630b27239b78a7', '∑®π˙∆Ø', '', '', '', 0, 0, 0, '2025-12-15 23:02:34.069201'), ('df0e1b304a7c9c50ac3f857b535d077b', 'Œﬁ–ƒºÚ”∞', '', '', '', 0, 0, 0, '2025-12-15 23:02:34.067200'), ('d5b1498cf51a56825e7278b01897f049', '∂≠◊”œ™', '', '', '', 0, 0, 0, '2025-12-15 23:02:34.167663'), ('c79aec8dd2b587f7d9e24ef6397e70ae', '¿ÓŒ¢∞Ω', '', '', '', 0, 0, 0, '2025-12-15 23:02:34.067200'), ('67ec54713fa0e72e33696e2fdab356f3', 'Ω¯ª˜µƒ∞◊–°”®', '', '', '', 0, 0, 0, '2025-12-15 23:02:34.159849'), ('bb35ef520d21681a9ae29ea2a42d904c', 'œ„∏€ŒƒÖRæW', '', '', '', 0, 0, 0, '2025-12-15 23:02:34.067200'), ('c1328957f96401ff0a21203043c406f4', 'œ„∏€…ÃàÛ', '', '', '', 0, 0, 0, '2025-12-15 23:02:34.070720'), ('faa319293654c749356b0b3979f8c019', 'ZeroKyou2099', '', '', '', 0, 0, 0, '2025-12-15 23:02:34.067200')  ... displaying 10 of 682 total bound parameter sets ...  ('c9111ab48e40dd653d1a17ffea558825', 'ZenZeus-', '', '', '', 0, 0, 0, '2025-12-15 23:02:34.175664'), ('91444403255d54f92de7a19852aaecc9', '∫¸—˝–°≈ÆƒÔ', '', '', '', 0, 0, 0, '2025-12-15 23:02:34.175664')]]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-12-15 23:02:34,259 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5241334237762350
+2025-12-15 23:02:34,271 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5237630779263039
+2025-12-15 23:02:34,273 - src.backend.database - INFO - Ã¯π˝÷ÿ∏¥º«¬º: 5237661998519549
+2025-12-15 23:02:34,288 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5237978009436362
+2025-12-15 23:02:34,291 - src.backend.database - INFO - Ã¯π˝÷ÿ∏¥º«¬º: 5237916222619947
+2025-12-15 23:02:34,308 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5242247236288925
+2025-12-15 23:02:34,331 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5239151025718027
+2025-12-15 23:02:34,346 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5238010364826137
+2025-12-15 23:02:34,361 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5239396691610223
+2025-12-15 23:02:34,376 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5237371589362453
+2025-12-15 23:02:34,389 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5237716430362276
+2025-12-15 23:02:34,403 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5238024229361866
+2025-12-15 23:02:34,416 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5237698868547963
+2025-12-15 23:02:34,430 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5237771623204120
+2025-12-15 23:02:34,442 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5239158496825069
+2025-12-15 23:02:34,453 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5243442025202590
+2025-12-15 23:02:34,466 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5243710377035449
+2025-12-15 23:02:34,478 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5243383259861251
+2025-12-15 23:02:34,490 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5243204477911466
+2025-12-15 23:02:34,500 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5242809785257414
+2025-12-15 23:02:34,512 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5242724128916254
+2025-12-15 23:02:34,523 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5242075197212713
+2025-12-15 23:02:34,533 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5242075119617701
+2025-12-15 23:02:34,544 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5241993806742693
+2025-12-15 23:02:34,556 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5241985511462609
+2025-12-15 23:02:34,569 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5241729977426715
+2025-12-15 23:02:34,583 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5241637693294338
+2025-12-15 23:02:34,598 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5241607163221190
+2025-12-15 23:02:34,610 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5241567629804496
+2025-12-15 23:02:34,625 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5241320722662118
+2025-12-15 23:02:34,638 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5240895130832155
+2025-12-15 23:02:34,652 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5241274841432233
+2025-12-15 23:02:34,664 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5241266272207946
+2025-12-15 23:02:34,677 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5241101884850205
+2025-12-15 23:02:34,690 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5241019874674438
+2025-12-15 23:02:34,700 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5240984640164518
+2025-12-15 23:02:34,712 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5240971239623752
+2025-12-15 23:02:34,725 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5240945484501311
+2025-12-15 23:02:34,738 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5240829765751731
+2025-12-15 23:02:34,751 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5240887414359160
+2025-12-15 23:02:34,763 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5240601885019031
+2025-12-15 23:02:34,775 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: 5240532131381314
+2025-12-15 23:02:34,789 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_0_-3030435312464213194
+2025-12-15 23:02:34,803 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_1_7196566707562111982
+2025-12-15 23:02:34,818 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_2_6489693804090237513
+2025-12-15 23:02:34,830 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_3_4765487760814578684
+2025-12-15 23:02:34,843 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_4_4306772551399601579
+2025-12-15 23:02:34,855 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_5_-5453345989152875032
+2025-12-15 23:02:34,868 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_6_6965561921984871892
+2025-12-15 23:02:34,879 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_7_1076870921244790663
+2025-12-15 23:02:34,889 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_8_1541101333744320486
+2025-12-15 23:02:34,900 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_9_2018926335774453343
+2025-12-15 23:02:34,912 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_10_7078427701228134848
+2025-12-15 23:02:34,924 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_11_6711139747898213313
+2025-12-15 23:02:34,935 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_12_-2560868240076145038
+2025-12-15 23:02:34,946 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_13_-1630729010431870024
+2025-12-15 23:02:34,957 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_14_-3169102484033242262
+2025-12-15 23:02:34,968 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_15_-5185729751220733773
+2025-12-15 23:02:34,978 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_16_2835717804584826452
+2025-12-15 23:02:34,990 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_17_2574784413052355908
+2025-12-15 23:02:35,002 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_18_49667995610045663
+2025-12-15 23:02:35,016 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_19_-2328984711982524349
+2025-12-15 23:02:35,029 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_20_633172674391119958
+2025-12-15 23:02:35,042 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_21_-3257817125312999072
+2025-12-15 23:02:35,054 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_22_-7832671151537365119
+2025-12-15 23:02:35,066 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_23_-3698752841955834180
+2025-12-15 23:02:35,078 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_24_-6604144648364287420
+2025-12-15 23:02:35,089 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_25_-1348546643840155917
+2025-12-15 23:02:35,102 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_26_-8636002304371084624
+2025-12-15 23:02:35,113 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_27_-2880680797696166822
+2025-12-15 23:02:35,124 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_28_358924157473430277
+2025-12-15 23:02:35,135 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_29_3057475125034400980
+2025-12-15 23:02:35,146 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_30_2368131389925711955
+2025-12-15 23:02:35,157 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_31_9094542837635678392
+2025-12-15 23:02:35,168 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_32_8679378462442627654
+2025-12-15 23:02:35,179 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_33_-3532938987994994716
+2025-12-15 23:02:35,192 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_34_-2469009912156644734
+2025-12-15 23:02:35,202 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_35_2321156744461861170
+2025-12-15 23:02:35,215 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_36_-9177327988406963709
+2025-12-15 23:02:35,228 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_37_4083945949516579918
+2025-12-15 23:02:35,241 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_38_-1065192443312317652
+2025-12-15 23:02:35,254 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_39_7570209182871553514
+2025-12-15 23:02:35,267 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_40_-6853785454797509015
+2025-12-15 23:02:35,282 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_41_5525597922532067023
+2025-12-15 23:02:35,295 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_42_7925267615550857031
+2025-12-15 23:02:35,308 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_43_1123894090829921640
+2025-12-15 23:02:35,321 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_44_6269161916374284778
+2025-12-15 23:02:35,336 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_45_-1095439004688850322
+2025-12-15 23:02:35,349 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_46_-8411151051139094056
+2025-12-15 23:02:35,361 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_47_1963346994107795774
+2025-12-15 23:02:35,377 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_48_-8337145257450434600
+2025-12-15 23:02:35,390 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_49_8943066483686649910
+2025-12-15 23:02:35,404 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_50_3984246851843592165
+2025-12-15 23:02:35,419 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_51_6638102598946175313
+2025-12-15 23:02:35,431 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_52_-7598549794430289253
+2025-12-15 23:02:35,443 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_53_-5151287683514052572
+2025-12-15 23:02:35,456 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_54_7576340490309981766
+2025-12-15 23:02:35,470 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_55_415082782685985750
+2025-12-15 23:02:35,484 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_56_-7219669766995224358
+2025-12-15 23:02:35,497 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_57_3034880977921450649
+2025-12-15 23:02:35,510 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_58_3285730228507146506
+2025-12-15 23:02:35,523 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_59_6761553251873745705
+2025-12-15 23:02:35,535 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_60_-1138613670659495166
+2025-12-15 23:02:35,548 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_61_9075965568298536269
+2025-12-15 23:02:35,560 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_62_-6951768108121354496
+2025-12-15 23:02:35,572 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_63_-6816510742870855833
+2025-12-15 23:02:35,584 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_64_8963632747405575883
+2025-12-15 23:02:35,597 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_65_6227388903099665900
+2025-12-15 23:02:35,609 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_66_9045610211744018527
+2025-12-15 23:02:35,621 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_67_1479269935425439195
+2025-12-15 23:02:35,633 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_68_-4699392160192788650
+2025-12-15 23:02:35,646 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_69_-2012470556941867805
+2025-12-15 23:02:35,660 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_70_2485120034294840528
+2025-12-15 23:02:35,673 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_71_-9191998021575489262
+2025-12-15 23:02:35,684 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_72_3736243134017058539
+2025-12-15 23:02:35,696 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_73_-5892161298202779394
+2025-12-15 23:02:35,709 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_74_-8988034257607719050
+2025-12-15 23:02:35,723 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_75_-819409680516587851
+2025-12-15 23:02:35,737 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_76_-7078315377739798859
+2025-12-15 23:02:35,751 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_77_5097965760858564479
+2025-12-15 23:02:35,764 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_78_3394735835147065376
+2025-12-15 23:02:35,776 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_79_2427472045547696267
+2025-12-15 23:02:35,787 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_80_1599157955738373748
+2025-12-15 23:02:35,801 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_81_8654805774915531943
+2025-12-15 23:02:35,816 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_82_-4648495235612980485
+2025-12-15 23:02:35,830 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_83_-3271921920582546914
+2025-12-15 23:02:35,845 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_84_-15146209620464013
+2025-12-15 23:02:35,858 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_85_-1302436879901641331
+2025-12-15 23:02:35,872 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_86_-7027492701409284612
+2025-12-15 23:02:35,883 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_87_7595165778253874312
+2025-12-15 23:02:35,895 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_88_633172674391119958
+2025-12-15 23:02:35,907 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_89_-1870601918502811117
+2025-12-15 23:02:35,919 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_90_7595165778253874312
+2025-12-15 23:02:35,932 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_91_4585296833248000147
+2025-12-15 23:02:35,944 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_92_-496091191715154197
+2025-12-15 23:02:35,957 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_93_-7710397284573082865
+2025-12-15 23:02:35,970 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_94_3512253401715452277
+2025-12-15 23:02:35,983 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_95_-4271465979661350432
+2025-12-15 23:02:35,996 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_96_-410181228325129920
+2025-12-15 23:02:36,009 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_97_633172674391119958
+2025-12-15 23:02:36,022 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_98_-4066915490987286052
+2025-12-15 23:02:36,039 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_99_559715969284970386
+2025-12-15 23:02:36,052 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_100_7595165778253874312
+2025-12-15 23:02:36,068 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_101_633172674391119958
+2025-12-15 23:02:36,083 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_102_2900978346071598763
+2025-12-15 23:02:36,098 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_103_-8735182692572776358
+2025-12-15 23:02:36,111 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_104_633172674391119958
+2025-12-15 23:02:36,123 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_105_-9181390058508967327
+2025-12-15 23:02:36,134 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_106_2308151716984553386
+2025-12-15 23:02:36,145 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_107_7366175849857455014
+2025-12-15 23:02:36,157 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_108_-4005978164518065250
+2025-12-15 23:02:36,170 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_109_1960856437686058173
+2025-12-15 23:02:36,183 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_110_4754672431809386574
+2025-12-15 23:02:36,194 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_111_-9058683134047255942
+2025-12-15 23:02:36,204 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_112_-3062620918057115962
+2025-12-15 23:02:36,216 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_113_926324200272738772
+2025-12-15 23:02:36,228 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_114_-4742416232706802363
+2025-12-15 23:02:36,239 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_115_-3782062483312747746
+2025-12-15 23:02:36,252 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_116_-6660341538046166365
+2025-12-15 23:02:36,265 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_117_1988929148004569549
+2025-12-15 23:02:36,277 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_118_3350410495833118978
+2025-12-15 23:02:36,290 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_119_7595165778253874312
+2025-12-15 23:02:36,304 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_120_6696378377140135278
+2025-12-15 23:02:36,316 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_121_-6815535222815298456
+2025-12-15 23:02:36,329 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_122_5221946397474587849
+2025-12-15 23:02:36,341 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_123_1068035724956392245
+2025-12-15 23:02:36,354 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_124_1117718255656098349
+2025-12-15 23:02:36,366 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_125_-7179942337189746386
+2025-12-15 23:02:36,377 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_126_-343860588191408513
+2025-12-15 23:02:36,391 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_127_-8822945574571998883
+2025-12-15 23:02:36,405 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_128_2781589678950822383
+2025-12-15 23:02:36,419 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_129_5656436761429499191
+2025-12-15 23:02:36,432 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_130_6187641365119503305
+2025-12-15 23:02:36,445 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_131_2099816300303264200
+2025-12-15 23:02:36,460 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_132_184852035519512469
+2025-12-15 23:02:36,472 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_133_-8237866851410430907
+2025-12-15 23:02:36,485 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_134_1307360211808985868
+2025-12-15 23:02:36,500 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_135_-872145369055256707
+2025-12-15 23:02:36,513 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_136_-6785568244450660116
+2025-12-15 23:02:36,527 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_137_6156409227991132832
+2025-12-15 23:02:36,541 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_138_-4379060256477119114
+2025-12-15 23:02:36,555 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_139_-3519334560043832937
+2025-12-15 23:02:36,567 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_140_-7137457489536868546
+2025-12-15 23:02:36,581 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_141_7247910199625831814
+2025-12-15 23:02:36,593 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_142_-4661873049463215865
+2025-12-15 23:02:36,606 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_143_-1775427677120696789
+2025-12-15 23:02:36,620 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_144_7011869586782385949
+2025-12-15 23:02:36,633 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_145_5443907826246077390
+2025-12-15 23:02:36,648 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_146_1669839129325691043
+2025-12-15 23:02:36,661 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_147_-5822639448756240265
+2025-12-15 23:02:36,675 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_148_2421138943879880067
+2025-12-15 23:02:36,689 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_149_-579811338895245598
+2025-12-15 23:02:36,702 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_150_633172674391119958
+2025-12-15 23:02:36,716 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_151_-5991734927233856384
+2025-12-15 23:02:36,730 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_152_7712370950499715609
+2025-12-15 23:02:36,743 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_153_7472683788479820009
+2025-12-15 23:02:36,758 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_154_-1314101791429343378
+2025-12-15 23:02:36,773 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_155_633172674391119958
+2025-12-15 23:02:36,787 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_156_4224750788186231873
+2025-12-15 23:02:36,801 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_157_633172674391119958
+2025-12-15 23:02:36,814 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_158_890089549806323082
+2025-12-15 23:02:36,832 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_159_7439342025506263576
+2025-12-15 23:02:36,845 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_160_633172674391119958
+2025-12-15 23:02:36,861 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_161_1644301444962357086
+2025-12-15 23:02:36,874 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_162_-2942214549293529877
+2025-12-15 23:02:36,888 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_163_-1405448993683965784
+2025-12-15 23:02:36,903 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_164_3666738650549218630
+2025-12-15 23:02:36,915 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_165_-5639069759028732519
+2025-12-15 23:02:36,927 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_166_1889464254863994453
+2025-12-15 23:02:36,939 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_167_1674147678751972729
+2025-12-15 23:02:36,952 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_168_-7378788211249574990
+2025-12-15 23:02:36,967 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_169_-7716785537237806283
+2025-12-15 23:02:36,985 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_170_-2283654368273620181
+2025-12-15 23:02:36,999 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_171_8960376654620413616
+2025-12-15 23:02:37,015 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_172_7726544123601535590
+2025-12-15 23:02:37,029 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_173_633172674391119958
+2025-12-15 23:02:37,042 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_174_5738105661337654867
+2025-12-15 23:02:37,057 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_175_-172694603881298440
+2025-12-15 23:02:37,069 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_176_-2269345285573963601
+2025-12-15 23:02:37,083 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_177_296972330527574804
+2025-12-15 23:02:37,095 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_178_-691866963265237123
+2025-12-15 23:02:37,108 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_179_-5717638337162055013
+2025-12-15 23:02:37,119 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_180_7146101301830506836
+2025-12-15 23:02:37,131 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_181_-5674211275001827731
+2025-12-15 23:02:37,142 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_182_-1874693643490759428
+2025-12-15 23:02:37,154 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_183_-8636002304371084624
+2025-12-15 23:02:37,167 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_184_-6635539404317730675
+2025-12-15 23:02:37,181 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_185_633172674391119958
+2025-12-15 23:02:37,194 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_186_8557248391262205629
+2025-12-15 23:02:37,207 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_187_-6797408975700203778
+2025-12-15 23:02:37,219 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_188_8577863474995715378
+2025-12-15 23:02:37,231 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_189_2613745702376551199
+2025-12-15 23:02:37,244 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_190_3777950822793479277
+2025-12-15 23:02:37,257 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_191_7532401704253407523
+2025-12-15 23:02:37,268 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_192_4646537845904476446
+2025-12-15 23:02:37,281 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_193_8397572569981951383
+2025-12-15 23:02:37,292 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_194_3324151825169045478
+2025-12-15 23:02:37,302 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_195_4233606331805569821
+2025-12-15 23:02:37,314 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_196_6130798045993440509
+2025-12-15 23:02:37,326 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_197_633172674391119958
+2025-12-15 23:02:37,340 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_198_-7110747272989731343
+2025-12-15 23:02:37,357 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_199_-5823056181509562731
+2025-12-15 23:02:37,374 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_200_633172674391119958
+2025-12-15 23:02:37,390 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_201_-3771272684880264364
+2025-12-15 23:02:37,408 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_202_-8808374392586740708
+2025-12-15 23:02:37,424 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_203_7499083876820320995
+2025-12-15 23:02:37,436 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_204_633172674391119958
+2025-12-15 23:02:37,451 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_205_633172674391119958
+2025-12-15 23:02:37,468 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_206_7452292252848124522
+2025-12-15 23:02:37,484 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_207_633172674391119958
+2025-12-15 23:02:37,497 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_208_8205996527491159252
+2025-12-15 23:02:37,509 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_209_-7475632861019088227
+2025-12-15 23:02:37,522 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_210_633172674391119958
+2025-12-15 23:02:37,536 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_211_-8101892709040427227
+2025-12-15 23:02:37,549 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_212_633172674391119958
+2025-12-15 23:02:37,593 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_213_1031778110543309740
+2025-12-15 23:02:37,607 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_214_-7446861182921324007
+2025-12-15 23:02:37,636 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_215_633172674391119958
+2025-12-15 23:02:37,654 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_216_633172674391119958
+2025-12-15 23:02:37,673 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_217_633172674391119958
+2025-12-15 23:02:37,691 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_218_6500779004621326606
+2025-12-15 23:02:37,709 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_219_-2073354081367320976
+2025-12-15 23:02:37,725 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_220_-9177327988406963709
+2025-12-15 23:02:37,740 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_221_-6376808280352753324
+2025-12-15 23:02:37,755 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_222_633172674391119958
+2025-12-15 23:02:37,769 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_223_7810671037854141021
+2025-12-15 23:02:37,785 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_224_-3868331857965078419
+2025-12-15 23:02:37,801 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_225_633172674391119958
+2025-12-15 23:02:37,818 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_226_633172674391119958
+2025-12-15 23:02:37,830 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_227_633172674391119958
+2025-12-15 23:02:37,844 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_228_633172674391119958
+2025-12-15 23:02:37,855 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_229_633172674391119958
+2025-12-15 23:02:37,866 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_230_-5822908399375591348
+2025-12-15 23:02:37,879 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_231_-3429903114796562851
+2025-12-15 23:02:37,892 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_232_633172674391119958
+2025-12-15 23:02:37,903 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_233_6722509009536162992
+2025-12-15 23:02:37,915 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_234_-819477890523665714
+2025-12-15 23:02:37,928 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_235_-5522636845620351669
+2025-12-15 23:02:37,940 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_236_633172674391119958
+2025-12-15 23:02:37,953 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_237_5468293514094188898
+2025-12-15 23:02:37,966 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_238_1011661618810415126
+2025-12-15 23:02:37,978 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_239_-8673486384521242856
+2025-12-15 23:02:37,992 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_240_6954640961848107226
+2025-12-15 23:02:38,005 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_241_8660134309396106927
+2025-12-15 23:02:38,017 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_242_3536638773151863436
+2025-12-15 23:02:38,031 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_243_8577187039767469838
+2025-12-15 23:02:38,044 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_244_-3772387472024000492
+2025-12-15 23:02:38,058 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_245_31302813103461149
+2025-12-15 23:02:38,074 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_246_-4816430945917021302
+2025-12-15 23:02:38,088 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_247_-2732994368921982699
+2025-12-15 23:02:38,104 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_248_8392494299050091546
+2025-12-15 23:02:38,121 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_249_5730845103291573148
+2025-12-15 23:02:38,138 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_250_-4633297273715888466
+2025-12-15 23:02:38,152 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_251_5813620675127183624
+2025-12-15 23:02:38,165 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_252_9039695101340519282
+2025-12-15 23:02:38,179 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_253_3540843044427053998
+2025-12-15 23:02:38,192 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_254_5971850817420159864
+2025-12-15 23:02:38,204 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_255_1567871293683967469
+2025-12-15 23:02:38,217 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_256_-6790475960136446122
+2025-12-15 23:02:38,230 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_257_4541847631422024305
+2025-12-15 23:02:38,243 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_258_633172674391119958
+2025-12-15 23:02:38,254 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_259_-4637666218996571683
+2025-12-15 23:02:38,267 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_260_2807675895670342447
+2025-12-15 23:02:38,281 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_261_3019931226443063884
+2025-12-15 23:02:38,293 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_262_633172674391119958
+2025-12-15 23:02:38,305 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_263_-4453932803069728417
+2025-12-15 23:02:38,317 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_264_-7652219683016545643
+2025-12-15 23:02:38,329 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_265_-7101740809314693521
+2025-12-15 23:02:38,343 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_266_6640864985897451348
+2025-12-15 23:02:38,356 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_267_8188974304463898980
+2025-12-15 23:02:38,369 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_268_-743742501790789939
+2025-12-15 23:02:38,382 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_269_-7289391396791212720
+2025-12-15 23:02:38,395 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_270_4934064629791737177
+2025-12-15 23:02:38,408 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_271_-3658736801509034562
+2025-12-15 23:02:38,421 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_272_6218143782231601542
+2025-12-15 23:02:38,432 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_273_-7906968067582275725
+2025-12-15 23:02:38,445 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_274_263460020235310506
+2025-12-15 23:02:38,460 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_275_-6438817263795253478
+2025-12-15 23:02:38,473 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_276_633172674391119958
+2025-12-15 23:02:38,486 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_277_1374023369369750432
+2025-12-15 23:02:38,500 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_278_633172674391119958
+2025-12-15 23:02:38,516 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_279_559715969284970386
+2025-12-15 23:02:38,530 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_280_6948657951511477816
+2025-12-15 23:02:38,544 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_281_2661575305518734052
+2025-12-15 23:02:38,558 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_282_-2217179046512481403
+2025-12-15 23:02:38,571 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_283_8336740418329866159
+2025-12-15 23:02:38,587 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_284_-1551655021644746052
+2025-12-15 23:02:38,599 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_285_-4506712153092591984
+2025-12-15 23:02:38,612 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_286_4916878388957218501
+2025-12-15 23:02:38,625 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_287_6882349578613681838
+2025-12-15 23:02:38,638 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_288_-229812171814476324
+2025-12-15 23:02:38,648 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_289_-5083965485684052676
+2025-12-15 23:02:38,659 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_290_-3325167884682304925
+2025-12-15 23:02:38,672 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_291_8469444027471037655
+2025-12-15 23:02:38,684 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_292_2041790860617065414
+2025-12-15 23:02:38,700 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_293_3089162755254816266
+2025-12-15 23:02:38,713 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_294_1506784152451608338
+2025-12-15 23:02:38,725 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_295_7926854151873895974
+2025-12-15 23:02:38,738 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_296_-3916402041793417398
+2025-12-15 23:02:38,751 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_297_-5944755793655556021
+2025-12-15 23:02:38,764 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_298_6341579920969594434
+2025-12-15 23:02:38,776 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_299_4319948529517699835
+2025-12-15 23:02:38,789 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_300_3172181022631860312
+2025-12-15 23:02:38,801 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_301_-4017698384870453694
+2025-12-15 23:02:38,813 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_302_-5997673513253227205
+2025-12-15 23:02:38,827 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_303_-4531286557132608943
+2025-12-15 23:02:38,842 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_304_-5676537035862029727
+2025-12-15 23:02:38,856 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_305_238191055444547392
+2025-12-15 23:02:38,869 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_306_-7090529068995361075
+2025-12-15 23:02:38,883 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_307_1615018044250094863
+2025-12-15 23:02:38,895 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_308_-9081448937878223394
+2025-12-15 23:02:38,906 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_309_633172674391119958
+2025-12-15 23:02:38,918 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_310_-6590935851373335392
+2025-12-15 23:02:38,930 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_311_9050550182751499671
+2025-12-15 23:02:38,941 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_312_-4293573641541028591
+2025-12-15 23:02:38,954 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_313_5114235911679835437
+2025-12-15 23:02:38,966 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_314_8976932688554021650
+2025-12-15 23:02:38,979 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_315_2610996427887218550
+2025-12-15 23:02:38,993 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_316_158025409441306839
+2025-12-15 23:02:39,004 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_317_2801614785028107513
+2025-12-15 23:02:39,018 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_318_8206454315047619071
+2025-12-15 23:02:39,030 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_319_-7315805350433664556
+2025-12-15 23:02:39,043 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_320_4451984341945927472
+2025-12-15 23:02:39,058 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_321_-8203312825853848137
+2025-12-15 23:02:39,073 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_322_7657096370702615449
+2025-12-15 23:02:39,088 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_323_-3713744092562661938
+2025-12-15 23:02:39,104 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_324_-5131826794408657014
+2025-12-15 23:02:39,118 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_325_5433521790039056436
+2025-12-15 23:02:39,132 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_326_7595165778253874312
+2025-12-15 23:02:39,146 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_327_8403572359725843672
+2025-12-15 23:02:39,160 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_328_8403572359725843672
+2025-12-15 23:02:39,171 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_329_-1726562804534581398
+2025-12-15 23:02:39,184 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_330_1926314872681308454
+2025-12-15 23:02:39,198 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_331_4793385607443059452
+2025-12-15 23:02:39,211 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_332_-739064524298652757
+2025-12-15 23:02:39,222 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_333_-7923053768914436095
+2025-12-15 23:02:39,235 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_334_-450446076055032877
+2025-12-15 23:02:39,249 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_335_8403572359725843672
+2025-12-15 23:02:39,262 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_336_-6651371165566704016
+2025-12-15 23:02:39,277 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_337_-5909285716516979915
+2025-12-15 23:02:39,290 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_338_176968262936286201
+2025-12-15 23:02:39,304 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_339_2876138429484213071
+2025-12-15 23:02:39,317 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_340_7096596298619001153
+2025-12-15 23:02:39,333 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_341_-8308758642748756869
+2025-12-15 23:02:39,346 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_342_-7498385037017668921
+2025-12-15 23:02:39,358 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_343_4726307132530734722
+2025-12-15 23:02:39,372 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_344_-1600065182833963271
+2025-12-15 23:02:39,384 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_345_8156616884617489450
+2025-12-15 23:02:39,396 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_346_-5909285716516979915
+2025-12-15 23:02:39,410 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_347_-5909285716516979915
+2025-12-15 23:02:39,423 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_348_5627766139775245312
+2025-12-15 23:02:39,438 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_349_-7056285115980905182
+2025-12-15 23:02:39,452 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_350_-5909285716516979915
+2025-12-15 23:02:39,466 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_351_7871134154879706987
+2025-12-15 23:02:39,480 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_352_-5909285716516979915
+2025-12-15 23:02:39,494 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_353_-1036040636437267216
+2025-12-15 23:02:39,507 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_354_633172674391119958
+2025-12-15 23:02:39,521 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_355_2356598174224304305
+2025-12-15 23:02:39,536 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_356_-1398810418785182044
+2025-12-15 23:02:39,550 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_357_-5909285716516979915
+2025-12-15 23:02:39,563 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_358_-8155087389079704211
+2025-12-15 23:02:39,577 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_359_758324370708254510
+2025-12-15 23:02:39,589 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_360_6084746870983961661
+2025-12-15 23:02:39,603 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_361_-4124377726804739078
+2025-12-15 23:02:39,617 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_362_-8535981970521563517
+2025-12-15 23:02:39,631 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_363_633172674391119958
+2025-12-15 23:02:39,644 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_364_633172674391119958
+2025-12-15 23:02:39,657 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_365_-4685409228235795309
+2025-12-15 23:02:39,668 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_366_633172674391119958
+2025-12-15 23:02:39,681 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_367_4452186196225257137
+2025-12-15 23:02:39,694 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_368_134513869180497559
+2025-12-15 23:02:39,708 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_369_-5909285716516979915
+2025-12-15 23:02:39,721 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_370_633172674391119958
+2025-12-15 23:02:39,732 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_371_6084746870983961661
+2025-12-15 23:02:39,747 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_372_1881748524675368310
+2025-12-15 23:02:39,763 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_373_-620598382025588343
+2025-12-15 23:02:39,778 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_374_-5024900504182958905
+2025-12-15 23:02:39,794 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_375_2959300296321747620
+2025-12-15 23:02:39,809 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_376_-6237028240922080613
+2025-12-15 23:02:39,822 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_377_6415769493685662098
+2025-12-15 23:02:39,838 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_378_-4380745772828739686
+2025-12-15 23:02:39,850 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_379_-6016772131254388606
+2025-12-15 23:02:39,863 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_380_4540560061982377199
+2025-12-15 23:02:39,876 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_381_2546448268913818347
+2025-12-15 23:02:39,889 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_382_-6790892128782129787
+2025-12-15 23:02:39,904 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_383_3250843154695150250
+2025-12-15 23:02:39,917 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_384_-3227122829369016691
+2025-12-15 23:02:39,928 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_385_-1706137324040340724
+2025-12-15 23:02:39,943 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_386_8646329357396725799
+2025-12-15 23:02:39,957 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_387_-8609761941068426225
+2025-12-15 23:02:39,971 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_388_-1607963520886433467
+2025-12-15 23:02:39,984 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_389_-4154363450733676876
+2025-12-15 23:02:39,997 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_390_7435380603320323109
+2025-12-15 23:02:40,010 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_391_633172674391119958
+2025-12-15 23:02:40,023 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_392_-1712273888992561086
+2025-12-15 23:02:40,035 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_393_-6960184660906896209
+2025-12-15 23:02:40,046 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_394_5225557594407523395
+2025-12-15 23:02:40,057 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_395_-8411151051139094056
+2025-12-15 23:02:40,068 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_396_1564302024438786795
+2025-12-15 23:02:40,079 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_397_5727939749396846727
+2025-12-15 23:02:40,091 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_398_-8893213198664904286
+2025-12-15 23:02:40,104 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_399_-3127372340398043154
+2025-12-15 23:02:40,117 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_400_-8585508463913747211
+2025-12-15 23:02:40,128 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_401_7250462442177421494
+2025-12-15 23:02:40,140 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_402_1429836186482717353
+2025-12-15 23:02:40,151 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_403_4285849692095578319
+2025-12-15 23:02:40,163 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_404_-8537449177778294035
+2025-12-15 23:02:40,174 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_405_7134196565249161863
+2025-12-15 23:02:40,185 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_406_-3491342834697446898
+2025-12-15 23:02:40,200 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_407_2947504682354767705
+2025-12-15 23:02:40,212 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_408_-3208521415099856335
+2025-12-15 23:02:40,224 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_409_7903539269136337445
+2025-12-15 23:02:40,235 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_410_-8647291292355602912
+2025-12-15 23:02:40,247 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_411_9185999853241345747
+2025-12-15 23:02:40,260 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_412_7734107189337985963
+2025-12-15 23:02:40,272 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_413_2503633196786700409
+2025-12-15 23:02:40,284 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_414_633172674391119958
+2025-12-15 23:02:40,296 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_415_633172674391119958
+2025-12-15 23:02:40,308 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_416_21882340463662155
+2025-12-15 23:02:40,321 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_417_7521272791778865882
+2025-12-15 23:02:40,334 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_418_2503633196786700409
+2025-12-15 23:02:40,347 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_419_4813923007586745628
+2025-12-15 23:02:40,359 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_420_-8411151051139094056
+2025-12-15 23:02:40,374 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_421_-988534680608421164
+2025-12-15 23:02:40,387 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_422_-5930930107104500095
+2025-12-15 23:02:40,401 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_423_-8411151051139094056
+2025-12-15 23:02:40,414 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_424_223319306070052903
+2025-12-15 23:02:40,426 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_425_938553026124054705
+2025-12-15 23:02:40,440 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_426_-1313816957603125165
+2025-12-15 23:02:40,456 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_427_592919610305897945
+2025-12-15 23:02:40,471 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_428_4387057308885662708
+2025-12-15 23:02:40,487 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_429_-479078173621410872
+2025-12-15 23:02:40,503 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_430_4259718413389824819
+2025-12-15 23:02:40,518 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_431_-8411151051139094056
+2025-12-15 23:02:40,532 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_432_-8411151051139094056
+2025-12-15 23:02:40,545 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_433_938553026124054705
+2025-12-15 23:02:40,559 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_434_-4172474406401618663
+2025-12-15 23:02:40,572 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_435_633172674391119958
+2025-12-15 23:02:40,585 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_436_4078174740230986203
+2025-12-15 23:02:40,599 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_437_633172674391119958
+2025-12-15 23:02:40,611 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_438_938553026124054705
+2025-12-15 23:02:40,624 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_439_938553026124054705
+2025-12-15 23:02:40,636 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_440_938553026124054705
+2025-12-15 23:02:40,649 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_441_-7390271085598259878
+2025-12-15 23:02:40,665 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_442_938553026124054705
+2025-12-15 23:02:40,678 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_443_938553026124054705
+2025-12-15 23:02:40,692 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_444_938553026124054705
+2025-12-15 23:02:40,703 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_445_633172674391119958
+2025-12-15 23:02:40,716 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_446_-5909285716516979915
+2025-12-15 23:02:40,729 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_447_-5500830653409017735
+2025-12-15 23:02:40,740 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_448_-5909285716516979915
+2025-12-15 23:02:40,752 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_449_-5909285716516979915
+2025-12-15 23:02:40,764 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_450_-2902261975758877369
+2025-12-15 23:02:40,777 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_451_-5909285716516979915
+2025-12-15 23:02:40,793 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_452_-5909285716516979915
+2025-12-15 23:02:40,807 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_453_-5909285716516979915
+2025-12-15 23:02:40,821 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_454_-5909285716516979915
+2025-12-15 23:02:40,836 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_455_-3695128098827483516
+2025-12-15 23:02:40,854 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_456_-5909285716516979915
+2025-12-15 23:02:40,871 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_457_-6206992105026914388
+2025-12-15 23:02:40,888 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_458_-5909285716516979915
+2025-12-15 23:02:40,907 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_459_-5909285716516979915
+2025-12-15 23:02:40,923 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_460_-3604505328553613788
+2025-12-15 23:02:40,943 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_461_-5909285716516979915
+2025-12-15 23:02:40,961 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_462_-5909285716516979915
+2025-12-15 23:02:40,978 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_463_-5909285716516979915
+2025-12-15 23:02:40,991 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_464_-5909285716516979915
+2025-12-15 23:02:41,005 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_465_-1435737904342296637
+2025-12-15 23:02:41,021 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_466_-5909285716516979915
+2025-12-15 23:02:41,035 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_467_-5909285716516979915
+2025-12-15 23:02:41,049 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_468_106836017859627532
+2025-12-15 23:02:41,063 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_469_-5909285716516979915
+2025-12-15 23:02:41,076 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_470_4703093871096899961
+2025-12-15 23:02:41,089 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_471_-3604505328553613788
+2025-12-15 23:02:41,100 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_472_-5909285716516979915
+2025-12-15 23:02:41,115 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_473_7576718937439839155
+2025-12-15 23:02:41,127 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_474_-5909285716516979915
+2025-12-15 23:02:41,139 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_475_633172674391119958
+2025-12-15 23:02:41,151 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_476_-5909285716516979915
+2025-12-15 23:02:41,164 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_477_-7171840153290082835
+2025-12-15 23:02:41,178 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_478_-8640161574842466358
+2025-12-15 23:02:41,194 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_479_-3604505328553613788
+2025-12-15 23:02:41,208 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_480_-4894284548799922019
+2025-12-15 23:02:41,226 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_481_8600170184504838691
+2025-12-15 23:02:41,242 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_482_-5912330305601499190
+2025-12-15 23:02:41,256 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_483_-5909285716516979915
+2025-12-15 23:02:41,273 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_484_3763955401737254629
+2025-12-15 23:02:41,288 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_485_-7171840153290082835
+2025-12-15 23:02:41,304 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_486_-5909285716516979915
+2025-12-15 23:02:41,319 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_487_-470338629065682432
+2025-12-15 23:02:41,335 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_488_633172674391119958
+2025-12-15 23:02:41,351 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_489_-7922829427098901844
+2025-12-15 23:02:41,365 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_490_633172674391119958
+2025-12-15 23:02:41,379 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_491_-5909285716516979915
+2025-12-15 23:02:41,394 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_492_633172674391119958
+2025-12-15 23:02:41,408 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_493_-5909285716516979915
+2025-12-15 23:02:41,420 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_494_-5909285716516979915
+2025-12-15 23:02:41,435 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_495_-5909285716516979915
+2025-12-15 23:02:41,450 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_496_2741814859713581002
+2025-12-15 23:02:41,462 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_497_5668681090818405824
+2025-12-15 23:02:41,476 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_498_-8825704385727190147
+2025-12-15 23:02:41,488 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_499_8610520969970426672
+2025-12-15 23:02:41,501 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_500_1386859647356803224
+2025-12-15 23:02:41,512 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_501_7595165778253874312
+2025-12-15 23:02:41,524 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_502_7595165778253874312
+2025-12-15 23:02:41,538 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_503_-2856238237550270239
+2025-12-15 23:02:41,551 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_504_-7583473290157387051
+2025-12-15 23:02:41,566 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_505_633172674391119958
+2025-12-15 23:02:41,580 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_506_7595165778253874312
+2025-12-15 23:02:41,594 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_507_6389584157094853545
+2025-12-15 23:02:41,607 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_508_8611877199268742958
+2025-12-15 23:02:41,620 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_509_6917743594418447070
+2025-12-15 23:02:41,634 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_510_-8110286337376195192
+2025-12-15 23:02:41,648 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_511_-7845817908214385919
+2025-12-15 23:02:41,662 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_512_8645647691624411711
+2025-12-15 23:02:41,676 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_513_-5037017371960334498
+2025-12-15 23:02:41,690 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_514_-7610239966550246618
+2025-12-15 23:02:41,701 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_515_-1195043802969204103
+2025-12-15 23:02:41,715 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_516_-5562922472141371506
+2025-12-15 23:02:41,729 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_517_633172674391119958
+2025-12-15 23:02:41,743 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_518_-5436228946579134475
+2025-12-15 23:02:41,757 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_519_633172674391119958
+2025-12-15 23:02:41,772 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_520_7764565747358964735
+2025-12-15 23:02:41,787 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_521_-5824265156276744494
+2025-12-15 23:02:41,803 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_522_7112399922374964538
+2025-12-15 23:02:41,819 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_523_8791045810962298083
+2025-12-15 23:02:41,836 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_524_-1393978375845229989
+2025-12-15 23:02:41,853 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_525_4594776995410303666
+2025-12-15 23:02:41,866 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_526_7982976428926789621
+2025-12-15 23:02:41,880 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_527_-5200233674301463364
+2025-12-15 23:02:41,894 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_528_633172674391119958
+2025-12-15 23:02:41,906 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_529_5032333422045263506
+2025-12-15 23:02:41,919 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_530_-219302755191407988
+2025-12-15 23:02:41,935 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_531_-219302755191407988
+2025-12-15 23:02:41,955 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_532_-219302755191407988
+2025-12-15 23:02:41,969 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_533_-2718062657574076974
+2025-12-15 23:02:41,987 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_534_-5381028943064875346
+2025-12-15 23:02:41,999 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_535_-3030435312464213194
+2025-12-15 23:02:42,012 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_536_7196566707562111982
+2025-12-15 23:02:42,025 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_537_6489693804090237513
+2025-12-15 23:02:42,038 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_538_4765487760814578684
+2025-12-15 23:02:42,051 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_539_4306772551399601579
+2025-12-15 23:02:42,064 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_540_-5453345989152875032
+2025-12-15 23:02:42,075 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_541_6965561921984871892
+2025-12-15 23:02:42,087 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_542_1076870921244790663
+2025-12-15 23:02:42,100 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_543_1541101333744320486
+2025-12-15 23:02:42,113 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_544_2018926335774453343
+2025-12-15 23:02:42,126 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_545_7078427701228134848
+2025-12-15 23:02:42,139 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_546_6711139747898213313
+2025-12-15 23:02:42,150 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_547_-2560868240076145038
+2025-12-15 23:02:42,163 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_548_-1630729010431870024
+2025-12-15 23:02:42,179 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_549_-3169102484033242262
+2025-12-15 23:02:42,193 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_550_-5185729751220733773
+2025-12-15 23:02:42,205 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_551_2835717804584826452
+2025-12-15 23:02:42,218 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_552_2574784413052355908
+2025-12-15 23:02:42,232 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_553_49667995610045663
+2025-12-15 23:02:42,245 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_554_-2328984711982524349
+2025-12-15 23:02:42,260 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_555_633172674391119958
+2025-12-15 23:02:42,275 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_556_-3257817125312999072
+2025-12-15 23:02:42,288 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_557_-7832671151537365119
+2025-12-15 23:02:42,302 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_558_-3698752841955834180
+2025-12-15 23:02:42,315 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_559_-6604144648364287420
+2025-12-15 23:02:42,328 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_560_-1348546643840155917
+2025-12-15 23:02:42,343 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_561_-8636002304371084624
+2025-12-15 23:02:42,356 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_562_-2880680797696166822
+2025-12-15 23:02:42,368 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_563_-7538994528773296147
+2025-12-15 23:02:42,379 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_564_7887824856988873155
+2025-12-15 23:02:42,392 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_565_5322185022186347371
+2025-12-15 23:02:42,405 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_566_-2326039323944700098
+2025-12-15 23:02:42,418 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_567_3991112382508337260
+2025-12-15 23:02:42,429 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_568_1989677575901352232
+2025-12-15 23:02:42,441 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_569_7595165778253874312
+2025-12-15 23:02:42,454 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_570_-7171840153290082835
+2025-12-15 23:02:42,467 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_571_1710937832995244410
+2025-12-15 23:02:42,479 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_572_-399294684648999907
+2025-12-15 23:02:42,492 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_573_633172674391119958
+2025-12-15 23:02:42,505 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_574_-778751687793680249
+2025-12-15 23:02:42,516 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_575_-778751687793680249
+2025-12-15 23:02:42,528 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_576_3291412112868031434
+2025-12-15 23:02:42,540 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_577_7304022004221090075
+2025-12-15 23:02:42,551 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_578_7595165778253874312
+2025-12-15 23:02:42,563 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_579_-1530509847732007802
+2025-12-15 23:02:42,574 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_580_633172674391119958
+2025-12-15 23:02:42,585 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_581_-4938490648928196392
+2025-12-15 23:02:42,597 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_582_-1564920766447719134
+2025-12-15 23:02:42,609 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_583_9004597521709392729
+2025-12-15 23:02:42,622 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_584_7169602545745727045
+2025-12-15 23:02:42,634 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_585_3405885781451456295
+2025-12-15 23:02:42,647 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_586_4988961404214116053
+2025-12-15 23:02:42,659 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_587_633172674391119958
+2025-12-15 23:02:42,672 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_588_4207297117626168580
+2025-12-15 23:02:42,684 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_589_4916057447031717711
+2025-12-15 23:02:42,694 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_590_633172674391119958
+2025-12-15 23:02:42,706 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_591_5133048750497458229
+2025-12-15 23:02:42,717 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_592_-8102230055986283303
+2025-12-15 23:02:42,728 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_593_3491326858434640035
+2025-12-15 23:02:42,738 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_594_633172674391119958
+2025-12-15 23:02:42,749 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_595_633172674391119958
+2025-12-15 23:02:42,760 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_596_7595165778253874312
+2025-12-15 23:02:42,773 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_597_633172674391119958
+2025-12-15 23:02:42,786 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_598_-339016076850223236
+2025-12-15 23:02:42,799 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_599_1774075693458448643
+2025-12-15 23:02:42,811 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_600_-709530948153963208
+2025-12-15 23:02:42,822 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_601_-1446194432093820040
+2025-12-15 23:02:42,834 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_602_7568769794520041258
+2025-12-15 23:02:42,846 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_603_415646501025727922
+2025-12-15 23:02:42,861 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_604_8722086636167863881
+2025-12-15 23:02:42,874 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_605_-903128339885595024
+2025-12-15 23:02:42,885 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_606_7638335258371488505
+2025-12-15 23:02:42,897 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_607_-4309551706526355390
+2025-12-15 23:02:42,908 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_608_633172674391119958
+2025-12-15 23:02:42,922 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_609_5766044613327772256
+2025-12-15 23:02:42,935 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_610_633172674391119958
+2025-12-15 23:02:42,949 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_611_6593003975748639448
+2025-12-15 23:02:42,960 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_612_9146315339262911584
+2025-12-15 23:02:42,973 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_613_633172674391119958
+2025-12-15 23:02:42,985 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_614_633172674391119958
+2025-12-15 23:02:42,997 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_615_-5014551073069558529
+2025-12-15 23:02:43,009 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_616_-5885140322890237859
+2025-12-15 23:02:43,021 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_617_633172674391119958
+2025-12-15 23:02:43,034 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_618_-5909285716516979915
+2025-12-15 23:02:43,046 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_619_5516031770954916466
+2025-12-15 23:02:43,058 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_620_7568769794520041258
+2025-12-15 23:02:43,069 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_621_633172674391119958
+2025-12-15 23:02:43,081 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_622_7568769794520041258
+2025-12-15 23:02:43,094 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_623_9146315339262911584
+2025-12-15 23:02:43,106 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_624_783828101218536888
+2025-12-15 23:02:43,118 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_625_-7142908106952041742
+2025-12-15 23:02:43,131 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_626_-5222097983947281525
+2025-12-15 23:02:43,143 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_627_-7891060164019277841
+2025-12-15 23:02:43,183 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_628_-3695128098827483516
+2025-12-15 23:02:43,227 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_629_7761044307883161752
+2025-12-15 23:02:43,237 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_630_6416709692349659491
+2025-12-15 23:02:43,248 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_631_633172674391119958
+2025-12-15 23:02:43,259 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_632_-1438958572323152997
+2025-12-15 23:02:43,271 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_633_7767340083400683846
+2025-12-15 23:02:43,284 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_634_6921850912309938410
+2025-12-15 23:02:43,296 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_635_-2923478044081608648
+2025-12-15 23:02:43,310 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_636_8791045810962298083
+2025-12-15 23:02:43,312 - src.backend.database - INFO - Ã¯π˝÷ÿ∏¥º«¬º: 5237696785547798
+2025-12-15 23:02:43,313 - src.backend.database - INFO - Ã¯π˝÷ÿ∏¥º«¬º: 5239067907195788
+2025-12-15 23:02:43,315 - src.backend.database - INFO - Ã¯π˝÷ÿ∏¥º«¬º: 5239440591033005
+2025-12-15 23:02:43,317 - src.backend.database - INFO - Ã¯π˝÷ÿ∏¥º«¬º: 5239516610166974
+2025-12-15 23:02:43,319 - src.backend.database - INFO - Ã¯π˝÷ÿ∏¥º«¬º: 5237929531935493
+2025-12-15 23:02:43,321 - src.backend.database - INFO - Ã¯π˝÷ÿ∏¥º«¬º: 5239079793852869
+2025-12-15 23:02:43,322 - src.backend.database - INFO - Ã¯π˝÷ÿ∏¥º«¬º: 5239093514208863
+2025-12-15 23:02:43,323 - src.backend.database - INFO - Ã¯π˝÷ÿ∏¥º«¬º: 5237546637853418
+2025-12-15 23:02:43,335 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_0_3394735835147065376
+2025-12-15 23:02:43,349 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_1_-3720445285629480045
+2025-12-15 23:02:43,364 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_2_3016133256099838552
+2025-12-15 23:02:43,376 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_3_2427472045547696267
+2025-12-15 23:02:43,389 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_4_633172674391119958
+2025-12-15 23:02:43,401 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_5_3016133256099838552
+2025-12-15 23:02:43,411 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_6_1599157955738373748
+2025-12-15 23:02:43,424 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_7_633172674391119958
+2025-12-15 23:02:43,439 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_8_1572778551838770555
+2025-12-15 23:02:43,450 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_9_1181351497964483810
+2025-12-15 23:02:43,464 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_10_-3549953279941722446
+2025-12-15 23:02:43,477 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_11_-5565598544771589809
+2025-12-15 23:02:43,490 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_12_8265524734261126672
+2025-12-15 23:02:43,503 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_13_7337780073603146146
+2025-12-15 23:02:43,518 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_14_1885905545063482200
+2025-12-15 23:02:43,531 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_15_7689476207628203751
+2025-12-15 23:02:43,543 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_16_5250264367530499913
+2025-12-15 23:02:43,557 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_17_226603738811633222
+2025-12-15 23:02:43,569 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_18_-8678415682904629696
+2025-12-15 23:02:43,583 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_19_-7120050832910273923
+2025-12-15 23:02:43,596 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_20_-1151630245309150147
+2025-12-15 23:02:43,609 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_21_7656436518676158342
+2025-12-15 23:02:43,622 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_22_-7750910653305620599
+2025-12-15 23:02:43,635 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_23_-5815292657710882430
+2025-12-15 23:02:43,650 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_24_-2916131094559820237
+2025-12-15 23:02:43,662 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_25_6261323701784426963
+2025-12-15 23:02:43,680 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_26_-8052940737210309843
+2025-12-15 23:02:43,697 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_27_8196672973920283001
+2025-12-15 23:02:43,714 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_28_-4496713399476134237
+2025-12-15 23:02:43,734 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_29_-5726678557270980520
+2025-12-15 23:02:43,753 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_30_8491490720080630195
+2025-12-15 23:02:43,774 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_31_2833452758208577976
+2025-12-15 23:02:43,790 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_32_5278477018428705447
+2025-12-15 23:02:43,809 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_33_-4377225414429445735
+2025-12-15 23:02:43,825 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_34_4298756991468069836
+2025-12-15 23:02:43,843 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_35_-3408811976014369352
+2025-12-15 23:02:43,858 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_36_-5309843632784175341
+2025-12-15 23:02:43,874 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_37_-4689359867856635058
+2025-12-15 23:02:43,889 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_38_-3908179011847558665
+2025-12-15 23:02:43,904 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_39_70320732247501161
+2025-12-15 23:02:43,917 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_40_-5887758128671242996
+2025-12-15 23:02:43,931 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_41_-7716785537237806283
+2025-12-15 23:02:43,948 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_42_-8364032827337629981
+2025-12-15 23:02:43,962 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_43_-2283654368273620181
+2025-12-15 23:02:43,977 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_44_8960376654620413616
+2025-12-15 23:02:43,992 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_45_7726544123601535590
+2025-12-15 23:02:44,006 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_46_-6876126089413457461
+2025-12-15 23:02:44,020 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_47_633172674391119958
+2025-12-15 23:02:44,036 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_48_5738105661337654867
+2025-12-15 23:02:44,049 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_49_-172694603881298440
+2025-12-15 23:02:44,061 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_50_-2269345285573963601
+2025-12-15 23:02:44,075 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_51_2313572954418706343
+2025-12-15 23:02:44,087 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_52_6480318779144662428
+2025-12-15 23:02:44,103 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_53_8368058008701594434
+2025-12-15 23:02:44,117 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_54_3218981640345326926
+2025-12-15 23:02:44,131 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_55_3162971921424514964
+2025-12-15 23:02:44,144 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_56_7595165778253874312
+2025-12-15 23:02:44,157 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_57_-1191946292176297932
+2025-12-15 23:02:44,169 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_58_-5982452457719463777
+2025-12-15 23:02:44,184 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_59_4197469050762706062
+2025-12-15 23:02:44,196 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_60_8448615752329311749
+2025-12-15 23:02:44,209 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_61_-7483776272213429275
+2025-12-15 23:02:44,223 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_62_-4013529099823531495
+2025-12-15 23:02:44,236 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_63_-3600183436299924364
+2025-12-15 23:02:44,249 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_64_-1543982683573450286
+2025-12-15 23:02:44,261 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_65_4563485276852886532
+2025-12-15 23:02:44,273 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_66_5947298614095671838
+2025-12-15 23:02:44,287 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_67_-4266958423055926559
+2025-12-15 23:02:44,298 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_68_-8285774724202019513
+2025-12-15 23:02:44,311 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_69_-2331775036447098893
+2025-12-15 23:02:44,325 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_70_8620019738877986343
+2025-12-15 23:02:44,339 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_71_-4557444098216577436
+2025-12-15 23:02:44,352 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_72_-2920201408115777277
+2025-12-15 23:02:44,364 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_73_4673114464064752607
+2025-12-15 23:02:44,379 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_74_-1097242884247225214
+2025-12-15 23:02:44,395 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_75_4462454917271372140
+2025-12-15 23:02:44,410 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_76_7456587058363914881
+2025-12-15 23:02:44,425 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_77_-7118930048706561494
+2025-12-15 23:02:44,439 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_78_8791045810962298083
+2025-12-15 23:02:44,456 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_79_-1451439148325773635
+2025-12-15 23:02:44,472 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_80_1247496574536939603
+2025-12-15 23:02:44,486 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_81_1303378396805000865
+2025-12-15 23:02:44,499 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_82_1758739979665476717
+2025-12-15 23:02:44,511 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_83_3112180267426674537
+2025-12-15 23:02:44,523 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_84_-6626462078984941247
+2025-12-15 23:02:44,535 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_85_-5927035613840816705
+2025-12-15 23:02:44,546 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_86_-2393371185777448141
+2025-12-15 23:02:44,557 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_87_6643412414334626760
+2025-12-15 23:02:44,570 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_88_-6462088899832783032
+2025-12-15 23:02:44,587 - src.backend.database - INFO - µ•Ãı≤Â»Î≥…π¶: comment_89_-9216052230175566913
+2025-12-15 23:02:44,637 - src.backend.database - INFO - ≥…π¶≤Â»Î804Ãıª•∂Ø ˝æ›
+2025-12-15 23:02:44,638 - __main__ - INFO -  ˝æ›ø‚µº»ÎÕÍ≥…: 0∏ˆ”√ªß, 767ÃıŒƒ±æ, 804Ãıª•∂Ø
+2025-12-15 23:02:44,639 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:03:50,228 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:03:50] "GET /overview HTTP/1.1" 200 -
+2025-12-15 23:03:50,613 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:03:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:03:50,616 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:03:50] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:03:50,810 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:03:50,815 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:03:50,874 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:03:51,008 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:03:51] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 23:03:51,039 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:03:51,098 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:03:51] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:11:14,976 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\csv_watcher.py', reloading
+2025-12-15 23:11:15,356 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\watchdog\\observers\\__init__.py', reloading
+2025-12-15 23:11:15,373 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\watchdog\\events.py', reloading
+2025-12-15 23:11:16,078 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:11:21,293 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:11:21,347 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:11:21,370 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:11:26,052 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\watchdog\\observers\\api.py', reloading
+2025-12-15 23:11:26,062 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\watchdog\\utils\\__init__.py', reloading
+2025-12-15 23:11:26,867 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:11:30,819 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:11:30,857 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:11:30,872 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:11:48,570 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\csv_watcher.py', reloading
+2025-12-15 23:11:48,592 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\csv_watcher.py', reloading
+2025-12-15 23:11:49,649 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:11:54,575 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:11:54,616 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:11:54,632 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:13:58,536 - __main__ - INFO - “—¥Ê‘⁄µƒŒƒº˛: weibo_data\#œ„∏€¥Ûª#_Œ¢≤© ˝æ›_99c9c0f6.csv
+2025-12-15 23:13:58,538 - __main__ - INFO - “—¥Ê‘⁄µƒŒƒº˛: weibo_data\#œ„∏€¥Ûª#_∆¿¬€ ˝æ›_99c9c0f6.csv
+2025-12-15 23:13:58,540 - __main__ - INFO - “—¥Ê‘⁄µƒŒƒº˛: weibo_data\test.csv
+2025-12-15 23:13:58,541 - __main__ - INFO - “—¥Ê‘⁄µƒŒƒº˛: weibo_data\œ„∏€¥Ûª_Œ¢≤© ˝æ›.csv
+2025-12-15 23:13:58,542 - __main__ - INFO - “—¥Ê‘⁄µƒŒƒº˛: weibo_data\œ„∏€¥Ûª_∆¿¬€ ˝æ›.csv
+2025-12-15 23:13:58,545 - __main__ - INFO - ø™ ºº‡øÿƒø¬º: weibo_data
+2025-12-15 23:13:58,545 - __main__ - INFO - ∞¥ Ctrl+C Õ£÷πº‡øÿ
+2025-12-15 23:16:15,463 - __main__ - INFO - “—¥Ê‘⁄µƒŒƒº˛: weibo_data\#œ„∏€¥Ûª#_Œ¢≤© ˝æ›_99c9c0f6.csv
+2025-12-15 23:16:15,465 - __main__ - INFO - “—¥Ê‘⁄µƒŒƒº˛: weibo_data\#œ„∏€¥Ûª#_∆¿¬€ ˝æ›_99c9c0f6.csv
+2025-12-15 23:16:15,465 - __main__ - INFO - “—¥Ê‘⁄µƒŒƒº˛: weibo_data\test.csv
+2025-12-15 23:16:15,466 - __main__ - INFO - “—¥Ê‘⁄µƒŒƒº˛: weibo_data\test_new.csv
+2025-12-15 23:16:15,466 - __main__ - INFO - “—¥Ê‘⁄µƒŒƒº˛: weibo_data\œ„∏€¥Ûª_Œ¢≤© ˝æ›.csv
+2025-12-15 23:16:15,467 - __main__ - INFO - “—¥Ê‘⁄µƒŒƒº˛: weibo_data\œ„∏€¥Ûª_∆¿¬€ ˝æ›.csv
+2025-12-15 23:16:15,470 - __main__ - INFO - ø™ ºº‡øÿƒø¬º: weibo_data
+2025-12-15 23:16:15,470 - __main__ - INFO - ∞¥ Ctrl+C Õ£÷πº‡øÿ
+2025-12-15 23:18:01,638 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:18:01,737 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-15 23:18:01,737 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-15 23:18:01,771 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:18:06,525 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:18:06,575 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:18:06,593 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:18:16,665 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:18:16] "GET /overview HTTP/1.1" 200 -
+2025-12-15 23:18:17,036 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:18:17] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:18:17,073 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:18:17] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:18:17,543 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:18:17,544 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:18:17,558 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:18:17,562 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:18:17,566 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:18:17] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:18:17,569 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:18:17] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 23:18:17,989 - __main__ - INFO - ºÏ≤‚µΩ–¬CSVŒƒº˛: weibo_data\test_realtime.csv
+2025-12-15 23:18:19,992 - __main__ - WARNING - Œƒº˛≤ª¥Ê‘⁄ªÚŒ™ø’: weibo_data\test_realtime.csv
+2025-12-15 23:18:23,573 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\flask\\__init__.py', reloading
+2025-12-15 23:18:23,591 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\flask\\app.py', reloading
+2025-12-15 23:18:23,650 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\flask\\sansio\\app.py', reloading
+2025-12-15 23:18:23,684 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\flask\\sansio\\scaffold.py', reloading
+2025-12-15 23:18:23,717 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\flask\\templating.py', reloading
+2025-12-15 23:18:23,727 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\jinja2\\__init__.py', reloading
+2025-12-15 23:18:23,734 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\jinja2\\environment.py', reloading
+2025-12-15 23:18:24,274 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:18:28,641 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:18:28,710 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:18:28,736 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:18:28,791 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\numpy\\typing\\__init__.py', reloading
+2025-12-15 23:18:29,181 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:18:33,457 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:18:33,498 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:18:33,513 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:18:33,653 - __main__ - INFO - ºÏ≤‚µΩCSVŒƒº˛–ﬁ∏ƒ: weibo_data\test_realtime.csv
+2025-12-15 23:18:33,656 - __main__ - INFO - ºÏ≤‚µΩCSVŒƒº˛–ﬁ∏ƒ: weibo_data\test_realtime.csv
+2025-12-15 23:18:33,658 - __main__ - INFO - ºÏ≤‚µΩCSVŒƒº˛–ﬁ∏ƒ: weibo_data\test_realtime.csv
+2025-12-15 23:18:39,625 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\soupsieve\\__init__.py', reloading
+2025-12-15 23:18:41,115 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:18:46,087 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:18:46,134 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:18:46,155 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:18:51,477 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:18:51] "GET / HTTP/1.1" 200 -
+2025-12-15 23:18:51,832 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:18:51] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:18:51,964 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:18:51] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:18:52,680 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:18:52,681 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:18:52,695 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:18:52,698 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:18:52] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:18:52,701 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:18:52,703 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:18:52] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 23:19:31,930 - __main__ - INFO - ºÏ≤‚µΩ–¬CSVŒƒº˛: weibo_data\test_realtime.csv
+2025-12-15 23:19:33,933 - __main__ - INFO - ø™ º¥¶¿ÌCSVŒƒº˛: weibo_data\test_realtime.csv
+2025-12-15 23:19:33,934 - __main__ - WARNING - Œ¥÷™∏Ò ΩµƒCSVŒƒº˛: test_realtime.csv
+2025-12-15 23:19:33,935 - __main__ - INFO - ºÏ≤‚µΩCSVŒƒº˛–ﬁ∏ƒ: weibo_data\test_realtime.csv
+2025-12-15 23:19:46,435 - __main__ - INFO - ºÏ≤‚µΩCSVŒƒº˛–ﬁ∏ƒ: weibo_data\test_realtime.csv
+2025-12-15 23:20:45,405 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:20:45] "GET /overview HTTP/1.1" 200 -
+2025-12-15 23:20:45,562 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:20:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:20:45,662 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:20:45] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:20:45,827 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:20:45,847 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:20:45,980 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:20:45,982 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:20:45] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 23:20:45,991 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:20:45,993 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:20:45] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:22:04,717 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:22:04] "GET /analysis HTTP/1.1" 200 -
+2025-12-15 23:22:04,976 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:22:04] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:22:04,989 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:22:04] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:22:05,232 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:22:05] "[33mGET /api/keyword/wordcloud HTTP/1.1[0m" 404 -
+2025-12-15 23:22:07,429 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:22:07] "[33mGET /api/keyword/wordcloud HTTP/1.1[0m" 404 -
+2025-12-15 23:22:08,623 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:22:08] "[33mGET /api/keyword/wordcloud HTTP/1.1[0m" 404 -
+2025-12-15 23:22:18,587 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:22:18] "[33mGET /api/keyword/wordcloud HTTP/1.1[0m" 404 -
+2025-12-15 23:22:20,146 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:22:20] "[33mGET /api/keyword/wordcloud HTTP/1.1[0m" 404 -
+2025-12-15 23:23:01,066 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:23:23,381 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:23:23,399 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:27:50,625 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:27:50] "[33mGET /api/keyword/wordcloud HTTP/1.1[0m" 404 -
+2025-12-15 23:30:11,218 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\frontend\\app.py', reloading
+2025-12-15 23:30:11,238 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\frontend\\app.py', reloading
+2025-12-15 23:30:11,355 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\frontend\\app.py', reloading
+2025-12-15 23:30:16,712 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:30:32,778 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:30:32,856 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:30:32,880 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:31:56,169 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\frontend\\app.py', reloading
+2025-12-15 23:31:57,407 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:32:02,307 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:32:02,350 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:32:02,369 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:33:10,815 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:33:10,824 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:33:30,436 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:33:30] "GET /analysis HTTP/1.1" 200 -
+2025-12-15 23:33:31,671 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:33:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:33:31,674 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:33:31] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:33:31,831 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:33:31] "[33mGET /api/keyword/wordcloud HTTP/1.1[0m" 404 -
+2025-12-15 23:33:33,277 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:33:33] "GET /overview HTTP/1.1" 200 -
+2025-12-15 23:33:33,368 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:33:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:33:33,413 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:33:33] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:33:33,651 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:33:33,652 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:33:33,668 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:33:33,671 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:33:33,676 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:33:33] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:33:33,678 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:33:33] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 23:33:37,243 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:33:37] "GET /overview HTTP/1.1" 200 -
+2025-12-15 23:33:37,391 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:33:37] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:33:37,414 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:33:37] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:33:37,482 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:33:37,502 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:33:37,525 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:33:37,526 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:33:37,528 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:33:37] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 23:33:37,531 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:33:37] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:33:58,830 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:33:58,909 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-15 23:33:58,910 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-15 23:33:58,935 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:34:02,701 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:34:02,761 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:34:02,783 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:35:44,603 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\backend\\data_collection\\WbCrawlerTopicUser2.py', reloading
+2025-12-15 23:35:44,605 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\backend\\data_collection\\WbCrawlerTopicUser2.py', reloading
+2025-12-15 23:35:45,017 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:35:49,277 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:35:49,357 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:35:49,388 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:36:00,310 - __main__ - INFO - ============================================================
+2025-12-15 23:36:00,311 - __main__ - INFO - Œ¢≤©ª∞Ã‚≈¿≥Êø™ º‘À––
+2025-12-15 23:36:00,311 - __main__ - INFO - ============================================================
+2025-12-15 23:36:00,312 - __main__ - INFO - ª∞Ã‚: #÷–√¿Œ¿–«#
+2025-12-15 23:36:00,313 - __main__ - INFO - À—À˜¿‡–Õ: »»√≈
+2025-12-15 23:36:00,313 - __main__ - INFO - ≤…ºØ“≥ ˝: 1
+2025-12-15 23:36:00,313 - __main__ - INFO - √øÃıŒ¢≤©∆¿¬€ ˝: 10
+2025-12-15 23:36:00,314 - __main__ - INFO - ============================================================
+
+2025-12-15 23:36:00,314 - __main__ - INFO - ’˝‘⁄≥ı ºªØ ˝æ›ø‚...
+2025-12-15 23:36:00,372 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:36:00,373 - __main__ - INFO -  ˝æ›ø‚¡¨Ω”≥…π¶£°
+2025-12-15 23:36:00,379 - src.backend.database - INFO - ≥…π¶¥¥Ω®À˘”– ˝æ›ø‚±Ì
+2025-12-15 23:36:00,380 - __main__ - INFO - 
+==================================================
+2025-12-15 23:36:00,381 - __main__ - INFO - ’˝‘⁄¥¶¿Ìµ⁄1“≥...
+2025-12-15 23:36:00,381 - __main__ - INFO - ==================================================
+2025-12-15 23:36:04,833 - __main__ - INFO - µ⁄1“≥Ω‚Œˆ≥…π¶£°π≤1ÃıŒ¢≤©
+2025-12-15 23:36:04,839 - __main__ - INFO - 
+’˝‘⁄¥¶¿ÌŒ¢≤©1/1: ID=5092218234995690
+2025-12-15 23:36:04,847 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\logging\\__init__.py', reloading
+2025-12-15 23:36:06,036 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:36:10,097 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:36:10,141 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:36:10,156 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:36:11,627 - __main__ - INFO - Œ¢≤©5092218234995690∆¿¬€≈¿»°ÕÍ≥…£¨π≤4Ãı∆¿¬€
+2025-12-15 23:36:11,628 - __main__ - INFO - µ»¥˝3.1√Î∫ÛºÃ–¯...
+2025-12-15 23:36:14,725 - __main__ - INFO - 
+============================================================
+2025-12-15 23:36:14,739 - __main__ - INFO - ≈¿»°ÕÍ≥…!
+2025-12-15 23:36:14,741 - __main__ - INFO - ◊‹”√ ±: 14.3√Î
+2025-12-15 23:36:14,742 - __main__ - INFO - π≤≤…ºØŒ¢≤©: 1Ãı
+2025-12-15 23:36:14,743 - __main__ - INFO - π≤≤…ºØ∆¿¬€: 4Ãı
+2025-12-15 23:36:14,744 - __main__ - INFO - ============================================================
+
+2025-12-15 23:36:14,772 - __main__ - INFO - ºÏ≤‚µΩ–¬CSVŒƒº˛: weibo_data\÷–√¿Œ¿–«_Œ¢≤© ˝æ›.csv
+2025-12-15 23:36:14,807 - __main__ - INFO - 
+Œ¢≤© ˝æ›‘§¿¿:
+2025-12-15 23:36:14,834 - __main__ - INFO - 
+Œ¢≤© ˝æ›¡–√˚: ['Œ¢≤©ID', '”√ªßID', '”√ªß√˚', 'Œ¢≤©ƒ⁄»›', '∑¢≤º ±º‰', '◊™∑¢ ˝', '∆¿¬€ ˝', 'µ„‘ﬁ ˝', '≈¿»° ±º‰']
+2025-12-15 23:36:14,865 - __main__ - INFO - 
+∆¿¬€ ˝æ›‘§¿¿:
+2025-12-15 23:36:14,879 - __main__ - INFO -                Œ¢≤©ID ∆¿¬€º∂±                            ∑¢≤º ±º‰        ”√ªßID       ”√ªßÍ«≥∆  µ„‘ﬁ ˝                                      ∆¿¬€ƒ⁄»› ªÿ∏¥»À                 ≈¿»° ±º‰
+0  5092218234995690    1  Tue Oct 22 16:16:32 +0800 2024  5934599161  mayiyahoo    0            ’‚æÕ»´«Ú24–° ±º‡øÿ¡À ∂ºÕÊµ√¡˘ ’Ê√ª…∂∫√¥Úµƒ “ªµ„ª˙ª·∂º√ª  ≤©÷˜  2025-12-15 23:36:09
+1  5092218234995690    1  Tue Oct 22 11:16:52 +0800 2024  7156732278     ∏µœ»…˙µƒ“‚º˚    0                                   ≤ªø™∑≈∏ﬂ«Âœ‘ æ  ≤©÷˜  2025-12-15 23:36:10
+2  5092218234995690    1  Tue Oct 22 10:08:20 +0800 2024  5878659096       ≥¨ª∞…Á«¯    0  ∫√æ√≤ªº˚£¨Œ“∫Õ–°ªÔ∞È√«∂º‘⁄ø∆∆’µƒ≥¨ª∞…Á«¯µ»ƒ„£¨øÏµ„¿¥ø¥ø¥∞…£¨ªÿº“÷∏¬∑>>ø∆∆’≥¨ª∞  ≤©÷˜  2025-12-15 23:36:10
+3  5092218234995690    1  Wed Oct 30 08:37:09 +0800 2024  2567567342     7≤  ˝◊÷»À…˙    0                     “ª∏ˆ «π‚—ß≥…œÒ£¨“ª∏ˆ «¿◊¥Ô≥…œÒ°£√ªø…±»–‘°£  ≤©÷˜  2025-12-15 23:36:10
+2025-12-15 23:36:14,881 - __main__ - INFO - 
+∆¿¬€ ˝æ›¡–√˚: ['Œ¢≤©ID', '∆¿¬€º∂±', '∑¢≤º ±º‰', '”√ªßID', '”√ªßÍ«≥∆', 'µ„‘ﬁ ˝', '∆¿¬€ƒ⁄»›', 'ªÿ∏¥»À', '≈¿»° ±º‰']
+2025-12-15 23:36:14,881 - __main__ - INFO - 
+À˘”– ˝æ›“—±£¥ÊµΩ weibo_data Œƒº˛º–÷–!
+2025-12-15 23:36:14,883 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:36:16,811 - __main__ - INFO - ø™ º¥¶¿ÌCSVŒƒº˛: weibo_data\÷–√¿Œ¿–«_Œ¢≤© ˝æ›.csv
+2025-12-15 23:36:16,813 - import_csv_data - INFO - ø™ ºµº»ÎŒ¢≤© ˝æ›: weibo_data\÷–√¿Œ¿–«_Œ¢≤© ˝æ›.csv
+2025-12-15 23:36:16,827 - import_csv_data - INFO - ∂¡»°µΩ 1 ÃıŒ¢≤©º«¬º
+2025-12-15 23:36:16,829 - import_csv_data - INFO - ¥¶¿ÌÕÍ≥…: 1∏ˆ”√ªß, 1ÃıŒƒ±æ, 2Ãıª•∂Ø
+2025-12-15 23:36:16,876 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:36:16,877 - __main__ - INFO - µº»Î ˝æ›ø‚: 1∏ˆ”√ªß, 1ÃıŒƒ±æ, 2Ãıª•∂Ø
+2025-12-15 23:36:16,942 - src.backend.database - INFO - ≥…π¶≤Â»Î1Ãı”√ªß–≈œ¢
+2025-12-15 23:36:16,962 - src.backend.database - INFO - ≥…π¶≤Â»Î1ÃıŒƒ±æƒ⁄»›
+2025-12-15 23:36:16,981 - src.backend.database - INFO - ≥…π¶≤Â»Î2Ãıª•∂Ø ˝æ›
+2025-12-15 23:36:16,983 - __main__ - INFO - Œƒº˛ ÷–√¿Œ¿–«_Œ¢≤© ˝æ›.csv µº»ÎÕÍ≥…: 1∏ˆ”√ªß, 1ÃıŒƒ±æ, 2Ãıª•∂Ø
+2025-12-15 23:36:16,985 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:36:16,986 - __main__ - INFO - ºÏ≤‚µΩCSVŒƒº˛–ﬁ∏ƒ: weibo_data\÷–√¿Œ¿–«_Œ¢≤© ˝æ›.csv
+2025-12-15 23:36:16,986 - __main__ - INFO - ºÏ≤‚µΩ–¬CSVŒƒº˛: weibo_data\÷–√¿Œ¿–«_∆¿¬€ ˝æ›.csv
+2025-12-15 23:36:18,990 - __main__ - INFO - ø™ º¥¶¿ÌCSVŒƒº˛: weibo_data\÷–√¿Œ¿–«_∆¿¬€ ˝æ›.csv
+2025-12-15 23:36:18,997 - import_csv_data - INFO - ø™ ºµº»Î∆¿¬€ ˝æ›: weibo_data\÷–√¿Œ¿–«_∆¿¬€ ˝æ›.csv
+2025-12-15 23:36:19,006 - import_csv_data - INFO - ∂¡»°µΩ 4 Ãı∆¿¬€º«¬º
+2025-12-15 23:36:19,011 - import_csv_data - INFO - ∆¿¬€¥¶¿ÌÕÍ≥…: 4∏ˆ”√ªß, 4ÃıŒƒ±æ, 4Ãıª•∂Ø
+2025-12-15 23:36:19,012 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:36:19,019 - __main__ - INFO - µº»Î ˝æ›ø‚: 4∏ˆ”√ªß, 4ÃıŒƒ±æ, 4Ãıª•∂Ø
+2025-12-15 23:36:19,057 - src.backend.database - INFO - ≥…π¶≤Â»Î4Ãı”√ªß–≈œ¢
+2025-12-15 23:36:19,077 - src.backend.database - INFO - ≥…π¶≤Â»Î4ÃıŒƒ±æƒ⁄»›
+2025-12-15 23:36:19,099 - src.backend.database - INFO - ≥…π¶≤Â»Î4Ãıª•∂Ø ˝æ›
+2025-12-15 23:36:19,099 - __main__ - INFO - Œƒº˛ ÷–√¿Œ¿–«_∆¿¬€ ˝æ›.csv µº»ÎÕÍ≥…: 4∏ˆ”√ªß, 4ÃıŒƒ±æ, 4Ãıª•∂Ø
+2025-12-15 23:36:19,100 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:36:19,102 - __main__ - INFO - ºÏ≤‚µΩCSVŒƒº˛–ﬁ∏ƒ: weibo_data\÷–√¿Œ¿–«_∆¿¬€ ˝æ›.csv
+2025-12-15 23:37:34,678 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:37:34] "GET /overview HTTP/1.1" 200 -
+2025-12-15 23:37:35,444 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:37:35] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:37:35,457 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:37:35] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:37:35,613 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:37:35,614 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:37:35,628 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:37:35,632 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:37:35] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:37:35,633 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:37:35,636 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:37:35] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 23:37:42,852 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:37:42] "GET /overview HTTP/1.1" 200 -
+2025-12-15 23:37:42,933 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:37:42] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:37:43,049 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:37:43] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:37:43,331 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:37:43,337 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:37:43,365 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:37:43,367 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:37:43] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:37:43,375 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:37:43,385 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:37:43] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 23:37:53,597 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:37:53] "GET /overview HTTP/1.1" 200 -
+2025-12-15 23:37:53,667 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:37:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:37:53,679 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:37:53] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:37:53,719 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:37:53,727 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:37:53,748 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:37:53,753 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:37:53,754 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:37:53] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:37:53,755 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:37:53] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 23:38:42,822 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:42] "GET /overview HTTP/1.1" 200 -
+2025-12-15 23:38:42,911 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:42] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:38:42,931 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:42] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:38:42,962 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:38:42,967 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:38:42,983 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:38:42,984 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:38:42,986 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:42] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:38:42,986 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:42] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 23:38:44,734 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:44] "GET /analysis HTTP/1.1" 200 -
+2025-12-15 23:38:44,818 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:44] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:38:44,842 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:44] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:38:45,041 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:45] "[33mGET /api/keyword/wordcloud HTTP/1.1[0m" 404 -
+2025-12-15 23:38:46,221 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:46] "GET /overview HTTP/1.1" 200 -
+2025-12-15 23:38:46,301 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:46] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:38:46,306 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:46] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:38:46,354 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:38:46,359 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:38:46,367 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:38:46,370 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:46] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:38:46,379 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:38:46,386 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:46] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 23:38:49,720 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:49] "GET /overview HTTP/1.1" 200 -
+2025-12-15 23:38:49,781 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:49] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:38:49,799 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:49] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:38:49,830 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:38:49,833 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:38:49,849 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:38:49,851 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:49] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:38:49,856 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:38:49,860 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:38:49] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 23:40:04,098 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\bs4\\element.py', reloading
+2025-12-15 23:40:04,950 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:40:18,564 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:40:18,605 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:40:18,624 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:40:53,639 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\check_db_content.py', reloading
+2025-12-15 23:40:54,593 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:40:59,476 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:40:59,526 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:40:59,550 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:41:11,533 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:41:26,990 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\check_db_content.py', reloading
+2025-12-15 23:41:26,992 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\check_db_content.py', reloading
+2025-12-15 23:41:26,994 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\check_db_content.py', reloading
+2025-12-15 23:41:28,354 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:41:33,215 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:41:33,262 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:41:33,281 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:41:41,171 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:41:41,211 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:42:16,247 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\frontend\\app.py', reloading
+2025-12-15 23:42:16,261 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\frontend\\app.py', reloading
+2025-12-15 23:42:16,263 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\frontend\\app.py', reloading
+2025-12-15 23:42:17,394 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:42:21,917 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:42:21,969 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:42:21,989 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:42:51,652 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\test_api.py', reloading
+2025-12-15 23:42:52,797 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:42:57,784 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:42:57,823 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:42:57,844 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:43:06,798 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:43:06,809 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:43:06,812 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:43:06] "GET /api/topics/database HTTP/1.1" 200 -
+2025-12-15 23:43:38,675 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:43:38] "GET /overview HTTP/1.1" 200 -
+2025-12-15 23:43:39,507 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:43:39] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:43:39,511 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:43:39] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:43:39,559 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:43:39,567 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:43:39,581 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:43:39,582 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:43:39,584 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:43:39] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 23:43:39,585 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:43:39] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:44:31,236 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:44:31,355 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-15 23:44:31,356 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-15 23:44:31,383 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:44:35,507 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:44:35,564 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:44:35,586 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:44:50,680 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:44:50] "GET / HTTP/1.1" 200 -
+2025-12-15 23:44:51,079 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:44:51] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:44:51,100 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:44:51] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:44:51,528 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:44:51,529 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:44:51,548 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:44:51,553 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:44:51] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:44:51,560 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:44:51,563 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:44:51] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 23:44:59,169 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:44:59] "GET / HTTP/1.1" 200 -
+2025-12-15 23:44:59,247 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:44:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:44:59,254 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:44:59] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:44:59,353 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:44:59,355 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:44:59,368 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:44:59,369 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:44:59] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:44:59,373 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:44:59,377 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:44:59] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 23:45:05,977 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:05] "GET /analysis HTTP/1.1" 200 -
+2025-12-15 23:45:06,078 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:06] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:45:06,148 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:06] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:45:06,275 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:06] "[33mGET /api/keyword/wordcloud HTTP/1.1[0m" 404 -
+2025-12-15 23:45:08,279 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:08] "GET /network HTTP/1.1" 200 -
+2025-12-15 23:45:08,351 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:45:08,356 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:08] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:45:08,377 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:45:08,380 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:45:08,386 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:45:08,406 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:45:08,411 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:45:08,412 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:08] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 23:45:08,414 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:08] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:45:08,470 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:45:08,488 - src.backend.network_analysis.network_analyzer - INFO - ≥…π¶º”‘ÿ ˝æ›£∫0∏ˆ”√ªß¡¢≥°£¨1345Ãıª•∂Ø
+2025-12-15 23:45:08,767 - src.backend.network_analysis.network_analyzer - INFO - ≥…π¶ππΩ®◊‹ÃÂÕ¯¬Á£∫0∏ˆΩ⁄µ„£¨0Ãı±ﬂ
+2025-12-15 23:45:08,887 - src.backend.network_analysis.network_analyzer - INFO - ≥…π¶ππΩ®ªÿ∏¥Õ¯¬Á£∫0∏ˆΩ⁄µ„£¨0Ãı±ﬂ
+2025-12-15 23:45:08,893 - src.backend.network_analysis.network_analyzer - INFO - ≥…π¶ππΩ®◊™∑¢Õ¯¬Á£∫0∏ˆΩ⁄µ„£¨0Ãı±ﬂ
+2025-12-15 23:45:08,903 - src.backend.network_analysis.network_analyzer - ERROR - …Á«¯ºÏ≤‚ ß∞‹£∫division by zero
+2025-12-15 23:45:08,905 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:08] "[35m[1mGET /api/network_data?limit=100 HTTP/1.1[0m" 500 -
+2025-12-15 23:45:10,049 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:10] "GET /user_profile HTTP/1.1" 200 -
+2025-12-15 23:45:10,150 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:10] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:45:10,218 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:10] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:45:10,290 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:45:10,293 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:45:10,301 - __main__ - ERROR - ªÒ»°”√ªß»Àø⁄Õ≥º∆—ß ˝æ› ß∞‹£∫(sqlite3.OperationalError) no such column: age
+[SQL: 
+            SELECT 
+                CASE 
+                    WHEN age BETWEEN 18 AND 24 THEN '18-24ÀÍ'
+                    WHEN age BETWEEN 25 AND 34 THEN '25-34ÀÍ'
+                    WHEN age BETWEEN 35 AND 44 THEN '35-44ÀÍ'
+                    WHEN age BETWEEN 45 AND 54 THEN '45-54ÀÍ'
+                    WHEN age >= 55 THEN '55ÀÍ“‘…œ'
+                    ELSE 'Œ¥÷™'
+                END as age_group,
+                COUNT(*) as count
+            FROM user_info
+            GROUP BY age_group
+        ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-15 23:45:10,303 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:45:10,306 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:10] "[35m[1mGET /api/user/demographics HTTP/1.1[0m" 500 -
+2025-12-15 23:45:10,335 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:45:10,336 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:10] "GET /api/user/behavior HTTP/1.1" 200 -
+2025-12-15 23:45:11,401 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:11] "GET /analysis HTTP/1.1" 200 -
+2025-12-15 23:45:11,481 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:11] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:45:11,483 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:11] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:45:11,573 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:11] "[33mGET /api/keyword/wordcloud HTTP/1.1[0m" 404 -
+2025-12-15 23:45:13,301 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:13] "GET /overview HTTP/1.1" 200 -
+2025-12-15 23:45:13,365 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:13] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-15 23:45:13,376 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:13] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-15 23:45:13,405 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:45:13,411 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:45:13,533 - src.backend.network_analysis.network_analyzer - ERROR - º´ªØ÷∏±Íº∆À„ ß∞‹£∫division by zero
+2025-12-15 23:45:13,535 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:45:13,537 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:13] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-15 23:45:13,538 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:45:13,540 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:45:13] "GET /api/stats HTTP/1.1" 200 -
+2025-12-15 23:58:59,466 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:58:59,483 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:59:01,182 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\check_text_content.py', reloading
+2025-12-15 23:59:01,186 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\backend\\data_preprocessing\\preprocessor.py', reloading
+2025-12-15 23:59:01,190 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\backend\\data_processing\\data_importer.py', reloading
+2025-12-15 23:59:01,193 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\backend\\database.py', reloading
+2025-12-15 23:59:01,196 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\backend\\network_analysis\\network_analyzer.py', reloading
+2025-12-15 23:59:01,200 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\backend\\real_time_analysis\\topic_analyzer.py', reloading
+2025-12-15 23:59:01,202 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\backend\\stance_detection\\stance_detector.py', reloading
+2025-12-15 23:59:01,211 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\backend\\user_polarization\\user_polarization.py', reloading
+2025-12-15 23:59:01,220 - __main__ - INFO - ºÏ≤‚µΩCSVŒƒº˛–ﬁ∏ƒ: weibo_data\#œ„∏€¥Ûª#_Œ¢≤© ˝æ›_99c9c0f6.csv
+2025-12-15 23:59:01,225 - __main__ - INFO - ºÏ≤‚µΩCSVŒƒº˛–ﬁ∏ƒ: weibo_data\#œ„∏€¥Ûª#_∆¿¬€ ˝æ›_99c9c0f6.csv
+2025-12-15 23:59:01,227 - __main__ - INFO - ºÏ≤‚µΩCSVŒƒº˛–ﬁ∏ƒ: weibo_data\œ„∏€¥Ûª_Œ¢≤© ˝æ›.csv
+2025-12-15 23:59:01,230 - __main__ - INFO - ºÏ≤‚µΩCSVŒƒº˛–ﬁ∏ƒ: weibo_data\œ„∏€¥Ûª_∆¿¬€ ˝æ›.csv
+2025-12-15 23:59:01,890 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:59:06,186 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-15 23:59:06,226 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:59:06,245 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-15 23:59:11,354 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-15 23:59:11,370 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-15 23:59:11,373 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 23:59:11] "GET /api/topics/database HTTP/1.1" 200 -
+2025-12-15 23:59:35,358 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-15 23:59:35,406 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-15 23:59:35,481 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-15 23:59:39,564 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 23:59:39,582 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-16 00:02:24,060 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 00:02:24,069 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 00:02:24,072 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:02:24] "GET /api/topics/database HTTP/1.1" 200 -
+2025-12-16 00:03:19,019 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:03:19] "GET /overview HTTP/1.1" 200 -
+2025-12-16 00:03:20,294 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:03:20] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-16 00:03:20,304 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:03:20] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-16 00:03:20,361 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 00:03:20,364 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 00:03:20,377 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 00:03:20,378 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 00:03:20,382 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:03:20] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-16 00:03:20,383 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:03:20] "GET /api/stats HTTP/1.1" 200 -
+2025-12-16 00:03:47,760 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:03:47] "GET /overview HTTP/1.1" 200 -
+2025-12-16 00:03:47,856 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:03:47] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-16 00:03:47,859 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:03:47] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-16 00:03:47,962 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 00:03:47,968 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 00:03:47,992 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 00:03:48,006 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 00:03:48,008 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:03:48] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-16 00:03:48,009 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:03:48] "GET /api/stats HTTP/1.1" 200 -
+2025-12-16 00:04:21,963 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-16 00:04:22,056 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-16 00:04:22,057 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-16 00:04:22,086 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-16 00:04:25,981 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-16 00:04:26,040 - werkzeug - WARNING -  * Debugger is active!
+2025-12-16 00:04:26,058 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-16 00:04:30,253 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:30] "GET / HTTP/1.1" 200 -
+2025-12-16 00:04:30,615 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:30] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-12-16 00:04:30,629 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:30] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-12-16 00:04:31,000 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 00:04:31,001 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 00:04:31,016 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 00:04:31,018 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:31] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-16 00:04:31,024 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 00:04:31,028 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:31] "GET /api/stats HTTP/1.1" 200 -
+2025-12-16 00:04:43,879 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:43] "GET /overview HTTP/1.1" 200 -
+2025-12-16 00:04:43,959 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:43] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-16 00:04:43,975 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:43] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-16 00:04:44,067 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 00:04:44,074 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 00:04:44,173 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 00:04:44,174 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 00:04:44,177 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:44] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-16 00:04:44,180 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:44] "GET /api/stats HTTP/1.1" 200 -
+2025-12-16 00:04:45,225 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:45] "GET /analysis HTTP/1.1" 200 -
+2025-12-16 00:04:45,276 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-16 00:04:45,291 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:45] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-16 00:04:45,410 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:45] "[33mGET /api/keyword/wordcloud HTTP/1.1[0m" 404 -
+2025-12-16 00:04:46,755 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:46] "GET /overview HTTP/1.1" 200 -
+2025-12-16 00:04:46,825 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:46] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-16 00:04:46,828 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:46] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-16 00:04:46,869 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 00:04:46,872 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 00:04:46,888 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 00:04:46,889 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 00:04:46,891 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:46] "GET /api/stats HTTP/1.1" 200 -
+2025-12-16 00:04:46,897 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:04:46] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-16 00:06:30,974 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:06:30] "GET /overview HTTP/1.1" 200 -
+2025-12-16 00:06:31,061 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:06:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-16 00:06:31,096 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:06:31] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-16 00:06:31,174 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 00:06:31,225 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 00:06:31,239 - src.backend.real_time_analysis.topic_analyzer - INFO - ªÒ»°»»√≈ª∞Ã‚£¨«∞10∏ˆ
+2025-12-16 00:06:31,294 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 00:06:31,296 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 00:06:31,307 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 00:06:31,308 - src.backend.real_time_analysis.topic_analyzer - ERROR - ªÒ»°»»√≈ª∞Ã‚ ß∞‹: Textual SQL expression '\n                SELECT \n...' should be explicitly declared as text('\n                SELECT \n...')
+2025-12-16 00:06:31,319 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:06:31] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-16 00:06:31,325 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 00:06:31,327 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 00:06:31,338 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:06:31] "GET /api/topics/trending?limit=10 HTTP/1.1" 200 -
+2025-12-16 00:06:31,340 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 00:06:31,347 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:06:31] "GET /api/stats HTTP/1.1" 200 -
+2025-12-16 00:06:31,351 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 00:06:31] "GET /api/topics/database HTTP/1.1" 200 -
+2025-12-16 00:18:27,913 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\sqlalchemy\\__init__.py', reloading
+2025-12-16 00:18:27,913 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\sqlalchemy\\__init__.py', reloading
+2025-12-16 00:18:27,939 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\sqlalchemy\\sql\\expression.py', reloading
+2025-12-16 00:18:27,964 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\sqlalchemy\\sql\\_elements_constructors.py', reloading
+2025-12-16 00:18:28,028 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\sqlalchemy\\sql\\coercions.py', reloading
+2025-12-16 00:18:28,592 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-16 00:18:28,651 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-16 00:18:36,456 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-16 00:18:36,506 - werkzeug - WARNING -  * Debugger is active!
+2025-12-16 00:18:36,515 - werkzeug - WARNING -  * Debugger is active!
+2025-12-16 00:18:36,532 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-16 00:18:36,541 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-16 00:18:37,856 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\sqlalchemy\\sql\\compiler.py', reloading
+2025-12-16 00:18:37,855 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\sqlalchemy\\sql\\compiler.py', reloading
+2025-12-16 00:18:37,999 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\sqlalchemy\\sql\\_orm_types.py', reloading
+2025-12-16 00:18:38,000 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\sqlalchemy\\sql\\_orm_types.py', reloading
+2025-12-16 00:18:38,009 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\sqlalchemy\\engine\\result.py', reloading
+2025-12-16 00:18:38,014 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\sqlalchemy\\engine\\result.py', reloading
+2025-12-16 00:18:38,240 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\sqlalchemy\\engine\\row.py', reloading
+2025-12-16 00:18:38,240 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\sqlalchemy\\engine\\row.py', reloading
+2025-12-16 00:18:38,313 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\sqlalchemy\\engine\\_py_row.py', reloading
+2025-12-16 00:18:38,314 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\sqlalchemy\\engine\\_py_row.py', reloading
+2025-12-16 00:18:39,328 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-16 00:18:39,592 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-16 00:18:48,215 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-16 00:18:48,275 - werkzeug - WARNING -  * Debugger is active!
+2025-12-16 00:18:48,284 - werkzeug - WARNING -  * Debugger is active!
+2025-12-16 00:18:48,299 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-16 00:18:48,307 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-16 00:18:54,441 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\flask\\blueprints.py', reloading
+2025-12-16 00:18:54,441 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\flask\\blueprints.py', reloading
+2025-12-16 00:18:54,447 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\flask\\sansio\\blueprints.py', reloading
+2025-12-16 00:18:54,447 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\flask\\sansio\\blueprints.py', reloading
+2025-12-16 00:18:54,958 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-16 00:18:55,217 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-16 00:19:07,755 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-16 00:19:07,797 - werkzeug - WARNING -  * Debugger is active!
+2025-12-16 00:19:07,818 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-16 00:19:07,831 - werkzeug - WARNING -  * Debugger is active!
+2025-12-16 00:19:07,853 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-16 00:22:08,954 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\pandas\\core\\reshape\\concat.py', reloading
+2025-12-16 00:22:08,955 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\pandas\\core\\reshape\\concat.py', reloading
+2025-12-16 00:22:10,776 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-16 00:22:10,781 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-16 00:22:17,444 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-16 00:22:17,515 - werkzeug - WARNING -  * Debugger is active!
+2025-12-16 00:22:17,517 - werkzeug - WARNING -  * Debugger is active!
+2025-12-16 00:22:17,543 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-16 00:22:17,544 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-16 10:15:46,244 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-16 10:15:46,331 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-16 10:15:46,332 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-16 10:15:46,357 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-16 10:15:51,061 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-16 10:15:51,111 - werkzeug - WARNING -  * Debugger is active!
+2025-12-16 10:15:51,138 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-16 10:16:00,254 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:16:00] "GET / HTTP/1.1" 200 -
+2025-12-16 10:16:01,345 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:16:01] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-12-16 10:16:01,345 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:16:01] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-12-16 10:16:01,637 - src.backend.real_time_analysis.topic_analyzer - INFO - ªÒ»°»»√≈ª∞Ã‚£¨«∞10∏ˆ
+2025-12-16 10:16:02,124 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:16:02] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-16 10:16:02,358 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 10:16:02,359 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 10:16:02,361 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 10:16:02,362 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 10:16:02,381 - src.backend.real_time_analysis.topic_analyzer - ERROR - ªÒ»°»»√≈ª∞Ã‚ ß∞‹: Textual SQL expression '\n                SELECT \n...' should be explicitly declared as text('\n                SELECT \n...')
+2025-12-16 10:16:02,395 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 10:16:02,518 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:16:02] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-16 10:16:02,520 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 10:16:02,527 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:16:02] "GET /api/topics/trending?limit=10 HTTP/1.1" 200 -
+2025-12-16 10:16:02,553 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 10:16:02,569 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 10:16:02,571 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:16:02] "GET /api/stats HTTP/1.1" 200 -
+2025-12-16 10:16:02,581 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:16:02] "GET /api/topics/database HTTP/1.1" 200 -
+2025-12-16 10:17:01,286 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:17:01] "GET /analysis HTTP/1.1" 200 -
+2025-12-16 10:17:01,385 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:17:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-16 10:17:01,480 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:17:01] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-16 10:17:01,582 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:17:01] "[33mGET /api/keyword/wordcloud HTTP/1.1[0m" 404 -
+2025-12-16 10:17:02,664 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:17:02] "GET /overview HTTP/1.1" 200 -
+2025-12-16 10:17:02,728 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:17:02] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-16 10:17:02,737 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:17:02] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-16 10:17:02,836 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 10:17:02,839 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 10:17:02,840 - src.backend.real_time_analysis.topic_analyzer - INFO - ªÒ»°»»√≈ª∞Ã‚£¨«∞10∏ˆ
+2025-12-16 10:17:03,060 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 10:17:03,071 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 10:17:03,084 - src.backend.real_time_analysis.topic_analyzer - ERROR - ªÒ»°»»√≈ª∞Ã‚ ß∞‹: Textual SQL expression '\n                SELECT \n...' should be explicitly declared as text('\n                SELECT \n...')
+2025-12-16 10:17:03,086 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 10:17:03,226 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 10:17:03,229 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:17:03] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-16 10:17:03,233 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:17:03] "GET /api/topics/trending?limit=10 HTTP/1.1" 200 -
+2025-12-16 10:17:03,235 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 10:17:03,372 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 10:17:03,374 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:17:03] "GET /api/stats HTTP/1.1" 200 -
+2025-12-16 10:17:03,386 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:17:03] "GET /api/topics/database HTTP/1.1" 200 -
+2025-12-16 10:33:15,210 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\snownlp\\__init__.py', reloading
+2025-12-16 10:33:15,657 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-16 10:33:19,650 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-16 10:33:19,691 - werkzeug - WARNING -  * Debugger is active!
+2025-12-16 10:33:19,720 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-16 10:33:39,059 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\frontend\\app.py', reloading
+2025-12-16 10:33:39,120 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\src\\frontend\\app.py', reloading
+2025-12-16 10:33:40,427 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-16 10:33:50,433 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-16 10:33:50,471 - werkzeug - WARNING -  * Debugger is active!
+2025-12-16 10:33:50,495 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-16 10:33:50,592 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\snownlp\\sentiment\\__init__.py', reloading
+2025-12-16 10:33:50,598 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\snownlp\\classification\\bayes.py', reloading
+2025-12-16 10:33:50,634 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\snownlp\\normal\\__init__.py', reloading
+2025-12-16 10:33:50,641 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\snownlp\\seg\\__init__.py', reloading
+2025-12-16 10:33:50,648 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\snownlp\\seg\\seg.py', reloading
+2025-12-16 10:33:50,656 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\snownlp\\utils\\tnt.py', reloading
+2025-12-16 10:33:50,668 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\snownlp\\seg\\y09_2047.py', reloading
+2025-12-16 10:33:50,772 - werkzeug - INFO -  * Detected change in 'D:\\02my_app\\python\\python3.12.6\\Lib\\site-packages\\snownlp\\utils\\frequency.py', reloading
+2025-12-16 10:33:52,729 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-16 10:34:01,432 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-16 10:34:01,477 - werkzeug - WARNING -  * Debugger is active!
+2025-12-16 10:34:01,499 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-16 10:34:52,386 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-16 10:34:52,473 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-16 10:34:52,474 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-16 10:34:52,505 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-16 10:35:01,368 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-16 10:35:01,422 - werkzeug - WARNING -  * Debugger is active!
+2025-12-16 10:35:01,445 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-16 10:35:22,991 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 10:35:23,006 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 10:35:23,010 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:35:23] "GET /api/topics/database HTTP/1.1" 200 -
+2025-12-16 10:35:44,874 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\test_api.py', reloading
+2025-12-16 10:35:44,878 - werkzeug - INFO -  * Detected change in 'D:\\GitProject\\WebA\\WebA\\test_api.py', reloading
+2025-12-16 10:35:44,885 - werkzeug - INFO -  * Detected change in 'd:\\GitProject\\WebA\\WebA\\test_api.py', reloading
+2025-12-16 10:35:44,893 - werkzeug - INFO -  * Detected change in 'D:\\GitProject\\WebA\\WebA\\test_api.py', reloading
+2025-12-16 10:35:46,484 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-16 10:35:46,717 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-16 10:35:55,584 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-16 10:35:55,628 - werkzeug - WARNING -  * Debugger is active!
+2025-12-16 10:35:55,647 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-16 10:35:55,667 - __main__ - INFO - ∆Ù∂ØFlask”¶”√£¨∑√Œ µÿ÷∑£∫http://127.0.0.1:5000
+2025-12-16 10:35:55,740 - werkzeug - WARNING -  * Debugger is active!
+2025-12-16 10:35:55,761 - werkzeug - INFO -  * Debugger PIN: 170-359-793
+2025-12-16 10:36:06,240 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 10:36:06,254 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 10:36:06,257 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:36:06] "GET /api/topics/database HTTP/1.1" 200 -
+2025-12-16 10:36:06,374 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 10:36:09,533 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 10:36:09,535 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:36:09] "GET /api/stats HTTP/1.1" 200 -
+2025-12-16 10:36:19,995 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: D:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 10:36:20,012 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 10:37:05,146 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:37:05] "GET /overview HTTP/1.1" 200 -
+2025-12-16 10:37:05,689 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:37:05] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-16 10:37:05,690 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:37:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-16 10:37:06,174 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 10:37:06,319 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 10:37:06,354 - src.backend.real_time_analysis.topic_analyzer - INFO - ªÒ»°»»√≈ª∞Ã‚£¨«∞10∏ˆ
+2025-12-16 10:37:06,460 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 10:37:06,461 - src.backend.database - INFO - ≥…π¶¡¨Ω” ˝æ›ø‚: d:\GitProject\WebA\WebA\data\weibo_analysis.db
+2025-12-16 10:37:06,471 - src.backend.real_time_analysis.topic_analyzer - ERROR - ªÒ»°»»√≈ª∞Ã‚ ß∞‹: Textual SQL expression '\n                SELECT \n...' should be explicitly declared as text('\n                SELECT \n...')
+2025-12-16 10:37:06,473 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 10:37:06,476 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 10:37:06,480 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:37:06] "GET /api/topics/trending?limit=10 HTTP/1.1" 200 -
+2025-12-16 10:37:06,483 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:37:06] "GET /api/polarization HTTP/1.1" 200 -
+2025-12-16 10:37:06,638 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 10:37:06,722 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:37:06] "GET /api/topics/database HTTP/1.1" 200 -
+2025-12-16 10:37:11,197 - src.backend.database - INFO -  ˝æ›ø‚¡¨Ω”“—πÿ±’
+2025-12-16 10:37:11,199 - werkzeug - INFO - 127.0.0.1 - - [16/Dec/2025 10:37:11] "GET /api/stats HTTP/1.1" 200 -

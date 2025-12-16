@@ -486,7 +486,7 @@ def save_to_csv(df, filename, folder="output"):
 
 if __name__ == '__main__':
     # 配置参数
-    topic = '#香港大火#'
+    topic = '#中美卫星#'
     search_type = '热门'
     pages = 1  # 采集页数
     max_comments_per_weibo = 10  # 每条微博最多采集10条评论
