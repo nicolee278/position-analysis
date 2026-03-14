@@ -17,10 +17,10 @@
                 <div class="card-header d-flex justify-content-between align-items-center">
                     <h5 class="card-title mb-0">用户交互网络</h5>
                     <div class="network-controls">
-                        <button class="btn btn-sm btn-outline-secondary">放大</button>
-                        <button class="btn btn-sm btn-outline-secondary">缩小</button>
-                        <button class="btn btn-sm btn-outline-secondary">重置</button>
-                        <button class="btn btn-sm btn-outline-secondary">导出</button>
+                        <button class="btn btn-sm btn-outline-secondary" id="zoomIn">放大</button>
+                        <button class="btn btn-sm btn-outline-secondary" id="zoomOut">缩小</button>
+                        <button class="btn btn-sm btn-outline-secondary" id="resetView">重置</button>
+                        <button class="btn btn-sm btn-outline-secondary" id="exportGraph">导出</button>
                     </div>
                 </div>
                 <div class="card-body">
@@ -30,6 +30,25 @@
                             <i class="fa fa-share-alt fa-4x text-muted mb-3"></i>
                             <h6 class="text-muted">网络结构可视化</h6>
                             <p class="text-muted small">正在加载网络数据...</p>
+                        </div>
+                    </div>
+                    <!-- 图例说明 -->
+                    <div class="mt-3 p-3 bg-light rounded">
+                        <h6 class="mb-2">图例说明</h6>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <p class="mb-1"><strong>节点颜色（立场）：</strong></p>
+                                <span class="badge me-2" style="background-color: #177ddc;">支持</span>
+                                <span class="badge me-2" style="background-color: #dc3545;">反对</span>
+                                <span class="badge me-2" style="background-color: #ffc107; color: #000;">中立</span>
+                                <span class="badge" style="background-color: #6c757d;">未明确</span>
+                            </div>
+                            <div class="col-md-6">
+                                <p class="mb-1"><strong>连线颜色（立场关系）：</strong></p>
+                                <span class="badge me-2" style="background-color: #28a745;">同立场</span>
+                                <span class="badge me-2" style="background-color: #dc3545;">对立</span>
+                                <span class="badge" style="background-color: #6c757d;">其他</span>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -78,10 +97,31 @@
                             <i class="fa fa-arrow-up"></i> <span id="pathLengthGrowth">0</span>% 较上月
                         </div>
                     </div>
+                    
+                    <!-- 立场统计 -->
+                    <div class="metric-item mb-4">
+                        <h6 class="text-muted small">立场分布</h6>
+                        <div id="stanceDistribution" class="mt-2">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span style="color: #177ddc;">● 支持</span>
+                                <span id="supportCount">0</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-1">
+                                <span style="color: #dc3545;">● 反对</span>
+                                <span id="opposeCount">0</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-1">
+                                <span style="color: #ffc107;">● 中立</span>
+                                <span id="neutralCount">0</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-1">
+                                <span style="color: #6c757d;">● 未明确</span>
+                                <span id="unknownCount">0</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
-            
-            <!-- Removed Trending Polarization Events section -->
         </div>
     </div>
 {% endblock %}
@@ -94,14 +134,116 @@
             edges: []
         };
         
-        // 立场颜色映射
+        // ECharts实例
+        let networkChart = null;
+        let currentZoom = 1;
+        
+        // 立场颜色映射（节点颜色）
         const stanceColors = {
             '支持': '#177ddc',
+            'support': '#177ddc',
             '反对': '#dc3545',
+            'oppose': '#dc3545',
+            'against': '#dc3545',
             '中立': '#ffc107',
-            'neutral': '#ffc107', // 兼容API返回的默认值
-            '未明确': '#6c757d'
+            'neutral': '#ffc107',
+            '未明确': '#6c757d',
+            'unknown': '#6c757d'
         };
+        
+        // 边颜色映射（根据立场关系）
+        const edgeRelationColors = {
+            'same': '#28a745',       // 同立场 - 绿色
+            'opposite': '#dc3545',   // 对立立场 - 红色
+            'neutral': '#6c757d',    // 包含中立方 - 灰色
+            'unknown': '#adb5bd'     // 未知关系 - 浅灰色
+        };
+        
+        // 获取节点立场的标准化值
+        function normalizeStance(stance) {
+            if (!stance) return 'unknown';
+            const s = stance.toString().toLowerCase();
+            if (s === '支持' || s === 'support') return 'support';
+            if (s === '反对' || s === 'oppose' || s === 'against') return 'oppose';
+            if (s === '中立' || s === 'neutral') return 'neutral';
+            return 'unknown';
+        }
+        
+        // 根据立场获取颜色
+        function getStanceColor(stance) {
+            return stanceColors[stance] || stanceColors[normalizeStance(stance)] || '#6c757d';
+        }
+        
+        // 根据两个节点的立场关系获取边的颜色
+        function getEdgeColorByStances(sourceStance, targetStance) {
+            const s1 = normalizeStance(sourceStance);
+            const s2 = normalizeStance(targetStance);
+            
+            // 如果有任何一方立场未知
+            if (s1 === 'unknown' || s2 === 'unknown') {
+                return edgeRelationColors['unknown'];
+            }
+            
+            // 如果有任何一方是中立
+            if (s1 === 'neutral' || s2 === 'neutral') {
+                return edgeRelationColors['neutral'];
+            }
+            
+            // 同立场
+            if (s1 === s2) {
+                return edgeRelationColors['same'];
+            }
+            
+            // 对立立场（支持 vs 反对）
+            if ((s1 === 'support' && s2 === 'oppose') || (s1 === 'oppose' && s2 === 'support')) {
+                return edgeRelationColors['opposite'];
+            }
+            
+            return edgeRelationColors['unknown'];
+        }
+        
+        // 根据立场关系获取边的样式描述
+        function getEdgeRelationType(sourceStance, targetStance) {
+            const s1 = normalizeStance(sourceStance);
+            const s2 = normalizeStance(targetStance);
+            
+            if (s1 === 'unknown' || s2 === 'unknown') return '未知';
+            if (s1 === 'neutral' || s2 === 'neutral') return '包含中立';
+            if (s1 === s2) return '同立场';
+            if ((s1 === 'support' && s2 === 'oppose') || (s1 === 'oppose' && s2 === 'support')) return '对立';
+            return '其他';
+        }
+        
+        // 获取类别索引
+        function getCategoryIndex(stance) {
+            const s = normalizeStance(stance);
+            switch(s) {
+                case 'support': return 0;
+                case 'oppose': return 1;
+                case 'neutral': return 2;
+                default: return 3;
+            }
+        }
+        
+        // 获取立场中文名
+        function getStanceName(stance) {
+            const s = normalizeStance(stance);
+            switch(s) {
+                case 'support': return '支持';
+                case 'oppose': return '反对';
+                case 'neutral': return '中立';
+                default: return '未明确';
+            }
+        }
+        
+        // 创建节点ID到立场的映射
+        function createNodeStanceMap(nodes) {
+            const map = {};
+            nodes.forEach(node => {
+                map[node.id.toString()] = node.stance;
+            });
+            return map;
+        }
         
         // 加载网络数据
         function loadNetworkData() {
@@ -111,6 +253,8 @@
                     networkData = data;
                     // 更新网络指标
                     updateNetworkMetrics();
+                    // 更新立场统计
+                    updateStanceDistribution();
                     // 绘制网络
                     drawNetwork();
                 })
@@ -124,7 +268,6 @@
             fetch('/api/stats')
                 .then(response => response.json())
                 .then(data => {
-                    // 更新节点和边数量
                     document.getElementById('nodeCount').textContent = data.total_users.toLocaleString();
                     document.getElementById('edgeCount').textContent = data.total_interactions.toLocaleString();
                 })
@@ -135,144 +278,266 @@
         
         // 加载极化指标数据
         function loadPolarizationMetrics() {
-            fetch('/api/polarization')
+            const urlParams = new URLSearchParams(window.location.search);
+            const topicId = urlParams.get('topic_id');
+            
+            let url = '/api/polarization';
+            if (topicId) {
+                url += `?topic_id=${encodeURIComponent(topicId)}`;
+            }
+            
+            fetch(url)
                 .then(response => response.json())
                 .then(data => {
-                    // 更新聚集系数和模块化系数
-                    document.getElementById('clusteringCoeff').textContent = (data.clustering_coefficient || 0).toFixed(2);
-                    document.getElementById('modularityCoeff').textContent = (data.modularity || 0).toFixed(2);
-                    // 使用API返回的平均路径长度或默认值
-                    document.getElementById('avgPathLength').textContent = (data.average_path_length || 3.45).toFixed(2);
+                    console.log('极化指标数据:', data);
+                    
+                    // 从正确的位置读取网络指标
+                    const scores = data.polarization_scores || {};
+                    
+                    const clusteringCoeff = scores.clustering_coefficient || 0;
+                    const modularity = scores.modularity || 0;
+                    const avgPathLength = scores.average_path_length || 0;
+                    
+                    document.getElementById('clusteringCoeff').textContent = clusteringCoeff.toFixed(2);
+                    document.getElementById('modularityCoeff').textContent = modularity.toFixed(2);
+                    document.getElementById('avgPathLength').textContent = avgPathLength.toFixed(2);
+                    
+                    // 如果模块化系数为0，检查原因
+                    if (modularity === 0) {
+                        const networkStats = data.network_stats || {};
+                        console.log('网络统计:', networkStats);
+                        if (networkStats.node_count < 2 || networkStats.edge_count < 1) {
+                            console.warn('网络数据不足，无法计算模块化系数');
+                        }
+                    }
                 })
                 .catch(error => {
                     console.error('加载极化指标失败:', error);
                 });
         }
         
-        // Removed loadEvents function for Trending Polarization Events section
-        
         // 更新网络指标
         function updateNetworkMetrics() {
-            // 使用API数据更新指标
             document.getElementById('nodeCount').textContent = networkData.nodes.length;
             document.getElementById('edgeCount').textContent = networkData.edges.length;
         }
         
+        // 更新立场分布统计
+        function updateStanceDistribution() {
+            let supportCount = 0;
+            let opposeCount = 0;
+            let neutralCount = 0;
+            let unknownCount = 0;
+            
+            networkData.nodes.forEach(node => {
+                const stance = normalizeStance(node.stance);
+                if (stance === 'support') supportCount++;
+                else if (stance === 'oppose') opposeCount++;
+                else if (stance === 'neutral') neutralCount++;
+                else unknownCount++;
+            });
+            
+            document.getElementById('supportCount').textContent = supportCount;
+            document.getElementById('opposeCount').textContent = opposeCount;
+            document.getElementById('neutralCount').textContent = neutralCount;
+            document.getElementById('unknownCount').textContent = unknownCount;
+        }
+        
         // 绘制网络
         function drawNetwork() {
+            const networkContainer = document.getElementById('networkGraph');
             const networkPlaceholder = document.querySelector('.network-placeholder');
+            
             if (networkPlaceholder) {
                 networkPlaceholder.innerHTML = `
-                    <div class="d-flex justify-content-center align-items-center h-100">
-                        <div style="position: relative; width: 100%; height: 100%;">
-                            <!-- Network visualization canvas -->
-                            <canvas id="networkCanvas" width="100%" height="100%"></canvas>
-                        </div>
-                    </div>
+                    <div id="echartsNetwork" style="width: 100%; height: 100%;"></div>
                 `;
-                
-                // Draw network visualization
-                const canvas = document.getElementById('networkCanvas');
-                const ctx = canvas.getContext('2d');
-                
-                // Set canvas size
-                canvas.width = canvas.offsetWidth;
-                canvas.height = canvas.offsetHeight;
-                
+
+                const chartDom = document.getElementById('echartsNetwork');
+                networkChart = echarts.init(chartDom);
+
                 if (networkData.nodes.length === 0) {
-                    // 没有数据时显示提示
-                    ctx.fillStyle = '#6c757d';
-                    ctx.font = '16px Arial';
-                    ctx.textAlign = 'center';
-                    ctx.fillText('暂无网络数据', canvas.width / 2, canvas.height / 2);
+                    networkChart.setOption({
+                        title: {
+                            text: '暂无网络数据',
+                            left: 'center',
+                            top: 'center',
+                            textStyle: {
+                                color: '#6c757d',
+                                fontSize: 16
+                            }
+                        }
+                    });
                     return;
                 }
-                
-                // 随机分布节点位置
-                const positionedNodes = [];
-                networkData.nodes.forEach((node, index) => {
-                    positionedNodes.push({
-                        id: node.id,
-                        x: Math.random() * (canvas.width - 100) + 50,
-                        y: Math.random() * (canvas.height - 100) + 50,
-                        radius: Math.min(15, Math.max(5, 8 + Math.random() * 7)),
-                        color: stanceColors[node.stance] || '#6c757d',
-                        stance: node.stance
-                    });
-                });
-                
-                // 创建节点ID到索引的映射
-                const nodeIndexMap = {};
-                positionedNodes.forEach((node, index) => {
-                    nodeIndexMap[node.id] = index;
-                });
-                
-                // 绘制边
-                ctx.strokeStyle = '#ddd';
-                ctx.lineWidth = 1;
-                networkData.edges.forEach(edge => {
-                    const fromIndex = nodeIndexMap[edge.from];
-                    const toIndex = nodeIndexMap[edge.to];
-                    
-                    if (fromIndex !== undefined && toIndex !== undefined) {
-                        const fromNode = positionedNodes[fromIndex];
-                        const toNode = positionedNodes[toIndex];
-                        
-                        // 根据权重调整线宽
-                        ctx.lineWidth = Math.min(3, Math.max(0.5, edge.weight * 0.5));
-                        
-                        // 根据交互类型调整颜色
-                        if (edge.type === 0) ctx.strokeStyle = '#177ddc'; // 回复
-                        else if (edge.type === 1) ctx.strokeStyle = '#dc3545'; // 转发
-                        else if (edge.type === 2) ctx.strokeStyle = '#ffc107'; // @提及
-                        else ctx.strokeStyle = '#ddd'; // 其他
-                        
-                        ctx.beginPath();
-                        ctx.moveTo(fromNode.x, fromNode.y);
-                        ctx.lineTo(toNode.x, toNode.y);
-                        ctx.stroke();
+
+                // 创建节点ID到立场的映射
+                const nodeStanceMap = createNodeStanceMap(networkData.nodes);
+
+                // 准备ECharts数据格式 - 节点
+                const nodes = networkData.nodes.map(node => ({
+                    id: node.id.toString(),
+                    name: node.id.toString(),
+                    symbolSize: Math.min(50, Math.max(20, 20 + (node.degree || Math.random() * 20))),
+                    itemStyle: {
+                        color: getStanceColor(node.stance),
+                        borderColor: '#fff',
+                        borderWidth: 2,
+                        shadowBlur: 10,
+                        shadowColor: getStanceColor(node.stance)
+                    },
+                    category: getCategoryIndex(node.stance),
+                    stance: node.stance,
+                    label: {
+                        show: false
                     }
+                }));
+
+                // 准备ECharts数据格式 - 边（根据立场关系着色）
+                const edges = networkData.edges.map(edge => {
+                    const sourceId = edge.from.toString();
+                    const targetId = edge.to.toString();
+                    const sourceStance = nodeStanceMap[sourceId];
+                    const targetStance = nodeStanceMap[targetId];
+                    const edgeColor = getEdgeColorByStances(sourceStance, targetStance);
+                    const relationType = getEdgeRelationType(sourceStance, targetStance);
+                    
+                    return {
+                        source: sourceId,
+                        target: targetId,
+                        lineStyle: {
+                            width: Math.min(5, Math.max(1, (edge.weight || 1) * 2)),
+                            color: edgeColor,
+                            opacity: 0.7,
+                            curveness: 0.1
+                        },
+                        relationType: relationType,
+                        sourceStance: sourceStance,
+                        targetStance: targetStance
+                    };
+                });
+
+                // 定义节点类别
+                const categories = [
+                    { name: '支持', itemStyle: { color: '#177ddc' } },
+                    { name: '反对', itemStyle: { color: '#dc3545' } },
+                    { name: '中立', itemStyle: { color: '#ffc107' } },
+                    { name: '未明确', itemStyle: { color: '#6c757d' } }
+                ];
+
+                // 配置ECharts选项
+                const option = {
+                    title: {
+                        text: '用户交互网络（按立场着色）',
+                        subtext: '节点颜色表示立场，边颜色表示立场关系',
+                        left: 'center',
+                        textStyle: { fontSize: 16 },
+                        subtextStyle: { fontSize: 12, color: '#666' }
+                    },
+                    tooltip: {
+                        trigger: 'item',
+                        formatter: function(params) {
+                            if (params.dataType === 'node') {
+                                const stanceName = getStanceName(params.data.stance);
+                                return `<div style="font-weight: bold;">用户ID: ${params.data.name}</div>
+                                        <div>立场: <span style="color: ${getStanceColor(params.data.stance)}">${stanceName}</span></div>`;
+                            } else if (params.dataType === 'edge') {
+                                const data = params.data;
+                                return `<div style="font-weight: bold;">交互关系</div>
+                                        <div>${data.source} → ${data.target}</div>
+                                        <div>关系类型: <strong>${data.relationType}</strong></div>
+                                        <div>源节点立场: ${getStanceName(data.sourceStance)}</div>
+                                        <div>目标节点立场: ${getStanceName(data.targetStance)}</div>`;
+                            }
+                        }
+                    },
+                    legend: {
+                        data: categories.map(c => c.name),
+                        top: '8%',
+                        left: 'center',
+                        textStyle: { fontSize: 12 }
+                    },
+                    animationDuration: 1500,
+                    animationEasingUpdate: 'quinticInOut',
+                    series: [{
+                        name: '用户网络',
+                        type: 'graph',
+                        layout: 'force',
+                        data: nodes,
+                        links: edges,
+                        categories: categories,
+                        roam: true,
+                        focusNodeAdjacency: true,
+                        draggable: true,
+                        force: {
+                            repulsion: 800,
+                            edgeLength: [80, 200],
+                            gravity: 0.15,
+                            friction: 0.6
+                        },
+                        emphasis: {
+                            focus: 'adjacency',
+                            lineStyle: { width: 8 },
+                            itemStyle: { shadowBlur: 20 }
+                        },
+                        label: { show: false },
+                        labelLayout: { hideOverlap: true }
+                    }]
+                };
+
+                networkChart.setOption(option);
+
+                window.addEventListener('resize', function() {
+                    if (networkChart) networkChart.resize();
                 });
                 
-                // 绘制节点
-                positionedNodes.forEach(node => {
-                    ctx.beginPath();
-                    ctx.arc(node.x, node.y, node.radius, 0, Math.PI * 2);
-                    ctx.fillStyle = node.color;
-                    ctx.fill();
-                    ctx.strokeStyle = '#fff';
-                    ctx.lineWidth = 2;
-                    ctx.stroke();
-                });
+                bindControlEvents();
             }
         }
         
-        // 页面加载时获取数据
-        window.addEventListener('DOMContentLoaded', function() {
+        // 绑定控制按钮事件
+        function bindControlEvents() {
+            document.getElementById('zoomIn').addEventListener('click', function() {
+                if (networkChart) {
+                    currentZoom *= 1.2;
+                    networkChart.dispatchAction({ type: 'graphRoam', zoom: currentZoom });
+                }
+            });
+            
+            document.getElementById('zoomOut').addEventListener('click', function() {
+                if (networkChart) {
+                    currentZoom *= 0.8;
+                    networkChart.dispatchAction({ type: 'graphRoam', zoom: currentZoom });
+                }
+            });
+            
+            document.getElementById('resetView').addEventListener('click', function() {
+                if (networkChart) {
+                    currentZoom = 1;
+                    drawNetwork();
+                }
+            });
+            
+            document.getElementById('exportGraph').addEventListener('click', function() {
+                if (networkChart) {
+                    const url = networkChart.getDataURL({
+                        type: 'png',
+                        pixelRatio: 2,
+                        backgroundColor: '#fff'
+                    });
+                    const link = document.createElement('a');
+                    link.download = 'network_graph.png';
+                    link.href = url;
+                    link.click();
+                }
+            });
+        }
+        
+        // 页面加载完成后执行
+        document.addEventListener('DOMContentLoaded', function() {
             loadNetworkData();
             loadStats();
             loadPolarizationMetrics();
-        });
-        
-        // 窗口大小变化时重新绘制网络
-        window.addEventListener('resize', function() {
-            if (networkData.nodes.length > 0) {
-                drawNetwork();
-            }
-        });
-        
-        // 网络控制按钮事件
-        document.addEventListener('DOMContentLoaded', function() {
-            const controls = document.querySelector('.network-controls');
-            if (controls) {
-                controls.addEventListener('click', function(e) {
-                    if (e.target.tagName === 'BUTTON') {
-                        const action = e.target.textContent.trim();
-                        // 这里可以添加放大、缩小、重置、导出等功能
-                        console.log('Network control action:', action);
-                    }
-                });
-            }
         });
     </script>
 {% endblock %}

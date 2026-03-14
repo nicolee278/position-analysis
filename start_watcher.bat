@@ -1,9 +1,9 @@
 @echo off
-REM WebA CSV文件自动监控启动脚本
+REM CSV文件自动监控启动脚本
 REM 监控weibo_data目录，有新CSV文件时自动导入数据库
 
 echo ============================================
-echo WebA CSV文件自动监控服务
+echo CSV文件自动监控服务
 echo ============================================
 echo 功能：监控weibo_data目录，自动导入新的CSV文件到数据库
 echo 按 Ctrl+C 停止监控

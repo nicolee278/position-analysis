@@ -3,8 +3,6 @@
 """
 数据预处理模块
 功能：实现文本清洗、数据过滤、用户匿名化等功能，为后续分析准备干净的数据
-作者：WebA项目组
-时间：2024-05-05
 """
 
 import json
@@ -18,14 +16,14 @@ import pandas as pd
 import numpy as np
 from datetime import datetime
 from bs4 import BeautifulSoup
-from config import config
+import config.config as config
 
 # 配置日志
 logging.basicConfig(
     level=logging.INFO,
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
     handlers=[
-        logging.FileHandler(config['LOG_PATH']),
+        logging.FileHandler(config.LOG_FILE),
         logging.StreamHandler()
     ]
 )
@@ -36,9 +34,9 @@ class DataPreprocessor:
     
     def __init__(self):
         """初始化预处理模块"""
-        self.raw_data_path = config['RAW_DATA_PATH']
-        self.processed_data_path = config['PROCESSED_DATA_PATH']
-        self.stopwords_path = config['STOPWORDS_PATH']
+        self.raw_data_path = config.RAW_DATA_DIR
+        self.processed_data_path = config.PROCESSED_DATA_DIR
+        self.stopwords_path = config.PREPROCESS_CONFIG['STOPWORDS_FILE']
         
         # 加载停用词
         self.stopwords = self.load_stopwords()

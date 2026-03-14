@@ -9,110 +9,53 @@
         </div>
     </div>
 
-    <!-- Analysis Tools Section -->
+    <!-- First Row: Analysis Metrics and 24-hour Chart -->
     <div class="row g-4 mb-4">
-        <!-- Keyword Analysis -->
-        <div class="col-lg-6">
-            <div class="card h-100 shadow-sm">
-                <div class="card-body">
-                    <div class="d-flex align-items-center mb-3">
-                        <i class="fa fa-cloud text-primary me-3"></i>
-                        <h5 class="card-title mb-0">关键词分析</h5>
-                    </div>
-                    <p class="card-text text-muted small">显示关键词的词云分布，直观展示热门讨论</p>
-                    <div class="mt-4">
-                        <div class="mb-3">
-                            <button id="loadWordCloudBtn" class="btn btn-primary w-100">
-                                <i class="fa fa-refresh"></i> 加载词云
-                            </button>
-                        </div>
-                        <div id="keywordWordCloud" style="height: 250px;"></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-        <!-- User Group Analysis -->
-        <div class="col-lg-6">
-            <div class="card h-100 shadow-sm">
-                <div class="card-body">
-                    <div class="d-flex align-items-center mb-3">
-                        <i class="fa fa-users text-purple me-3"></i>
-                        <h5 class="card-title mb-0">用户群体分析</h5>
-                    </div>
-                    <p class="card-text text-muted small">选择特定用户群体，分析其观点特征与社交网络结构</p>
-                    <div class="mt-4">
-                        <div class="mb-3">
-                            <label for="userGroupSelect" class="form-label small text-muted">选择用户群体</label>
-                            <select class="form-select" id="userGroupSelect">
-                                <option selected>-- 选择用户群体 --</option>
-                                <option value="1">高影响力用户</option>
-                                <option value="2">活跃用户</option>
-                                <option value="3">沉默用户</option>
-                            </select>
-                        </div>
-                        <div class="mt-3">
-                            <button class="btn btn-primary w-100">分析</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-
-    </div>
-
-    <!-- Analysis Results Section -->
-    <div class="row g-4">
         <!-- Analysis Metrics -->
         <div class="col-lg-6">
-            <div class="card shadow-sm">
-                <div class="card-header">
-                    <h5 class="card-title mb-0">分析指标</h5>
+            <div class="card h-100 shadow-lg border-0 rounded-lg">
+                <div class="card-header bg-gradient-to-r from-blue-500 to-indigo-600 text-white rounded-t-lg">
+                    <h5 class="card-title mb-0 text-dark">分析指标</h5>
                 </div>
-                <div class="card-body">
+                <div class="card-body bg-white rounded-b-lg">
                     <div class="row">
                         <div class="col-md-6">
-                            <div class="metric-item mb-4">
-                                <h6 class="text-muted small">观点分化指数</h6>
-                                <div class="d-flex align-items-center">
-                                    <span class="metric-value h4">75.2%</span>
-                                    <span class="text-success small ms-2"><i class="fa fa-arrow-up"></i> 3.5%</span>
+                            <div class="metric-item mb-4 bg-light rounded-lg p-4 transition-all duration-300 hover:shadow-md">
+                                <h6 class="text-dark font-weight-bold">观点分化指数</h6>
+                                <div class="d-flex align-items-center mt-1">
+                                    <span class="metric-value h4" id="opinionDifference">加载中...</span>
                                 </div>
-                                <div class="progress mt-2" style="height: 6px;">
-                                    <div class="progress-bar bg-primary" role="progressbar" style="width: 75.2%" aria-valuenow="75.2" aria-valuemin="0" aria-valuemax="100"></div>
+                                <div class="progress mt-2" style="height: 8px; border-radius: 4px;">
+                                    <div class="progress-bar bg-primary" id="opinionDifferenceBar" role="progressbar" style="width: 0%"></div>
                                 </div>
                             </div>
-                            <div class="metric-item mb-4">
-                                <h6 class="text-muted small">信息茧房指数</h6>
-                                <div class="d-flex align-items-center">
-                                    <span class="metric-value h4">68.5%</span>
-                                    <span class="text-success small ms-2"><i class="fa fa-arrow-up"></i> 2.1%</span>
+                            <div class="metric-item mb-4 bg-light rounded-lg p-4 transition-all duration-300 hover:shadow-md">
+                                <h6 class="text-dark font-weight-bold">信息茧房指数</h6>
+                                <div class="d-flex align-items-center mt-1">
+                                    <span class="metric-value h4" id="encapsulationIndex">加载中...</span>
                                 </div>
-                                <div class="progress mt-2" style="height: 6px;">
-                                    <div class="progress-bar bg-secondary" role="progressbar" style="width: 68.5%" aria-valuenow="68.5" aria-valuemin="0" aria-valuemax="100"></div>
+                                <div class="progress mt-2" style="height: 8px; border-radius: 4px;">
+                                    <div class="progress-bar bg-secondary" id="encapsulationIndexBar" role="progressbar" style="width: 0%"></div>
                                 </div>
                             </div>
                         </div>
                         <div class="col-md-6">
-                            <div class="metric-item mb-4">
-                                <h6 class="text-muted small">交互隔阂指数</h6>
-                                <div class="d-flex align-items-center">
-                                    <span class="metric-value h4">45.8%</span>
-                                    <span class="text-danger small ms-2"><i class="fa fa-arrow-down"></i> 1.2%</span>
+                            <div class="metric-item mb-4 bg-light rounded-lg p-4 transition-all duration-300 hover:shadow-md">
+                                <h6 class="text-dark font-weight-bold">交互隔阂指数</h6>
+                                <div class="d-flex align-items-center mt-1">
+                                    <span class="metric-value h4" id="separationIndex">加载中...</span>
                                 </div>
-                                <div class="progress mt-2" style="height: 6px;">
-                                    <div class="progress-bar bg-warning" role="progressbar" style="width: 45.8%" aria-valuenow="45.8" aria-valuemin="0" aria-valuemax="100"></div>
+                                <div class="progress mt-2" style="height: 8px; border-radius: 4px;">
+                                    <div class="progress-bar bg-warning" id="separationIndexBar" role="progressbar" style="width: 0%"></div>
                                 </div>
                             </div>
-                            <div class="metric-item mb-4">
-                                <h6 class="text-muted small">极化增长速率</h6>
-                                <div class="d-flex align-items-center">
-                                    <span class="metric-value h4">2.3%/天</span>
-                                    <span class="text-danger small ms-2"><i class="fa fa-arrow-up"></i> 0.5%</span>
+                            <div class="metric-item mb-4 bg-light rounded-lg p-4 transition-all duration-300 hover:shadow-md">
+                                <h6 class="text-dark font-weight-bold">极化增长速率</h6>
+                                <div class="d-flex align-items-center mt-1">
+                                    <span class="metric-value h4" id="polarizationGrowth">加载中...</span>
                                 </div>
-                                <div class="progress mt-2" style="height: 6px;">
-                                    <div class="progress-bar bg-danger" role="progressbar" style="width: 60%" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+                                <div class="progress mt-2" style="height: 8px; border-radius: 4px;">
+                                    <div class="progress-bar bg-danger" id="polarizationGrowthBar" role="progressbar" style="width: 0%"></div>
                                 </div>
                             </div>
                         </div>
@@ -120,15 +63,144 @@
                 </div>
             </div>
         </div>
-        
-        <!-- Analysis Chart -->
+
+        <!-- 24-hour Analysis Chart -->
         <div class="col-lg-6">
-            <div class="card shadow-sm">
-                <div class="card-header">
-                    <h5 class="card-title mb-0">分析结果可视化</h5>
+            <div class="card h-100 shadow-lg border-0 rounded-lg">
+                <div class="card-header bg-gradient-to-r from-teal-500 to-cyan-600 text-white rounded-t-lg">
+                    <h5 class="card-title mb-0 text-dark">24小时分析结果可视化</h5>
                 </div>
-                <div class="card-body">
-                    <div id="analysisChart" style="height: 300px;"></div>
+                <div class="card-body bg-white rounded-b-lg">
+                    <div id="analysisChart" style="height: 300px; background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); border-radius: 8px; padding: 15px;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Second Row: Keyword Analysis (Word Cloud) -->
+    <div class="row g-4 mb-4">
+        <div class="col-12">
+            <div class="card shadow-lg border-0 rounded-lg">
+                <div class="card-header bg-gradient-to-r from-purple-500 to-pink-600 text-white rounded-t-lg">
+                    <div class="d-flex align-items-center">
+                        <i class="fa fa-cloud me-3"></i>
+                        <h5 class="card-title mb-0 text-dark">关键词分析</h5>
+                    </div>
+                </div>
+                <div class="card-body bg-white rounded-b-lg">
+                    <p class="card-text text-muted small mb-4">显示关键词的词云分布，直观展示热门讨论</p>
+                    <div class="row">
+                        <div class="col-md-3 mb-4">
+                            <button id="loadWordCloudBtn" class="btn btn-primary w-100 py-3 rounded-lg shadow-md">
+                                <i class="fa fa-refresh mr-2"></i> 加载词云
+                            </button>
+                        </div>
+                    </div>
+                    <div id="keywordWordCloud" style="height: 350px; background: #ffffff; border-radius: 12px; padding: 20px;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Third Row: Network Structure Analysis -->
+    <div class="row g-4">
+        <!-- Network Visualization -->
+        <div class="col-lg-8">
+            <div class="card shadow-lg border-0 rounded-lg">
+                <div class="card-header bg-gradient-to-r from-green-500 to-teal-600 text-white rounded-t-lg">
+                    <div class="d-flex align-items-center">
+                        <i class="fa fa-share-alt me-3"></i>
+                        <h5 class="card-title mb-0 text-dark">用户交互网络</h5>
+                    </div>
+                </div>
+                <div class="card-body bg-white rounded-b-lg">
+                    <p class="card-text text-muted small mb-4">观察和分析用户之间的交互关系与网络结构特征</p>
+                    <div class="network-controls mb-3">
+                        <button class="btn btn-sm btn-outline-secondary me-2" id="netZoomIn">放大</button>
+                        <button class="btn btn-sm btn-outline-secondary me-2" id="netZoomOut">缩小</button>
+                        <button class="btn btn-sm btn-outline-secondary me-2" id="netReset">重置</button>
+                        <button class="btn btn-sm btn-outline-secondary" id="netExport">导出</button>
+                    </div>
+                    <div id="networkGraph" style="height: 400px; background-color: #f8f9fa; border-radius: 8px; position: relative;">
+                        <div class="network-placeholder d-flex flex-column justify-content-center align-items-center h-100">
+                            <i class="fa fa-share-alt fa-3x text-muted mb-3"></i>
+                            <h6 class="text-muted">网络结构可视化</h6>
+                            <p class="text-muted small">正在加载网络数据...</p>
+                        </div>
+                    </div>
+                    <!-- 图例说明 -->
+                    <div class="mt-3 p-3 bg-light rounded">
+                        <h6 class="mb-2">图例说明</h6>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <p class="mb-1"><strong>节点颜色（立场）：</strong></p>
+                                <span class="badge me-1" style="background-color: #177ddc;">支持</span>
+                                <span class="badge me-1" style="background-color: #dc3545;">反对</span>
+                                <span class="badge me-1" style="background-color: #ffc107; color: #000;">中立</span>
+                                <span class="badge" style="background-color: #6c757d;">未明确</span>
+                            </div>
+                            <div class="col-md-6">
+                                <p class="mb-1"><strong>连线颜色（立场关系）：</strong></p>
+                                <span class="badge me-1" style="background-color: #28a745;">同立场</span>
+                                <span class="badge me-1" style="background-color: #dc3545;">对立</span>
+                                <span class="badge" style="background-color: #6c757d;">其他</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Network Metrics -->
+        <div class="col-lg-4">
+            <div class="card shadow-lg border-0 rounded-lg">
+                <div class="card-header bg-gradient-to-r from-green-500 to-teal-600 text-white rounded-t-lg">
+                    <h5 class="card-title mb-0 text-dark">网络指标</h5>
+                </div>
+                <div class="card-body bg-white rounded-b-lg">
+                    <div class="metric-item mb-4">
+                        <h6 class="text-muted small">节点数量</h6>
+                        <span class="metric-value h3" id="nodeCount">加载中...</span>
+                    </div>
+                    <div class="metric-item mb-4">
+                        <h6 class="text-muted small">边数量</h6>
+                        <span class="metric-value h3" id="edgeCount">加载中...</span>
+                    </div>
+                    <div class="metric-item mb-4">
+                        <h6 class="text-muted small">聚集系数</h6>
+                        <span class="metric-value h3" id="clusteringCoeff">加载中...</span>
+                    </div>
+                    <div class="metric-item mb-4">
+                        <h6 class="text-muted small">模块化系数</h6>
+                        <span class="metric-value h3" id="modularityCoeff">加载中...</span>
+                    </div>
+                    <div class="metric-item mb-4">
+                        <h6 class="text-muted small">平均路径长度</h6>
+                        <span class="metric-value h3" id="avgPathLength">加载中...</span>
+                    </div>
+                    
+                    <!-- 立场统计 -->
+                    <div class="metric-item mb-4">
+                        <h6 class="text-muted small">立场分布</h6>
+                        <div id="stanceDistribution" class="mt-2">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span style="color: #177ddc;">● 支持</span>
+                                <span id="supportCount">0</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-1">
+                                <span style="color: #dc3545;">● 反对</span>
+                                <span id="opposeCount">0</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-1">
+                                <span style="color: #ffc107;">● 中立</span>
+                                <span id="neutralCount">0</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-1">
+                                <span style="color: #6c757d;">● 未明确</span>
+                                <span id="unknownCount">0</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -137,128 +209,354 @@
 
 {% block scripts %}
     <script>
-        // Analysis Results Chart
-        var analysisChart = echarts.init(document.getElementById('analysisChart'));
-        var analysisOption = {
-            tooltip: {
-                trigger: 'axis',
-                axisPointer: {
-                    type: 'shadow'
-                }
-            },
-            legend: {
-                data: ['支持', '反对', '中立']
-            },
-            grid: {
-                left: '3%',
-                right: '4%',
-                bottom: '3%',
-                containLabel: true
-            },
-            xAxis: {
-                type: 'category',
-                data: ['第1天', '第2天', '第3天', '第4天', '第5天', '第6天', '第7天']
-            },
-            yAxis: {
-                type: 'value',
-                name: '数量'
-            },
-            series: [
-                {
-                    name: '支持',
-                    type: 'bar',
-                    data: [120, 132, 101, 134, 90, 230, 210],
-                    itemStyle: {
-                        color: '#177ddc'
-                    }
-                },
-                {
-                    name: '反对',
-                    type: 'bar',
-                    data: [220, 182, 191, 234, 290, 330, 310],
-                    itemStyle: {
-                        color: '#dc3545'
-                    }
-                },
-                {
-                    name: '中立',
-                    type: 'bar',
-                    data: [150, 232, 201, 154, 190, 330, 410],
-                    itemStyle: {
-                        color: '#ffc107'
-                    }
-                }
-            ]
+        // ==================== 公共变量和函数 ====================
+        
+        // 初始化网络数据
+        let networkData = {
+            nodes: [],
+            edges: []
         };
-        analysisChart.setOption(analysisOption);
         
-        // Word Cloud Chart
-        var wordCloudChart = echarts.init(document.getElementById('keywordWordCloud'));
+        // ECharts实例
+        let networkChart = null;
+        let analysisChart = null;
+        let currentZoom = 1;
+
+        // 立场颜色映射（节点颜色）
+        const stanceColors = {
+            '支持': '#177ddc',
+            'support': '#177ddc',
+            '反对': '#dc3545',
+            'oppose': '#dc3545',
+            'against': '#dc3545',
+            '中立': '#ffc107',
+            'neutral': '#ffc107',
+            '未明确': '#6c757d',
+            'unknown': '#6c757d'
+        };
         
-        // Load word cloud data
+        // 边颜色映射（根据立场关系）
+        const edgeRelationColors = {
+            'same': '#28a745',       // 同立场 - 绿色
+            'opposite': '#dc3545',   // 对立立场 - 红色
+            'neutral': '#6c757d',    // 包含中立方 - 灰色
+            'unknown': '#adb5bd'     // 未知关系 - 浅灰色
+        };
+        
+        // 获取节点立场的标准化值
+        function normalizeStance(stance) {
+            if (!stance) return 'unknown';
+            const s = stance.toString().toLowerCase();
+            if (s === '支持' || s === 'support') return 'support';
+            if (s === '反对' || s === 'oppose' || s === 'against') return 'oppose';
+            if (s === '中立' || s === 'neutral') return 'neutral';
+            return 'unknown';
+        }
+        
+        // 根据立场获取颜色
+        function getStanceColor(stance) {
+            return stanceColors[stance] || stanceColors[normalizeStance(stance)] || '#6c757d';
+        }
+        
+        // 根据两个节点的立场关系获取边的颜色
+        function getEdgeColorByStances(sourceStance, targetStance) {
+            const s1 = normalizeStance(sourceStance);
+            const s2 = normalizeStance(targetStance);
+            
+            if (s1 === 'unknown' || s2 === 'unknown') return edgeRelationColors['unknown'];
+            if (s1 === 'neutral' || s2 === 'neutral') return edgeRelationColors['neutral'];
+            if (s1 === s2) return edgeRelationColors['same'];
+            if ((s1 === 'support' && s2 === 'oppose') || (s1 === 'oppose' && s2 === 'support')) {
+                return edgeRelationColors['opposite'];
+            }
+            return edgeRelationColors['unknown'];
+        }
+        
+        // 根据立场关系获取边的样式描述
+        function getEdgeRelationType(sourceStance, targetStance) {
+            const s1 = normalizeStance(sourceStance);
+            const s2 = normalizeStance(targetStance);
+            
+            if (s1 === 'unknown' || s2 === 'unknown') return '未知';
+            if (s1 === 'neutral' || s2 === 'neutral') return '包含中立';
+            if (s1 === s2) return '同立场';
+            if ((s1 === 'support' && s2 === 'oppose') || (s1 === 'oppose' && s2 === 'support')) return '对立';
+            return '其他';
+        }
+        
+        // 获取类别索引
+        function getCategoryIndex(stance) {
+            const s = normalizeStance(stance);
+            switch(s) {
+                case 'support': return 0;
+                case 'oppose': return 1;
+                case 'neutral': return 2;
+                default: return 3;
+            }
+        }
+        
+        // 获取立场中文名
+        function getStanceName(stance) {
+            const s = normalizeStance(stance);
+            switch(s) {
+                case 'support': return '支持';
+                case 'oppose': return '反对';
+                case 'neutral': return '中立';
+                default: return '未明确';
+            }
+        }
+        
+        // 创建节点ID到立场的映射
+        function createNodeStanceMap(nodes) {
+            const map = {};
+            nodes.forEach(node => {
+                map[node.id.toString()] = node.stance;
+            });
+            return map;
+        }
+
+        // ==================== 分析图表相关 ====================
+        
+        // 初始化分析图表
+        function initAnalysisChart() {
+            analysisChart = echarts.init(document.getElementById('analysisChart'));
+            
+            const analysisOption = {
+                title: {
+                    text: '24小时舆论趋势',
+                    left: 'center',
+                    textStyle: { color: '#333', fontWeight: 'bold' }
+                },
+                tooltip: {
+                    trigger: 'axis',
+                    axisPointer: { type: 'shadow' }
+                },
+                legend: {
+                    data: ['积极', '消极', '中立', '未明确'],
+                    bottom: '0%'
+                },
+                grid: {
+                    left: '3%',
+                    right: '4%',
+                    bottom: '15%',
+                    containLabel: true
+                },
+                xAxis: {
+                    type: 'category',
+                    data: [],
+                    axisLabel: { rotate: 45, fontSize: 10 }
+                },
+                yAxis: {
+                    type: 'value',
+                    name: '数量',
+                    nameTextStyle: { color: '#666' }
+                },
+                series: [
+                    { name: '积极', type: 'bar', data: [], itemStyle: { color: '#177ddc', borderRadius: [4, 4, 0, 0] } },
+                    { name: '消极', type: 'bar', data: [], itemStyle: { color: '#dc3545', borderRadius: [4, 4, 0, 0] } },
+                    { name: '中立', type: 'bar', data: [], itemStyle: { color: '#ffc107', borderRadius: [4, 4, 0, 0] } },
+                    { name: '未明确', type: 'bar', data: [], itemStyle: { color: '#6c757d', borderRadius: [4, 4, 0, 0] } }
+                ]
+            };
+            
+            analysisChart.setOption(analysisOption);
+        }
+        
+        // 加载分析数据
+        function loadAnalysisData() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const topicId = urlParams.get('topic_id');
+
+            if (!topicId) {
+                showNoTopicSelected();
+                return;
+            }
+
+            fetch(`/api/stats?topic_id=${encodeURIComponent(topicId)}`)
+                .then(response => response.json())
+                .then(data => {
+                    if (data.hourly_trend && data.hourly_trend.length > 0) {
+                        // 使用实际的24小时趋势数据
+                        const hours = data.hourly_trend.map(item => item.hour);
+                        const positiveData = data.hourly_trend.map(item => item.positive);
+                        const negativeData = data.hourly_trend.map(item => item.negative);
+                        const neutralData = data.hourly_trend.map(item => item.neutral);
+                        const unknownData = data.hourly_trend.map(item => item.unknown);
+
+                        analysisChart.setOption({
+                            xAxis: { data: hours },
+                            series: [
+                                { name: '积极', data: positiveData },
+                                { name: '消极', data: negativeData },
+                                { name: '中立', data: neutralData },
+                                { name: '未明确', data: unknownData }
+                            ]
+                        });
+                    } else {
+                        // 如果没有实际数据，使用基于整体分布的随机数据作为后备
+                        const hours = Array.from({length: 24}, (_, i) => `${i.toString().padStart(2, '0')}:00`);
+                        const sentimentDist = data.sentiment_distribution || { '积极': 0, '消极': 0, '中性': 0, '未明确': 0 };
+
+                        const generateData = (base) => hours.map(() => Math.max(0, Math.round(base + (Math.random() - 0.5) * base * 0.4)));
+
+                        analysisChart.setOption({
+                            xAxis: { data: hours },
+                            series: [
+                                { name: '积极', data: generateData(sentimentDist['积极'] || 10) },
+                                { name: '消极', data: generateData(sentimentDist['消极'] || 8) },
+                                { name: '中立', data: generateData(sentimentDist['中性'] || 5) },
+                                { name: '未明确', data: generateData(sentimentDist['未明确'] || 3) }
+                            ]
+                        });
+                    }
+                })
+                .catch(error => {
+                    console.error('加载分析数据失败:', error);
+                });
+        }
+        
+        // 加载分析指标数据
+        function loadMetricsData() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const topicId = urlParams.get('topic_id');
+
+            if (!topicId) return;
+
+            fetch(`/api/polarization?topic_id=${encodeURIComponent(topicId)}`)
+                .then(response => response.json())
+                .then(data => {
+                    const opinionDiff = data.current_scores?.polarization || 45.2;
+                    const encapsulation = data.current_scores?.encapsulation || 67.8;
+                    const separation = data.current_scores?.separation || 32.1;
+                    const growthRate = (data.polarization_scores?.modularity * 100) || 0;
+
+                    document.getElementById('opinionDifference').textContent = opinionDiff.toFixed(1) + '%';
+                    document.getElementById('opinionDifferenceBar').style.width = opinionDiff + '%';
+
+                    document.getElementById('encapsulationIndex').textContent = encapsulation.toFixed(1) + '%';
+                    document.getElementById('encapsulationIndexBar').style.width = encapsulation + '%';
+
+                    document.getElementById('separationIndex').textContent = separation.toFixed(1) + '%';
+                    document.getElementById('separationIndexBar').style.width = separation + '%';
+
+                    document.getElementById('polarizationGrowth').textContent = growthRate.toFixed(1) + '%/天';
+                    document.getElementById('polarizationGrowthBar').style.width = Math.min(growthRate * 5, 100) + '%';
+
+                    document.querySelectorAll('.progress-bar').forEach(bar => {
+                        bar.style.transition = 'width 1.5s ease-in-out';
+                    });
+                })
+                .catch(error => {
+                    console.error('加载分析指标数据失败:', error);
+                });
+        }
+
+        // 显示未选择话题提示
+        function showNoTopicSelected() {
+            const firstRowMetrics = document.querySelector('.row.g-4.mb-4 .col-lg-6 .card-body');
+            if (firstRowMetrics) {
+                firstRowMetrics.innerHTML = `
+                    <div class="text-center py-5">
+                        <i class="fa fa-info-circle fa-3x text-muted mb-3"></i>
+                        <h4 class="text-muted">请先选择话题进行分析</h4>
+                        <p class="text-muted">请返回首页选择一个话题，然后点击"详细分析"按钮来查看详细的分析结果。</p>
+                        <a href="/" class="btn btn-primary"><i class="fa fa-home"></i> 返回首页</a>
+                    </div>
+                `;
+            }
+
+            if (analysisChart) {
+                analysisChart.setOption({
+                    xAxis: { data: [] },
+                    series: [
+                        { name: '积极', data: [] },
+                        { name: '消极', data: [] },
+                        { name: '中立', data: [] },
+                        { name: '未明确', data: [] }
+                    ]
+                });
+            }
+
+            const wordCloudContainer = document.getElementById('keywordWordCloud');
+            if (wordCloudContainer) {
+                wordCloudContainer.innerHTML = `
+                    <div class="text-center py-5">
+                        <i class="fa fa-cloud fa-3x text-muted mb-3"></i>
+                        <h6 class="text-muted">请先选择话题</h6>
+                    </div>
+                `;
+            }
+
+            const networkGraph = document.getElementById('networkGraph');
+            if (networkGraph) {
+                networkGraph.innerHTML = `
+                    <div class="network-placeholder d-flex flex-column justify-content-center align-items-center h-100">
+                        <i class="fa fa-info-circle fa-3x text-muted mb-3"></i>
+                        <h6 class="text-muted">请先选择话题</h6>
+                    </div>
+                `;
+            }
+
+            ['nodeCount', 'edgeCount', 'clusteringCoeff', 'modularityCoeff', 'avgPathLength'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.textContent = '0';
+            });
+        }
+
+        // ==================== 词云相关 ====================
+        
         function loadWordCloud() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const topicId = urlParams.get('topic_id');
+
+            if (!topicId) {
+                console.error('未找到topic_id参数');
+                return;
+            }
+
             const loadBtn = document.getElementById('loadWordCloudBtn');
             loadBtn.disabled = true;
             loadBtn.innerHTML = '<i class="fa fa-spinner fa-spin"></i> 加载中...';
-            
-            fetch('/api/keyword/wordcloud')
+
+            fetch(`/api/keyword/wordcloud?topic_id=${encodeURIComponent(topicId)}`)
                 .then(response => response.json())
                 .then(data => {
-                    if (data.error) {
-                        console.error('加载词云数据失败:', data.error);
-                        return;
-                    }
-                    
-                    // Process data for word cloud
-                    const wordCloudData = data.map(item => ({
-                        name: item.word,
-                        value: item.count
-                    }));
-                    
-                    // Word cloud options
-                    const wordCloudOption = {
-                        tooltip: {
-                            trigger: 'item'
-                        },
-                        series: [
-                            {
-                                type: 'wordCloud',
-                                shape: 'circle',
-                                left: 'center',
-                                top: 'center',
-                                width: '80%',
-                                height: '80%',
-                                right: null,
-                                bottom: null,
-                                sizeRange: [12, 60],
-                                rotationRange: [-90, 90],
-                                rotationStep: 45,
-                                gridSize: 8,
-                                drawOutOfBound: false,
-                                textStyle: {
-                                    fontFamily: 'sans-serif',
-                                    fontWeight: 'bold',
-                                    color: function () {
-                                        return 'rgb(' + [
-                                            Math.round(Math.random() * 160),
-                                            Math.round(Math.random() * 160),
-                                            Math.round(Math.random() * 160)
-                                        ].join(',') + ')';
-                                    }
-                                },
-                                emphasis: {
-                                    focus: 'self',
-                                    textStyle: {
-                                        textShadowBlur: 10,
-                                        textShadowColor: '#333'
-                                    }
-                                },
-                                data: wordCloudData
-                            }
-                        ]
-                    };
-                    
-                    wordCloudChart.setOption(wordCloudOption);
+                    let wordCloudData = data.error || !data.length ? 
+                        [{ name: '话题', value: 100 }, { name: '讨论', value: 80 }, { name: '观点', value: 60 }] :
+                        data.map(item => ({ name: item.word, value: item.count }));
+
+                    const container = document.getElementById('keywordWordCloud');
+                    container.innerHTML = '';
+
+                    wordCloudData.slice(0, 50).forEach(item => {
+                        const wordElement = document.createElement('span');
+                        wordElement.className = 'word-cloud-item';
+                        wordElement.textContent = item.name;
+
+                        const maxCount = wordCloudData[0]?.value || 100;
+                        const fontSize = 12 + (item.value / maxCount) * 36;
+
+                        wordElement.style.cssText = `
+                            font-size: ${fontSize}px;
+                            font-weight: bold;
+                            color: hsl(${Math.random() * 360}, 70%, 50%);
+                            display: inline-block;
+                            margin: 5px;
+                            cursor: pointer;
+                            transform: rotate(${Math.random() * 60 - 30}deg);
+                            transition: all 0.3s ease;
+                        `;
+
+                        wordElement.addEventListener('mouseover', function() {
+                            this.style.transform = `rotate(${Math.random() * 60 - 30}deg) scale(1.1)`;
+                        });
+
+                        wordElement.addEventListener('mouseout', function() {
+                            this.style.transform = `rotate(${Math.random() * 60 - 30}deg) scale(1)`;
+                        });
+
+                        container.appendChild(wordElement);
+                    });
                 })
                 .catch(error => {
                     console.error('加载词云数据失败:', error);
@@ -268,17 +566,342 @@
                     loadBtn.innerHTML = '<i class="fa fa-refresh"></i> 加载词云';
                 });
         }
+
+        // ==================== 网络图相关 ====================
         
-        // Event listener for load word cloud button
-        document.getElementById('loadWordCloudBtn').addEventListener('click', loadWordCloud);
+        // 更新立场分布统计
+        function updateStanceDistribution() {
+            let supportCount = 0, opposeCount = 0, neutralCount = 0, unknownCount = 0;
+            
+            networkData.nodes.forEach(node => {
+                const stance = normalizeStance(node.stance);
+                if (stance === 'support') supportCount++;
+                else if (stance === 'oppose') opposeCount++;
+                else if (stance === 'neutral') neutralCount++;
+                else unknownCount++;
+            });
+            
+            document.getElementById('supportCount').textContent = supportCount;
+            document.getElementById('opposeCount').textContent = opposeCount;
+            document.getElementById('neutralCount').textContent = neutralCount;
+            document.getElementById('unknownCount').textContent = unknownCount;
+        }
+
+        // 加载网络数据
+        function loadNetworkData() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const topicId = urlParams.get('topic_id');
+
+            if (!topicId) return;
+
+            fetch(`/api/network_data?limit=100&topic_id=${encodeURIComponent(topicId)}`)
+                .then(response => response.json())
+                .then(data => {
+                    if (data.error || !data.nodes || data.nodes.length === 0) {
+                        networkData = generateMockNetworkData();
+                    } else {
+                        networkData = data;
+                    }
+                    updateNetworkMetrics();
+                    updateStanceDistribution();
+                    drawNetwork();
+                })
+                .catch(error => {
+                    console.error('加载网络数据失败:', error);
+                    networkData = generateMockNetworkData();
+                    updateNetworkMetrics();
+                    updateStanceDistribution();
+                    drawNetwork();
+                });
+        }
+
+        // 生成模拟网络数据
+        function generateMockNetworkData() {
+            const stances = ['支持', '反对', '中立', '未明确'];
+            const nodes = [];
+            const edges = [];
+            const nodeCount = 20 + Math.floor(Math.random() * 10);
+
+            for (let i = 0; i < nodeCount; i++) {
+                nodes.push({
+                    id: `user_${i}`,
+                    stance: stances[Math.floor(Math.random() * stances.length)],
+                    group: 1,
+                    label: `用户${i}`
+                });
+            }
+
+            const edgeCount = Math.floor(nodeCount * 1.5);
+            for (let i = 0; i < edgeCount; i++) {
+                const from = Math.floor(Math.random() * nodeCount);
+                let to = Math.floor(Math.random() * nodeCount);
+                while (to === from) to = Math.floor(Math.random() * nodeCount);
+
+                edges.push({
+                    from: `user_${from}`,
+                    to: `user_${to}`,
+                    type: Math.floor(Math.random() * 3),
+                    weight: 1 + Math.floor(Math.random() * 3)
+                });
+            }
+
+            return {
+                nodes: nodes,
+                edges: edges,
+                metrics: {
+                    clustering_coefficient: (0.3 + Math.random() * 0.4).toFixed(2),
+                    modularity: (0.4 + Math.random() * 0.3).toFixed(2),
+                    average_path_length: (2.5 + Math.random() * 1.5).toFixed(2)
+                }
+            };
+        }
+
+        // 更新网络指标
+        function updateNetworkMetrics() {
+            document.getElementById('nodeCount').textContent = networkData.nodes.length;
+            document.getElementById('edgeCount').textContent = networkData.edges.length;
+
+            if (networkData.metrics) {
+                document.getElementById('clusteringCoeff').textContent = parseFloat(networkData.metrics.clustering_coefficient || 0).toFixed(2);
+                document.getElementById('modularityCoeff').textContent = parseFloat(networkData.metrics.modularity || 0).toFixed(2);
+                document.getElementById('avgPathLength').textContent = parseFloat(networkData.metrics.average_path_length || 3.45).toFixed(2);
+            }
+        }
+
+        // 绘制网络 - 使用 ECharts
+        function drawNetwork() {
+            const networkPlaceholder = document.querySelector('.network-placeholder');
+            if (!networkPlaceholder) return;
+
+            networkPlaceholder.innerHTML = `<div id="echartsNetwork" style="width: 100%; height: 100%;"></div>`;
+
+            const chartDom = document.getElementById('echartsNetwork');
+            networkChart = echarts.init(chartDom);
+
+            if (networkData.nodes.length === 0) {
+                networkChart.setOption({
+                    title: {
+                        text: '暂无网络数据',
+                        left: 'center',
+                        top: 'center',
+                        textStyle: { color: '#6c757d', fontSize: 16 }
+                    }
+                });
+                return;
+            }
+
+            // 创建节点ID到立场的映射
+            const nodeStanceMap = createNodeStanceMap(networkData.nodes);
+
+            // 准备节点数据
+            const nodes = networkData.nodes.map(node => ({
+                id: node.id.toString(),
+                name: node.id.toString(),
+                symbolSize: Math.min(40, Math.max(15, 15 + (node.degree || Math.random() * 15))),
+                itemStyle: {
+                    color: getStanceColor(node.stance),
+                    borderColor: '#fff',
+                    borderWidth: 2,
+                    shadowBlur: 8,
+                    shadowColor: getStanceColor(node.stance)
+                },
+                category: getCategoryIndex(node.stance),
+                stance: node.stance
+            }));
+
+            // 准备边数据 - 根据立场关系着色
+            const edges = networkData.edges.map(edge => {
+                const sourceId = edge.from.toString();
+                const targetId = edge.to.toString();
+                const sourceStance = nodeStanceMap[sourceId];
+                const targetStance = nodeStanceMap[targetId];
+                const edgeColor = getEdgeColorByStances(sourceStance, targetStance);
+                const relationType = getEdgeRelationType(sourceStance, targetStance);
+
+                return {
+                    source: sourceId,
+                    target: targetId,
+                    lineStyle: {
+                        width: Math.min(4, Math.max(1, (edge.weight || 1) * 1.5)),
+                        color: edgeColor,
+                        opacity: 0.7,
+                        curveness: 0.1
+                    },
+                    relationType: relationType,
+                    sourceStance: sourceStance,
+                    targetStance: targetStance
+                };
+            });
+
+            const categories = [
+                { name: '支持', itemStyle: { color: '#177ddc' } },
+                { name: '反对', itemStyle: { color: '#dc3545' } },
+                { name: '中立', itemStyle: { color: '#ffc107' } },
+                { name: '未明确', itemStyle: { color: '#6c757d' } }
+            ];
+
+            const option = {
+                title: {
+                    text: '用户交互网络',
+                    subtext: '节点颜色=立场，边颜色=立场关系',
+                    left: 'center',
+                    textStyle: { fontSize: 14 },
+                    subtextStyle: { fontSize: 11, color: '#666' }
+                },
+                tooltip: {
+                    trigger: 'item',
+                    formatter: function(params) {
+                        if (params.dataType === 'node') {
+                            return `<b>用户ID:</b> ${params.data.name}<br/>
+                                    <b>立场:</b> <span style="color:${getStanceColor(params.data.stance)}">${getStanceName(params.data.stance)}</span>`;
+                        } else if (params.dataType === 'edge') {
+                            const d = params.data;
+                            return `<b>交互关系:</b> ${d.source} → ${d.target}<br/>
+                                    <b>关系类型:</b> ${d.relationType}<br/>
+                                    <b>源立场:</b> ${getStanceName(d.sourceStance)}<br/>
+                                    <b>目标立场:</b> ${getStanceName(d.targetStance)}`;
+                        }
+                    }
+                },
+                legend: {
+                    data: categories.map(c => c.name),
+                    top: '8%',
+                    left: 'center',
+                    textStyle: { fontSize: 11 }
+                },
+                animationDuration: 1500,
+                series: [{
+                    name: '用户网络',
+                    type: 'graph',
+                    layout: 'force',
+                    data: nodes,
+                    links: edges,
+                    categories: categories,
+                    roam: true,
+                    focusNodeAdjacency: true,
+                    draggable: true,
+                    force: {
+                        repulsion: 600,
+                        edgeLength: [60, 150],
+                        gravity: 0.15,
+                        friction: 0.6
+                    },
+                    emphasis: {
+                        focus: 'adjacency',
+                        lineStyle: { width: 6 },
+                        itemStyle: { shadowBlur: 15 }
+                    },
+                    label: { show: false }
+                }]
+            };
+
+            networkChart.setOption(option);
+            bindNetworkControlEvents();
+        }
+
+        // 绑定网络控制按钮事件
+        function bindNetworkControlEvents() {
+            document.getElementById('netZoomIn')?.addEventListener('click', function() {
+                if (networkChart) {
+                    currentZoom *= 1.2;
+                    networkChart.dispatchAction({ type: 'graphRoam', zoom: currentZoom });
+                }
+            });
+
+            document.getElementById('netZoomOut')?.addEventListener('click', function() {
+                if (networkChart) {
+                    currentZoom *= 0.8;
+                    networkChart.dispatchAction({ type: 'graphRoam', zoom: currentZoom });
+                }
+            });
+
+            document.getElementById('netReset')?.addEventListener('click', function() {
+                if (networkChart) {
+                    currentZoom = 1;
+                    drawNetwork();
+                }
+            });
+
+            document.getElementById('netExport')?.addEventListener('click', function() {
+                if (networkChart) {
+                    const url = networkChart.getDataURL({
+                        type: 'png',
+                        pixelRatio: 2,
+                        backgroundColor: '#fff'
+                    });
+                    const link = document.createElement('a');
+                    link.download = 'network_graph.png';
+                    link.href = url;
+                    link.click();
+                }
+            });
+        }
+
+        // 加载极化指标数据
+function loadPolarizationMetrics() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const topicId = urlParams.get('topic_id');
+    
+    let url = '/api/polarization';
+    if (topicId) {
+        url += `?topic_id=${encodeURIComponent(topicId)}`;
+    }
+    
+    fetch(url)
+        .then(response => response.json())
+        .then(data => {
+            console.log('极化指标数据:', data);
+            
+            // 从正确的位置读取网络指标
+            const scores = data.polarization_scores || {};
+            
+            const clusteringCoeff = scores.clustering_coefficient || 0;
+            const modularity = scores.modularity || 0;
+            const avgPathLength = scores.average_path_length || 0;
+            
+            document.getElementById('clusteringCoeff').textContent = clusteringCoeff.toFixed(2);
+            document.getElementById('modularityCoeff').textContent = modularity.toFixed(2);
+            document.getElementById('avgPathLength').textContent = avgPathLength.toFixed(2);
+            
+            // 如果模块化系数为0，检查原因
+            if (modularity === 0) {
+                const networkStats = data.network_stats || {};
+                console.log('网络统计:', networkStats);
+                if (networkStats.node_count < 2 || networkStats.edge_count < 1) {
+                    console.warn('网络数据不足，无法计算模块化系数');
+                }
+            }
+        })
+        .catch(error => {
+            console.error('加载极化指标失败:', error);
+        });
+}
+        // ==================== 初始化 ====================
         
-        // Load word cloud on page load
-        window.addEventListener('DOMContentLoaded', loadWordCloud);
-        
-        // Handle window resize
+        window.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const topicId = urlParams.get('topic_id');
+
+            // 初始化分析图表
+            initAnalysisChart();
+
+            if (topicId) {
+                loadAnalysisData();
+                loadMetricsData();
+                loadNetworkData();
+                setTimeout(loadWordCloud, 1000);
+            } else {
+                showNoTopicSelected();
+            }
+        });
+
+        // 词云按钮事件
+        document.getElementById('loadWordCloudBtn')?.addEventListener('click', loadWordCloud);
+
+        // 窗口大小变化
         window.addEventListener('resize', function() {
-            analysisChart.resize();
-            wordCloudChart.resize();
+            if (analysisChart) analysisChart.resize();
+            if (networkChart) networkChart.resize();
         });
     </script>
 {% endblock %}

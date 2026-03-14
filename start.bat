@@ -1,12 +1,12 @@
 @echo off
 chcp 65001 > nul
 echo ======================================
-echo WebA - 微博回声室效应分析系统快速启动
+echo 微博回声室效应分析系统快速启动
 echo ======================================
 
 REM 1. 检查并安装依赖
 echo [1/3] 正在检查依赖包...
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 if %errorlevel% neq 0 (
     echo 依赖安装失败，请检查网络连接或Python环境
     pause

@@ -21,6 +21,8 @@ sys.path.append(project_root)
 
 # 导入数据库管理类
 from src.backend.database import DatabaseManager
+# 导入数据导入器
+from src.backend.data_processing.data_importer import DataImporter
 
 # 配置日志
 logging.basicConfig(
@@ -57,7 +59,7 @@ def anonymize_user_id(original_id):
     return hashlib.md5(str(original_id).encode('utf-8')).hexdigest()[:32]
 
 # 设置为自己的cookies
-cookies_str = "SCF=AodJ5pqEwwqmzEiI6SKzTAs3O5gb-Do3NfhV5uS463R3M8W0YH3PQEHYWpHOzPTDhvPWPUKHXe2P4VJeyWQ2_R4.; SINAGLOBAL=881401193256.0217.1761878360923; ULV=1761878360928:1:1:1:881401193256.0217.1761878360923:; SUBP=0033WrSXqPxfM725Ws9jqgMF55529P9D9W5McRWeh2_rRRSVnCC8-_Es5JpX5KMhUgL.Foq7Shq0eon4S0e2dJLoIp7LxKML1KBLBKnLxKqL1hnLBoMcehBce0zR1KM0; ALF=1767968303; SUB=_2A25EPfF_DeRhGeBO71QS8ibFzD-IHXVnMwy3rDV8PUJbkNAbLVbFkW1NResEpluD7jPyUCZqCtgsWi1PGLqA4bt3; XSRF-TOKEN=xykL3TY4OGowowuOtm4Q1R0N; WBPSESS=OkvUcdmb2x44mXwnCOwS4P4iuvQl4k6oj-__Z37UwBpUPqeMSafHEunWH-filYOCzasXm3jQ710IIbGon6gIXjoLxo4qTjRuSIeMR4uLiDIR1Cj9xMlNU2dMxeSJukHfwtSkqDkUcS3frhyylNZY6g=="
+cookies_str = "SCF=ApEqVVXYKrF_7P-7erpoXaw5vUcJY0DvtGDsNoPSssC5AZp-Ip4pyoAWk2nQcdwUZv2m2yZh6ptNdxSWbVicpAo.; SINAGLOBAL=2391512617170.286.1762272152059; ULV=1763523298624:2:2:1:9169220023163.777.1763523298621:1762272152062; PC_TOKEN=67157041f0; SUB=_2A25EUxjhDeRhGeFN7lsS9yjLyD2IHXVnERQprDV8PUNbmtAbLRLRkW9NQBb75SDvVcsy0WSI5CT2fKmLznyeAUSC; SUBP=0033WrSXqPxfM725Ws9jqgMF55529P9D9WF4V3Cq-V4UkW6vOid4viSw5JpX5KzhUgL.FoM0SK.0S0qNe022dJLoIpRLxK-LB-qL1hBLxKqL1KnLBK-LxK-L1K5L1-iyqcXt; ALF=02_1769928115; XSRF-TOKEN=1kTwgkxEILfc9SAQHuHfkR-c; WBPSESS=AGdECpS3qV2SmuehtSN33y0KLUd_xK9BCX8M9Ki9PEEbDqvvEjXJ7WzuCm6fzskTIivG3uUNhAGVj5y0Iu2auOYXHCHn7neTPQEbozpl1Y4ekjWJ_HqmrJpIDkrpVNW5MZbQ_SR3Ppu4PJfy0mE0lw=="""
 
 class WeiboCommentCrawler:
     """微博评论爬虫"""
@@ -205,13 +207,13 @@ class WeiboCommentCrawler:
                     break
                 
                 time.sleep(random.uniform(0.5, 1.5))
-                
+
             except Exception as e:
                 print(f"获取二级评论失败: {e}")
                 break
-        
+
         return second_comments_data
-    
+
     def parse_comment(self, comment, level, post_user_id):
         """解析评论数据"""
         try:
@@ -219,21 +221,21 @@ class WeiboCommentCrawler:
             user = comment["user"]
             user_id = user["id"]
             user_name = user["screen_name"]
-            
+
             # 评论内容
             content = BeautifulSoup(comment["text"], "html.parser").text
-            
+
             # 基础信息
             created_at = comment["created_at"]
             like_counts = comment["like_counts"]
-            
+
             # 回复人信息（一级评论的回复人是博主）
             respondent = "博主" if level == "1" else ""
-            
+
             # 如果是二级评论，需要获取回复人
             if level == "2" and "reply_comment" in comment:
                 respondent = comment["reply_comment"]["user"]["screen_name"]
-            
+
             return {
                 '微博ID': '',
                 '评论级别': level,
@@ -248,23 +250,23 @@ class WeiboCommentCrawler:
         except Exception as e:
             print(f"解析评论失败: {e}")
             return None
-    
+
     def parse_second_comment(self, comment, level):
         """解析二级评论"""
         try:
             user = comment["user"]
             user_id = user["id"]
             user_name = user["screen_name"]
-            
+
             content = BeautifulSoup(comment["text"], "html.parser").text
             created_at = comment["created_at"]
             like_counts = comment["like_counts"]
-            
+
             # 二级评论的回复人
             respondent = ""
             if "reply_comment" in comment:
                 respondent = comment["reply_comment"]["user"]["screen_name"]
-            
+
             return {
                 '微博ID': '',
                 '评论级别': level,
@@ -279,6 +281,40 @@ class WeiboCommentCrawler:
         except Exception as e:
             print(f"解析二级评论失败: {e}")
             return None
+
+def crawl_weibo_with_comments(topic, search_type, pages, max_comments_per_post, task_id, db_manager):
+    """
+    爬取微博及其评论的主函数
+    支持任务状态更新
+    """
+    try:
+        logger.info(f"开始执行爬虫任务: {task_id}, 话题: {topic}")
+
+        # 调用现有的爬取函数
+        weibo_df, comments_df = get_weibo_with_comments(
+            q=topic,
+            the_type=search_type,
+            p=pages,
+            max_comments_per_post=max_comments_per_post
+        )
+
+        # 保存数据到数据库
+        if not weibo_df.empty or not comments_df.empty:
+            # 导入微博数据到数据库
+            importer = DataImporter()
+            weibo_result = importer.import_weibo_data(weibo_df, topic_id=topic.replace('#', ''))
+
+            # 导入评论用户数据到数据库
+            if not comments_df.empty:
+                user_result = importer.import_user_data(comments_df, topic_id=topic.replace('#', ''))
+
+            logger.info(f"数据导入完成: 微博{len(weibo_df)}条, 评论{len(comments_df)}条")
+
+        logger.info(f"爬虫任务{task_id}完成")
+
+    except Exception as e:
+        logger.error(f"爬虫任务{task_id}失败: {str(e)}")
+        raise
 
 def get_the_list_response(q='话题', the_type='实时', p='页码', timescope="2024-03-01-0:2024-03-27-16"):
     """
@@ -530,7 +566,27 @@ if __name__ == '__main__':
         logger.info(f"共采集微博: {len(weibo_df)}条")
         logger.info(f"共采集评论: {len(comments_df)}条")
         logger.info(f"{'='*60}\n")
-        
+
+        # 保存数据到数据库
+        try:
+            logger.info("正在导入数据到数据库...")
+            importer = DataImporter()
+
+            # 导入微博数据到数据库
+            if not weibo_df.empty:
+                weibo_result = importer.import_weibo_data(weibo_df, topic_id=topic.replace('#', ''))
+                logger.info(f"微博数据导入结果: {weibo_result}")
+
+            # 导入评论用户数据到数据库
+            if not comments_df.empty:
+                user_result = importer.import_user_data(comments_df, topic_id=topic.replace('#', ''))
+                logger.info(f"评论用户数据导入结果: {user_result}")
+
+            logger.info("数据库导入完成!")
+
+        except Exception as e:
+            logger.error(f"数据库导入失败: {str(e)}")
+
         # 保存数据到CSV
         if not weibo_df.empty:
             # 保存微博数据

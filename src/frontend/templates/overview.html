@@ -9,27 +9,163 @@
         </div>
     </div>
 
+    <!-- Crawler Input Card -->
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <h5 class="card-title">微博数据爬取</h5>
+            <p class="card-text">输入话题，系统将自动爬取微博数据并存入数据库。</p>
+
+            <div class="row g-3">
+                <!-- Topic Input -->
+                <div class="col-md-3">
+                    <input type="text" id="crawlerTopic" class="form-control" placeholder="输入话题，如：#中美卫星#" value="#中美卫星#">
+                </div>
+
+                <!-- Search Type -->
+                <div class="col-md-2">
+                    <select id="crawlerType" class="form-select">
+                        <option value="热门">热门</option>
+                        <option value="实时">实时</option>
+                        <option value="综合">综合</option>
+                    </select>
+                </div>
+
+                <!-- Pages -->
+                <div class="col-md-2">
+                    <input type="number" id="crawlerPages" class="form-control" placeholder="页数" value="1" min="1" max="10">
+                </div>
+
+                <!-- Comments per Weibo -->
+                <div class="col-md-2">
+                    <input type="number" id="crawlerComments" class="form-control" placeholder="每条微博评论数" value="200" min="1" max="500">
+                </div>
+
+                <!-- Crawl Button -->
+                <div class="col-md-3">
+                    <button id="startCrawlBtn" class="btn btn-success w-100">
+                        <i class="fa fa-download"></i> 开始爬取
+                    </button>
+                </div>
+            </div>
+
+            <!-- Crawler Status -->
+            <div id="crawlerStatus" class="mt-3 alert alert-info d-none">
+                <i class="fa fa-spinner fa-spin"></i> <span id="crawlerStatusText">准备开始爬取...</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Weibo Selection Card -->
+    <div class="card shadow-sm mb-4" id="weiboSelectionCard">
+        <div class="card-body">
+            <h5 class="card-title">选择微博进行分析</h5>
+            <p class="card-text">从数据库中选择要分析的微博。</p>
+
+            <div class="row g-3">
+                <!-- Topic Filter -->
+                <div class="col-md-6">
+                    <input type="text" id="weiboTopicFilter" class="form-control" placeholder="输入话题关键词过滤">
+                </div>
+
+                <!-- Refresh Button -->
+                <div class="col-md-3">
+                    <button id="refreshWeibosBtn" class="btn btn-outline-primary w-100">
+                        <i class="fa fa-refresh"></i> 刷新微博列表
+                    </button>
+                </div>
+
+                <!-- Load Comments Button -->
+                <div class="col-md-3">
+                    <button id="loadCommentsBtn" class="btn btn-info w-100" disabled>
+                        <i class="fa fa-comments"></i> 加载评论
+                    </button>
+                </div>
+            </div>
+
+            <!-- Weibo List -->
+            <div id="weiboList" class="mt-3 border rounded p-2 bg-light" style="max-height: 400px; overflow-y: auto; min-height: 200px;">
+                <div class="text-center text-muted py-3" id="weiboListPlaceholder">
+                    <i class="fa fa-list fa-2x mb-2"></i><br>
+                    点击"刷新微博列表"加载数据
+                </div>
+                <!-- 微博列表将通过JavaScript动态加载 -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Comments Analysis Card -->
+    <div class="card shadow-sm mb-4" id="commentsAnalysisCard" style="display: none;">
+        <div class="card-body">
+            <h5 class="card-title">评论分析</h5>
+            <p class="card-text">分析选中微博的评论用户立场。</p>
+
+            <div class="row g-3">
+                <!-- Analyze Button -->
+                <div class="col-md-6">
+                    <button id="analyzeCommentsBtn" class="btn btn-warning w-100">
+                        <i class="fa fa-chart-line"></i> 分析评论立场
+                    </button>
+                </div>
+
+                <!-- Run Full Analysis Button -->
+                <div class="col-md-6">
+                    <button id="runFullAnalysisBtn" class="btn btn-primary w-100">
+                        <i class="fa fa-play"></i> 运行完整分析
+                    </button>
+                </div>
+            </div>
+
+            <!-- Comments Display -->
+            <div id="commentsDisplay" class="mt-3" style="max-height: 200px; overflow-y: auto;">
+                <!-- 评论内容将通过JavaScript动态加载 -->
+            </div>
+
+            <!-- Analysis Results -->
+            <div id="analysisResults" class="mt-3" style="display: none;">
+                <h6>分析结果：</h6>
+                <div id="stanceChart" style="height: 200px;"></div>
+            </div>
+        </div>
+    </div>
+
     <!-- Topic Selection Card -->
     <div class="card shadow-sm mb-4">
         <div class="card-body">
             <h5 class="card-title">话题选择</h5>
-            <p class="card-text">选择话题，系统将进行分析。</p>
+            <p class="card-text">输入或选择已分析的话题，查看统计结果。</p>
 
             <div class="row g-3">
-                <!-- Database Topics -->
+                <!-- Topic Search Input -->
                 <div class="col-md-8">
-                    <select id="databaseTopics" class="form-select">
-                        <option value="">选择话题</option>
-                        <option value="hongkong_fire">香港大火</option>
-                        <!-- 其他话题将通过JavaScript动态加载 -->
-                    </select>
+                    <div class="input-group">
+                        <input type="text" id="topicSearchInput" class="form-control" placeholder="输入话题名称进行搜索..." autocomplete="off">
+                        <button class="btn btn-outline-secondary" type="button" id="searchTopicBtn">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+                    <!-- Search Results Dropdown -->
+                    <div id="topicSearchResults" class="dropdown-menu w-100" style="display: none; max-height: 200px; overflow-y: auto;">
+                        <!-- Search results will be populated here -->
+                    </div>
+                    <!-- Selected Topic Display -->
+                    <div id="selectedTopicDisplay" class="mt-2" style="display: none;">
+                        <span class="badge bg-primary" id="selectedTopicBadge">未选择话题</span>
+                        <button class="btn btn-sm btn-outline-danger ms-2" id="clearTopicBtn">
+                            <i class="fa fa-times"></i> 清除
+                        </button>
+                    </div>
                 </div>
 
-                <!-- Action Button -->
+                <!-- Action Buttons -->
                 <div class="col-md-4">
-                    <button id="startAnalysisBtn" class="btn btn-primary w-100">
-                        <i class="fa fa-play"></i> 开始分析
-                    </button>
+                    <div class="d-flex gap-2">
+                        <button id="startAnalysisBtn" class="btn btn-primary flex-fill" disabled>
+                            <i class="fa fa-play"></i> 开始分析
+                        </button>
+                        <button id="viewDetailedAnalysisBtn" class="btn btn-outline-success flex-fill" disabled>
+                            <i class="fa fa-chart-line"></i> 详细分析
+                        </button>
+                    </div>
                 </div>
             </div>
 
@@ -49,15 +185,15 @@
     </div>
 
     <!-- Stats Cards -->
-    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 mb-4">
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 mb-4" id="statsCards">
         <!-- Total Users -->
         <div class="col">
             <div class="card h-100 shadow-sm">
                 <div class="card-body d-flex justify-content-between align-items-center">
                     <div>
-                        <h6 class="card-subtitle mb-1 text-muted">总分析用户</h6>
-                        <h3 class="card-title" id="totalUsers">加载中...</h3>
-                        <p class="text-success small"><i class="fa fa-arrow-up"></i> <span id="userGrowth">0</span>% 较上月</p>
+                        <h6 class="card-subtitle mb-1 text-muted">总分析内容</h6>
+                        <h3 class="card-title" id="totalUsers">请开始分析</h3>
+
                     </div>
                     <div class="stat-icon bg-primary bg-opacity-10 rounded-circle p-3">
                         <i class="fa fa-users text-primary"></i>
@@ -65,15 +201,15 @@
                 </div>
             </div>
         </div>
-        
+
         <!-- Interactions -->
         <div class="col">
             <div class="card h-100 shadow-sm">
                 <div class="card-body d-flex justify-content-between align-items-center">
                     <div>
                         <h6 class="card-subtitle mb-1 text-muted">交互关系</h6>
-                        <h3 class="card-title" id="totalInteractions">加载中...</h3>
-                        <p class="text-success small"><i class="fa fa-arrow-up"></i> <span id="interactionGrowth">0</span>% 较上月</p>
+                        <h3 class="card-title" id="totalInteractions">0</h3>
+                        <p class="text-muted small">统计数据</p>
                     </div>
                     <div class="stat-icon bg-purple bg-opacity-10 rounded-circle p-3">
                         <i class="fa fa-exchange text-purple"></i>
@@ -81,17 +217,17 @@
                 </div>
             </div>
         </div>
-        
 
-        
+
+
         <!-- Opinion Difference -->
         <div class="col">
             <div class="card h-100 shadow-sm">
                 <div class="card-body d-flex justify-content-between align-items-center">
                     <div>
                         <h6 class="card-subtitle mb-1 text-muted">观点差异度</h6>
-                        <h3 class="card-title" id="opinionDifference">加载中...</h3>
-                        <p class="text-success small"><i class="fa fa-arrow-up"></i> <span id="differenceGrowth">0</span>% 较上月</p>
+                        <h3 class="card-title" id="opinionDifference">0%</h3>
+                        <p class="text-muted small">统计数据</p>
                     </div>
                     <div class="stat-icon bg-green bg-opacity-10 rounded-circle p-3">
                         <i class="fa fa-random text-green"></i>
@@ -99,19 +235,19 @@
                 </div>
             </div>
         </div>
+
+
     </div>
 
     <!-- Charts Section -->
-    <div class="row g-4">
+    <div class="row g-4" id="chartsSection">
         <!-- Polarization Trend Chart -->
         <div class="col-lg-7">
             <div class="card shadow-sm h-100">
                 <div class="card-header d-flex justify-content-between align-items-center">
                     <h5 class="card-title mb-0">舆论极化趋势</h5>
                     <div class="chart-controls">
-                        <button class="btn btn-sm btn-outline-secondary active">月度</button>
-                        <button class="btn btn-sm btn-outline-secondary">季度</button>
-                        <button class="btn btn-sm btn-outline-secondary">年度</button>
+                        <button class="btn btn-sm btn-outline-secondary active">24小时</button>
                     </div>
                 </div>
                 <div class="card-body">
@@ -137,39 +273,127 @@
 
 {% block scripts %}
     <script>
+        // 全局变量声明
+        let selectedWeiboId = null;  // 选中的微博ID
+
         // 初始化图表
         var trendChart = echarts.init(document.getElementById('polarizationTrendChart'));
         var stanceChart = echarts.init(document.getElementById('stanceDistributionChart'));
-        
-        // 立场颜色映射
-        var stanceColors = {
-            '支持': '#177ddc',
-            '反对': '#dc3545',
-            '中立': '#ffc107',
-            '未明确': '#6c757d'
+
+        // 初始化图表选项
+        var initialTrendOption = {
+            tooltip: {
+                trigger: 'axis'
+            },
+            legend: {
+                data: ['观点分化指数', '信息茧房指数', '交互隔阂指数']
+            },
+            grid: {
+                left: '3%',
+                right: '4%',
+                bottom: '3%',
+                containLabel: true
+            },
+            xAxis: {
+                type: 'category',
+                boundaryGap: false,
+                data: Array.from({length: 24}, (_, i) => `${i + 1}小时`)
+            },
+            yAxis: {
+                type: 'value',
+                axisLabel: {
+                    formatter: '{value}%'
+                }
+            },
+            series: []
+        };
+
+        var initialStanceOption = {
+            tooltip: {
+                trigger: 'item',
+                formatter: '{a} <br/>{b}: {c} ({d}%)'
+            },
+            legend: {
+                orient: 'vertical',
+                left: 'left',
+                data: []
+            },
+            series: [
+                {
+                    name: '评论情感分布',
+                    type: 'pie',
+                    radius: ['40%', '70%'],
+                    data: []
+                }
+            ]
+        };
+
+        // 设置初始空图表
+        trendChart.setOption(initialTrendOption);
+        stanceChart.setOption(initialStanceOption);
+
+        // 情感颜色映射（积极、中性、消极、未明确）
+        var sentimentColors = {
+            '积极': '#28a745',  // 绿色表示积极
+            '中性': '#ffc107',  // 黄色表示中性
+            '消极': '#dc3545',  // 红色表示消极
+            '未明确': '#6c757d'   // 灰色表示未明确
         };
         
         // 加载统计数据
-        function loadStats() {
-            fetch('/api/stats')
-                .then(response => response.json())
+        function loadStats(topicId = null) {
+            // 如果没有指定topicId，尝试从选中的话题获取
+            if (!topicId) {
+                topicId = getSelectedTopicId();
+            }
+
+            // 如果还没有topicId，使用默认话题
+            if (!topicId) {
+                topicId = '香港大火'; // 默认话题
+            }
+
+            let url = `/api/stats?topic_id=${encodeURIComponent(topicId)}`;
+
+            fetch(url)
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+                    }
+                    return response.json();
+                })
                 .then(data => {
                     // 更新统计卡片
-                    document.getElementById('totalUsers').textContent = data.total_users.toLocaleString();
-                    document.getElementById('totalInteractions').textContent = data.total_interactions.toLocaleString();
-                    document.getElementById('opinionDifference').textContent = data.opinion_difference + '%'; // 从API获取观点差异度
-                    
-                    // 更新立场分布图
-                    updateStanceChart(data.stance_distribution);
+                    document.getElementById('totalUsers').textContent = (data.total_users || 0).toLocaleString();
+                    document.getElementById('totalInteractions').textContent = (data.total_interactions || 0).toLocaleString();
+                    document.getElementById('opinionDifference').textContent = (data.opinion_difference || 0) + '%'; // 从API获取观点差异度
+
+                    // 更新情感分布图（从评论内容分析得出的积极、中性、消极、未明确分布）
+                    updateStanceChart(data.sentiment_distribution || {});
                 })
                 .catch(error => {
                     console.error('加载统计数据失败:', error);
+                    // 加载失败时显示错误信息
+                    document.getElementById('totalUsers').textContent = '加载失败';
+                    document.getElementById('totalInteractions').textContent = '加载失败';
+                    document.getElementById('opinionDifference').textContent = '加载失败';
                 });
         }
         
         // 加载极化指标数据
-        function loadPolarizationData() {
-            fetch('/api/polarization')
+        function loadPolarizationData(topicId = null) {
+            // 如果没有指定topicId，尝试从选中的话题获取
+            if (!topicId) {
+                topicId = getSelectedTopicId();
+            }
+
+            // 如果还没有topicId，使用默认话题
+            if (!topicId) {
+                topicId = '香港大火'; // 默认话题
+            }
+
+            let url = `/api/polarization?topic_id=${encodeURIComponent(topicId)}`;
+
+            fetch(url)
                 .then(response => response.json())
                 .then(data => {
                     // 更新极化趋势图
@@ -180,18 +404,20 @@
                 });
         }
         
-        // 更新立场分布图
-        function updateStanceChart(stanceDistribution) {
-            var stanceData = [];
-            for (var stance in stanceDistribution) {
-                stanceData.push({
-                    value: stanceDistribution[stance],
-                    name: stance,
-                    itemStyle: {color: stanceColors[stance] || '#6c757d'}
+        // 更新立场分布图（现在显示情感分布）
+        function updateStanceChart(sentimentDistribution) {
+            var sentimentData = [];
+            var totalCount = 0;
+            for (var sentiment in sentimentDistribution) {
+                sentimentData.push({
+                    value: sentimentDistribution[sentiment],
+                    name: sentiment,
+                    itemStyle: {color: sentimentColors[sentiment] || '#6c757d'}
                 });
+                totalCount += sentimentDistribution[sentiment];
             }
-            
-            var stanceOption = {
+
+            var sentimentOption = {
                 tooltip: {
                     trigger: 'item',
                     formatter: '{a} <br/>{b}: {c} ({d}%)'
@@ -199,11 +425,11 @@
                 legend: {
                     orient: 'vertical',
                     left: 'left',
-                    data: Object.keys(stanceDistribution)
+                    data: Object.keys(sentimentDistribution)
                 },
                 series: [
                     {
-                        name: '用户立场',
+                        name: '评论情感分布',
                         type: 'pie',
                         radius: ['40%', '70%'],
                         avoidLabelOverlap: false,
@@ -226,11 +452,11 @@
                         labelLine: {
                             show: false
                         },
-                        data: stanceData
+                        data: sentimentData
                     }
                 ]
             };
-            stanceChart.setOption(stanceOption);
+            stanceChart.setOption(sentimentOption);
         }
         
         // 更新极化趋势图
@@ -252,7 +478,7 @@
                 xAxis: {
                     type: 'category',
                     boundaryGap: false,
-                    data: ['1月', '2月', '3月', '4月', '5月', '6月'] // 可以根据API返回调整时间轴
+                    data: data.time_series || Array.from({length: 24}, (_, i) => `${i + 1}小时`)
                 },
                 yAxis: {
                     type: 'value',
@@ -298,10 +524,75 @@
         
         // 页面加载时获取数据
         window.addEventListener('DOMContentLoaded', function() {
-            loadStats();
-            loadPolarizationData();
             loadPopularTopics();
             loadDatabaseTopics();
+
+            // 绑定事件监听器（添加安全检查）
+            const startAnalysisBtn = document.getElementById('startAnalysisBtn');
+            if (startAnalysisBtn) startAnalysisBtn.addEventListener('click', startAnalysis);
+
+            const viewDetailedAnalysisBtn = document.getElementById('viewDetailedAnalysisBtn');
+            if (viewDetailedAnalysisBtn) viewDetailedAnalysisBtn.addEventListener('click', viewDetailedAnalysis);
+
+            const startCrawlBtn = document.getElementById('startCrawlBtn');
+            if (startCrawlBtn) startCrawlBtn.addEventListener('click', startWeiboCrawler);
+
+            const refreshWeibosBtn = document.getElementById('refreshWeibosBtn');
+            if (refreshWeibosBtn) refreshWeibosBtn.addEventListener('click', loadWeibos);
+
+            const loadCommentsBtn = document.getElementById('loadCommentsBtn');
+            if (loadCommentsBtn) loadCommentsBtn.addEventListener('click', loadSelectedWeiboComments);
+
+            const analyzeCommentsBtn = document.getElementById('analyzeCommentsBtn');
+            if (analyzeCommentsBtn) analyzeCommentsBtn.addEventListener('click', analyzeComments);
+
+            const runFullAnalysisBtn = document.getElementById('runFullAnalysisBtn');
+            if (runFullAnalysisBtn) runFullAnalysisBtn.addEventListener('click', runFullAnalysis);
+
+            // 添加话题搜索相关的事件监听器
+            const topicSearchInput = document.getElementById('topicSearchInput');
+            const searchTopicBtn = document.getElementById('searchTopicBtn');
+            const clearTopicBtn = document.getElementById('clearTopicBtn');
+
+            if (topicSearchInput) {
+                topicSearchInput.addEventListener('input', function() {
+                    const query = this.value.trim();
+                    if (query.length >= 2) {
+                        searchTopics(query);
+                    } else {
+                        hideTopicSearchResults();
+                    }
+                });
+
+                // 点击输入框时隐藏结果
+                topicSearchInput.addEventListener('focus', function() {
+                    const query = this.value.trim();
+                    if (query.length >= 2) {
+                        searchTopics(query);
+                    }
+                });
+
+                // 点击其他地方时隐藏结果
+                document.addEventListener('click', function(e) {
+                    const searchContainer = document.querySelector('.input-group');
+                    if (searchContainer && !searchContainer.contains(e.target)) {
+                        hideTopicSearchResults();
+                    }
+                });
+            }
+
+            if (searchTopicBtn) {
+                searchTopicBtn.addEventListener('click', function() {
+                    const query = topicSearchInput.value.trim();
+                    if (query.length >= 2) {
+                        searchTopics(query);
+                    }
+                });
+            }
+
+            if (clearTopicBtn) {
+                clearTopicBtn.addEventListener('click', clearSelectedTopic);
+            }
         });
         
         // Handle window resize
@@ -324,30 +615,32 @@
                     }
                     topicsContainer.innerHTML = '';
 
-                    data.forEach(topic => {
-                        const topicBadge = document.createElement('span');
-                        topicBadge.className = 'badge bg-primary bg-opacity-75 cursor-pointer';
-                        topicBadge.textContent = topic.name;
-                        topicBadge.style.marginRight = '8px';
-                        topicBadge.style.marginBottom = '4px';
-                        topicBadge.style.cursor = 'pointer';
+                    if (data && Array.isArray(data)) {
+                        data.forEach(topic => {
+                            const topicBadge = document.createElement('span');
+                            topicBadge.className = 'badge bg-primary bg-opacity-75 cursor-pointer';
+                            topicBadge.textContent = topic.name;
+                            topicBadge.style.marginRight = '8px';
+                            topicBadge.style.marginBottom = '4px';
+                            topicBadge.style.cursor = 'pointer';
 
-                        topicBadge.addEventListener('click', function() {
-                            // 更新下拉菜单选择
-                            const topicsSelect = document.getElementById('databaseTopics');
-                            if (topicsSelect) {
-                                // 查找匹配的话题选项并选择它
-                                for (let i = 0; i < topicsSelect.options.length; i++) {
-                                    if (topicsSelect.options[i].textContent === topic.name) {
-                                        topicsSelect.selectedIndex = i;
-                                        break;
+                            topicBadge.addEventListener('click', function() {
+                                // 更新下拉菜单选择
+                                const topicsSelect = document.getElementById('databaseTopics');
+                                if (topicsSelect) {
+                                    // 查找匹配的话题选项并选择它
+                                    for (let i = 0; i < topicsSelect.options.length; i++) {
+                                        if (topicsSelect.options[i].textContent === topic.name) {
+                                            topicsSelect.selectedIndex = i;
+                                            break;
+                                        }
                                     }
                                 }
-                            }
-                        });
+                            });
 
-                        topicsContainer.appendChild(topicBadge);
-                    });
+                            topicsContainer.appendChild(topicBadge);
+                        });
+                    }
                 })
                 .catch(error => {
                     console.error('加载热门话题失败:', error);
@@ -469,52 +762,112 @@
         
         // Load topics from database
         function loadDatabaseTopics() {
-            console.log('开始加载数据库话题...');
-            const topicsSelect = document.getElementById('databaseTopics');
-            if (!topicsSelect) {
-                console.error('找不到databaseTopics元素');
+            // 不再需要预加载话题列表，因为现在是搜索式的
+        }
+
+        // Search topics
+        function searchTopics(query) {
+            if (!query || query.trim().length < 2) {
+                hideTopicSearchResults();
                 return;
             }
 
-            fetch('/api/topics/database')
-                .then(response => {
-                    console.log('API响应状态:', response.status);
-                    if (!response.ok) {
-                        throw new Error('API请求失败: ' + response.status);
-                    }
-                    return response.json();
-                })
+            fetch(`/api/topics/search?q=${encodeURIComponent(query)}`)
+                .then(response => response.json())
                 .then(data => {
-                    console.log('获取到的话题数据:', data);
-                    topicsSelect.innerHTML = '<option value="">从数据库选择话题</option>';
-
-                    // 先添加默认的香港大火话题
-                    const hongkongOption = document.createElement('option');
-                    hongkongOption.value = 'hongkong_fire';
-                    hongkongOption.textContent = '#香港大火#';
-                    topicsSelect.appendChild(hongkongOption);
-
-                    // 动态添加从数据库获取的话题
-                    if (data && Array.isArray(data)) {
-                        console.log('添加', data.length, '个话题选项');
-                        data.forEach(topic => {
-                            // 避免重复添加香港大火话题
-                            if (topic.id !== 'hongkong_fire') {
-                                const option = document.createElement('option');
-                                option.value = topic.id;
-                                option.textContent = topic.name;
-                                topicsSelect.appendChild(option);
-                                console.log('添加话题:', topic.name);
-                            }
-                        });
-                    }
-                    console.log('数据库话题加载完成');
+                    displayTopicSearchResults(data, query);
                 })
                 .catch(error => {
-                    console.error('加载数据库话题失败:', error);
-                    // 如果API失败，至少保留默认话题
-                    topicsSelect.innerHTML = '<option value="">从数据库选择话题</option><option value="hongkong_fire">#香港大火#</option>';
+                    console.error('搜索话题失败:', error);
+                    hideTopicSearchResults();
                 });
+        }
+
+        // Display search results
+        function displayTopicSearchResults(results, query) {
+            const resultsContainer = document.getElementById('topicSearchResults');
+            if (!resultsContainer) return;
+
+            resultsContainer.innerHTML = '';
+
+            if (results && Array.isArray(results) && results.length > 0) {
+                results.forEach(topic => {
+                    const resultItem = document.createElement('div');
+                    resultItem.className = 'dropdown-item';
+                    resultItem.style.cursor = 'pointer';
+                    resultItem.textContent = topic.name;
+                    resultItem.addEventListener('click', () => selectTopic(topic));
+                    resultsContainer.appendChild(resultItem);
+                });
+                resultsContainer.style.display = 'block';
+            } else {
+                // 如果没有找到结果，显示"未找到"消息
+                const noResultItem = document.createElement('div');
+                noResultItem.className = 'dropdown-item text-muted';
+                noResultItem.textContent = `未找到包含"${query}"的话题`;
+                resultsContainer.appendChild(noResultItem);
+                resultsContainer.style.display = 'block';
+            }
+        }
+
+        // Hide search results
+        function hideTopicSearchResults() {
+            const resultsContainer = document.getElementById('topicSearchResults');
+            if (resultsContainer) {
+                resultsContainer.style.display = 'none';
+            }
+        }
+
+        // Select topic
+        function selectTopic(topic) {
+            const selectedTopicBadge = document.getElementById('selectedTopicBadge');
+            const selectedTopicDisplay = document.getElementById('selectedTopicDisplay');
+            const startAnalysisBtn = document.getElementById('startAnalysisBtn');
+            const viewDetailedAnalysisBtn = document.getElementById('viewDetailedAnalysisBtn');
+
+            if (selectedTopicBadge && selectedTopicDisplay) {
+                selectedTopicBadge.textContent = topic.name;
+                // 使用话题名称（去除#号）作为topicId，因为数据库中存储的是中文话题名
+                selectedTopicBadge.dataset.topicId = topic.name.replace(/#/g, '');
+                selectedTopicDisplay.style.display = 'block';
+
+                // 启用分析按钮
+                if (startAnalysisBtn) {
+                    startAnalysisBtn.disabled = false;
+                }
+                if (viewDetailedAnalysisBtn) {
+                    viewDetailedAnalysisBtn.disabled = false;
+                }
+            }
+
+            hideTopicSearchResults();
+            // 清空搜索输入框
+            document.getElementById('topicSearchInput').value = '';
+        }
+
+        // Clear selected topic
+        function clearSelectedTopic() {
+            const selectedTopicDisplay = document.getElementById('selectedTopicDisplay');
+            const startAnalysisBtn = document.getElementById('startAnalysisBtn');
+            const viewDetailedAnalysisBtn = document.getElementById('viewDetailedAnalysisBtn');
+
+            if (selectedTopicDisplay) {
+                selectedTopicDisplay.style.display = 'none';
+            }
+
+            // 禁用分析按钮
+            if (startAnalysisBtn) {
+                startAnalysisBtn.disabled = true;
+            }
+            if (viewDetailedAnalysisBtn) {
+                viewDetailedAnalysisBtn.disabled = true;
+            }
+        }
+
+        // Get selected topic ID
+        function getSelectedTopicId() {
+            const selectedTopicBadge = document.getElementById('selectedTopicBadge');
+            return selectedTopicBadge ? selectedTopicBadge.dataset.topicId : null;
         }
         
         // Handle CSV upload
@@ -551,55 +904,53 @@
         
         // Handle start analysis
         function startAnalysis() {
-            const selectedTopicId = document.getElementById('databaseTopics').value;
-            
+            const selectedTopicId = getSelectedTopicId();
+
             if (!selectedTopicId) {
-                alert('请选择一个话题或上传CSV文件');
+                alert('请先搜索并选择一个话题');
                 return;
             }
-            
+
             const analysisBtn = document.getElementById('startAnalysisBtn');
             const statusDiv = document.getElementById('crawlTaskStatus');
             const statusText = document.getElementById('taskStatusText');
-            
+
             // Disable button and show loading state
             analysisBtn.disabled = true;
             analysisBtn.innerHTML = '<i class="fa fa-spinner fa-spin"></i> 分析中...';
-            
+
             // Show status div
             statusDiv.classList.remove('d-none');
             statusDiv.classList.add('alert-info');
             statusText.textContent = '正在准备分析...';
-            
-            // Send request to start analysis
-            fetch(`/api/analysis/start?topic_id=${encodeURIComponent(selectedTopicId)}`, {
-                method: 'POST'
-            })
-            .then(response => response.json())
-            .then(data => {
-                if (data.error) {
+
+            // 直接从数据库获取对应话题的数据
+            setTimeout(() => {
+                statusText.textContent = '正在分析数据...';
+                loadStats(selectedTopicId);
+                loadPolarizationData();
+
+                setTimeout(() => {
                     statusDiv.classList.remove('alert-info');
-                    statusDiv.classList.add('alert-danger');
-                    statusText.textContent = `错误: ${data.error}`;
+                    statusDiv.classList.add('alert-success');
+                    statusText.textContent = '分析完成！数据已更新。';
                     analysisBtn.disabled = false;
                     analysisBtn.innerHTML = '<i class="fa fa-play"></i> 开始分析';
-                    return;
-                }
-                
-                const taskId = data.task_id;
-                statusText.textContent = `分析任务已启动，ID: ${taskId}`;
-                
-                // Start polling task status
-                pollAnalysisStatus(taskId, statusDiv, statusText, analysisBtn);
-            })
-            .catch(error => {
-                console.error('启动分析失败:', error);
-                statusDiv.classList.remove('alert-info');
-                statusDiv.classList.add('alert-danger');
-                statusText.textContent = `启动失败: ${error.message}`;
-                analysisBtn.disabled = false;
-                analysisBtn.innerHTML = '<i class="fa fa-play"></i> 开始分析';
-            });
+                }, 1000);
+            }, 1000);
+        }
+
+        // Handle view detailed analysis
+        function viewDetailedAnalysis() {
+            const selectedTopicId = getSelectedTopicId();
+
+            if (!selectedTopicId) {
+                alert('请先搜索并选择一个话题');
+                return;
+            }
+
+            // 跳转到analysis页面并传递话题ID
+            window.location.href = `/analysis?topic_id=${encodeURIComponent(selectedTopicId)}`;
         }
         
         // Poll analysis status
@@ -658,6 +1009,384 @@
         
         // Event listeners
         document.getElementById('uploadCsvBtn').addEventListener('click', handleCsvUpload);
-        document.getElementById('startAnalysisBtn').addEventListener('click', startAnalysis);
+
+        // New crawler and analysis event listeners
+        document.getElementById('startCrawlBtn').addEventListener('click', startWeiboCrawler);
+        document.getElementById('refreshWeibosBtn').addEventListener('click', loadWeibos);
+        document.getElementById('loadCommentsBtn').addEventListener('click', loadSelectedWeiboComments);
+        document.getElementById('analyzeCommentsBtn').addEventListener('click', analyzeComments);
+        document.getElementById('runFullAnalysisBtn').addEventListener('click', runFullAnalysis);
+
+
+
+        // Start weibo crawler
+        function startWeiboCrawler() {
+            const topic = document.getElementById('crawlerTopic').value.trim();
+            const searchType = document.getElementById('crawlerType').value;
+            const pages = parseInt(document.getElementById('crawlerPages').value) || 1;
+            const maxComments = parseInt(document.getElementById('crawlerComments').value) || 200;
+
+            if (!topic) {
+                alert('请输入话题');
+                return;
+            }
+
+            const crawlBtn = document.getElementById('startCrawlBtn');
+            const statusDiv = document.getElementById('crawlerStatus');
+            const statusText = document.getElementById('crawlerStatusText');
+
+            // Disable button and show loading state
+            crawlBtn.disabled = true;
+            crawlBtn.innerHTML = '<i class="fa fa-spinner fa-spin"></i> 爬取中...';
+
+            // Show status div
+            statusDiv.classList.remove('d-none');
+            statusDiv.classList.add('alert-info');
+            statusText.textContent = '正在启动weiboex爬虫...';
+
+            // Send request to start crawler
+            fetch('/api/crawler/weiboex/start', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({
+                    topic: topic,
+                    search_type: searchType,
+                    pages: pages,
+                    max_comments_per_weibo: maxComments
+                })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.error) {
+                    statusDiv.classList.remove('alert-info');
+                    statusDiv.classList.add('alert-danger');
+                    statusText.textContent = `错误: ${data.error}`;
+                    crawlBtn.disabled = false;
+                    crawlBtn.innerHTML = '<i class="fa fa-download"></i> 开始爬取';
+                    return;
+                }
+
+                const taskId = data.task_id;
+                statusText.textContent = `任务已启动，ID: ${taskId}，正在爬取数据...`;
+
+                // Start polling task status
+                pollCrawlerStatus(taskId, statusDiv, statusText, crawlBtn);
+            })
+            .catch(error => {
+                console.error('启动weiboex爬虫失败:', error);
+                statusDiv.classList.remove('alert-info');
+                statusDiv.classList.add('alert-danger');
+                statusText.textContent = `启动失败: ${error.message}`;
+                crawlBtn.disabled = false;
+                crawlBtn.innerHTML = '<i class="fa fa-download"></i> 开始爬取';
+            });
+        }
+
+        // Poll crawler status
+        function pollCrawlerStatus(taskId, statusDiv, statusText, crawlBtn) {
+            const pollInterval = setInterval(() => {
+                fetch(`/api/crawler/task/${taskId}`)
+                .then(response => response.json())
+                .then(data => {
+                    if (data.error) {
+                        clearInterval(pollInterval);
+                        statusDiv.classList.remove('alert-info');
+                        statusDiv.classList.add('alert-danger');
+                        statusText.textContent = `错误: ${data.error}`;
+                        crawlBtn.disabled = false;
+                        crawlBtn.innerHTML = '<i class="fa fa-download"></i> 开始爬取';
+                        return;
+                    }
+
+                    // Update status
+                    statusText.textContent = `状态: ${data.status} - 已爬取微博 ${data.total_weibos || 0} 条，评论 ${data.total_comments || 0} 条`;
+
+                    // Check if task is completed
+                    if (data.status === 'completed') {
+                        clearInterval(pollInterval);
+                        statusDiv.classList.remove('alert-info');
+                        statusDiv.classList.add('alert-success');
+                        statusText.textContent = `爬取完成! 共获取微博 ${data.total_weibos || 0} 条，评论 ${data.total_comments || 0} 条。`;
+
+                        // Show weibo selection card
+                        document.getElementById('weiboSelectionCard').style.display = 'block';
+
+                        // Load weibos
+                        setTimeout(() => {
+                            loadWeibos();
+                            crawlBtn.disabled = false;
+                            crawlBtn.innerHTML = '<i class="fa fa-download"></i> 开始爬取';
+                        }, 2000);
+                    } else if (data.status === 'failed') {
+                        clearInterval(pollInterval);
+                        statusDiv.classList.remove('alert-info');
+                        statusDiv.classList.add('alert-danger');
+                        statusText.textContent = `爬取失败: ${data.error_message || '未知错误'}`;
+                        crawlBtn.disabled = false;
+                        crawlBtn.innerHTML = '<i class="fa fa-download"></i> 开始爬取';
+                    }
+                })
+                .catch(error => {
+                    console.error('获取爬虫任务状态失败:', error);
+                    clearInterval(pollInterval);
+                    statusDiv.classList.remove('alert-info');
+                    statusDiv.classList.add('alert-danger');
+                    statusText.textContent = `获取状态失败: ${error.message}`;
+                    crawlBtn.disabled = false;
+                    crawlBtn.innerHTML = '<i class="fa fa-download"></i> 开始爬取';
+                });
+            }, 3000); // Poll every 3 seconds
+        }
+
+        // Load weibos from database
+        function loadWeibos() {
+            // 检查weiboSelectionCard是否可见
+            const card = document.getElementById('weiboSelectionCard');
+            if (card.style.display === 'none') {
+                card.style.display = 'block';
+            }
+
+            const topicFilter = document.getElementById('weiboTopicFilter').value.trim();
+            let url = '/api/weibos';
+            if (topicFilter) {
+                url += `?topic=${encodeURIComponent(topicFilter)}`;
+            }
+
+            fetch(url)
+            .then(response => {
+                return response.json();
+            })
+            .then(data => {
+                const weiboList = document.getElementById('weiboList');
+                if (!weiboList) {
+                    console.error('找不到weiboList元素');
+                    return;
+                }
+
+                weiboList.innerHTML = '';
+
+                if (data.weibos && data.weibos.length > 0) {
+                    data.weibos.forEach((weibo, index) => {
+                        const weiboDiv = document.createElement('div');
+                        weiboDiv.className = 'weibo-item card mb-2 shadow-sm';
+                        weiboDiv.style.cursor = 'pointer';
+                        weiboDiv.style.display = 'block';
+                        weiboDiv.style.visibility = 'visible';
+                        weiboDiv.style.backgroundColor = '#ffffff';
+                        weiboDiv.style.border = '2px solid #007bff';
+                        weiboDiv.style.padding = '15px';
+                        weiboDiv.style.marginBottom = '10px';
+                        weiboDiv.dataset.weiboId = weibo.id;
+
+                        const content = (weibo.content || '无内容').substring(0, 100) + (weibo.content && weibo.content.length > 100 ? '...' : '');
+                        const userName = weibo.user_name || '未知用户';
+                        const retweets = weibo.retweets || 0;
+                        const comments = weibo.comments || 0;
+                        const likes = weibo.likes || 0;
+
+                        weiboDiv.innerHTML = `
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <p class="mb-1" style="line-height: 1.4;"><strong>${userName}:</strong> ${content}</p>
+                                    <small class="text-muted">
+                                        转发: ${retweets} | 评论: ${comments} | 点赞: ${likes}
+                                    </small>
+                                </div>
+                                <div class="form-check ms-2">
+                                    <input class="form-check-input" type="radio" name="weiboSelect" value="${weibo.id}">
+                                </div>
+                            </div>
+                        `;
+
+                        // Add click handler
+                        weiboDiv.addEventListener('click', function() {
+                            // Update radio button
+                            document.querySelectorAll('input[name="weiboSelect"]').forEach(radio => {
+                                radio.checked = false;
+                            });
+                            weiboDiv.querySelector('input[type="radio"]').checked = true;
+
+                            // Update selected weibo
+                            selectedWeiboId = weibo.id;
+                            document.getElementById('loadCommentsBtn').disabled = false;
+
+                            // Highlight selected item
+                            document.querySelectorAll('.weibo-item').forEach(item => {
+                                item.classList.remove('bg-light');
+                            });
+                            weiboDiv.classList.add('bg-light');
+                        });
+
+                        weiboList.appendChild(weiboDiv);
+                    });
+                } else {
+                    weiboList.innerHTML = '<div class="text-center text-muted py-4" style="color: #6c757d; padding: 2rem;">暂无微博数据，请先爬取数据</div>';
+                }
+            })
+            .catch(error => {
+                console.error('加载微博列表失败:', error);
+                const weiboList = document.getElementById('weiboList');
+                if (weiboList) {
+                    weiboList.innerHTML = '<div class="text-center text-danger py-4">加载失败: ' + error.message + '</div>';
+                }
+            });
+        }
+
+        // Load comments for selected weibo
+        function loadSelectedWeiboComments() {
+            if (!selectedWeiboId) {
+                alert('请先选择一个微博');
+                return;
+            }
+
+            fetch(`/api/weibos/${selectedWeiboId}/comments`)
+            .then(response => response.json())
+            .then(data => {
+                const commentsDisplay = document.getElementById('commentsDisplay');
+                commentsDisplay.innerHTML = '';
+
+                if (data.comments && data.comments.length > 0) {
+                    // Show comments analysis card
+                    document.getElementById('commentsAnalysisCard').style.display = 'block';
+
+                    data.comments.forEach(comment => {
+                        const commentDiv = document.createElement('div');
+                        commentDiv.className = 'comment-item border-bottom py-2';
+                        commentDiv.innerHTML = `
+                            <strong>${comment.user_name}:</strong> ${comment.content}
+                            <br><small class="text-muted">${comment.time}</small>
+                        `;
+                        commentsDisplay.appendChild(commentDiv);
+                    });
+                } else {
+                    commentsDisplay.innerHTML = '<div class="text-center text-muted py-4">该微博暂无评论</div>';
+                }
+            })
+            .catch(error => {
+                console.error('加载评论失败:', error);
+                document.getElementById('commentsDisplay').innerHTML = '<div class="text-center text-danger py-4">加载评论失败</div>';
+            });
+        }
+
+        // Analyze comments stance
+        function analyzeComments() {
+            const commentsDisplay = document.getElementById('commentsDisplay');
+            const commentItems = commentsDisplay.querySelectorAll('.comment-item');
+
+            if (commentItems.length === 0) {
+                alert('请先加载评论');
+                return;
+            }
+
+            // Extract comments data
+            const comments = [];
+            commentItems.forEach(item => {
+                const text = item.textContent.trim();
+                if (text) {
+                    // Extract user name and content
+                    const parts = text.split(':');
+                    if (parts.length >= 2) {
+                        const userName = parts[0].replace('说:', '').trim();
+                        const content = parts.slice(1).join(':').split('\n')[0].trim();
+                        comments.push({
+                            user_name: userName,
+                            content: content
+                        });
+                    }
+                }
+            });
+
+            if (comments.length === 0) {
+                alert('未找到有效的评论内容');
+                return;
+            }
+
+            const analyzeBtn = document.getElementById('analyzeCommentsBtn');
+            const statusDiv = document.getElementById('crawlTaskStatus');
+            const statusText = document.getElementById('taskStatusText');
+
+            // Disable button and show loading state
+            analyzeBtn.disabled = true;
+            analyzeBtn.innerHTML = '<i class="fa fa-spinner fa-spin"></i> 分析中...';
+
+            // Show status div
+            statusDiv.classList.remove('d-none');
+            statusDiv.classList.add('alert-info');
+            statusText.textContent = '正在分析评论立场...';
+
+            fetch('/api/analysis/comments', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({ comments: comments })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.error) {
+                    statusDiv.classList.remove('alert-info');
+                    statusDiv.classList.add('alert-danger');
+                    statusText.textContent = `分析失败: ${data.error}`;
+                    analyzeBtn.disabled = false;
+                    analyzeBtn.innerHTML = '<i class="fa fa-chart-line"></i> 分析评论立场';
+                    return;
+                }
+
+                // Update status
+                statusText.textContent = '评论分析完成，正在更新统计数据...';
+
+                // Reload stats and charts to show updated data
+                setTimeout(() => {
+                    loadStats();
+                    loadPolarizationData();
+
+                    // Update status to success
+                    statusDiv.classList.remove('alert-info');
+                    statusDiv.classList.add('alert-success');
+                    statusText.textContent = `评论立场分析完成! 共分析 ${data.analyzed_comments} 条评论。统计数据已更新。`;
+
+                    analyzeBtn.disabled = false;
+                    analyzeBtn.innerHTML = '<i class="fa fa-chart-line"></i> 分析评论立场';
+                }, 1000);
+            })
+            .catch(error => {
+                console.error('评论分析失败:', error);
+                statusDiv.classList.remove('alert-info');
+                statusDiv.classList.add('alert-danger');
+                statusText.textContent = `评论分析失败: ${error.message}`;
+                analyzeBtn.disabled = false;
+                analyzeBtn.innerHTML = '<i class="fa fa-chart-line"></i> 分析评论立场';
+            });
+        }
+
+        // Run full analysis (call backend analysis modules)
+        function runFullAnalysis() {
+            if (!selectedWeiboId) {
+                alert('请先选择微博并加载评论');
+                return;
+            }
+
+            const runBtn = document.getElementById('runFullAnalysisBtn');
+            runBtn.disabled = true;
+            runBtn.innerHTML = '<i class="fa fa-spinner fa-spin"></i> 分析中...';
+
+            // Here you would call the full analysis API that integrates all backend modules
+            // For now, we'll simulate the process
+            setTimeout(() => {
+                alert('完整分析功能正在开发中...\n\n分析模块包括：\n- 总分析用户\n- 交互关系分析\n- 观点差异度计算\n- 用户立场分布分析\n- 网络分析和极化指标计算');
+
+                // In a real implementation, this would:
+                // 1. Extract user IDs from comments
+                // 2. Call network analysis module
+                // 3. Calculate polarization metrics
+                // 4. Store results in database
+                // 5. Update frontend display
+
+                runBtn.disabled = false;
+                runBtn.innerHTML = '<i class="fa fa-play"></i> 运行完整分析';
+            }, 2000);
+        }
     </script>
 {% endblock %}

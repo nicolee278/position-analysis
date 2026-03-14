@@ -6,8 +6,6 @@
 1. 实时监控和分析网络话题
 2. 提供话题热度、情感倾向、用户参与度等分析指标
 3. 支持话题选择和对比分析
-作者：WebA项目组
-时间：2024-05-05
 """
 
 import os
@@ -356,61 +354,64 @@ class TopicAnalyzer:
     
     def get_trending_topics(self, limit=10):
         """获取热门话题
-        
+
         Args:
             limit: 最多返回的话题数
-            
+
         Returns:
             list: 热门话题列表
         """
         logger.info(f"获取热门话题，前{limit}个")
-        
+
         if not self.db_manager.connect():
             logger.error("数据库连接失败")
-            return {'error': '数据库连接失败'}
-        
+            return []
+
         try:
             session = self.db_manager.Session()
-            
-            # 查询最近24小时的热门话题
+
+            # 查询热门话题 - SQLite兼容版本
+            # 简化查询，从数据库中提取话题标签
             query = '''
-                SELECT 
-                    REGEXP_SUBSTR(tc.content, '#[^#]+#') as topic,
-                    COUNT(*) as post_count,
-                    SUM(tc.likes) as total_likes,
-                    COUNT(DISTINCT tc.anon_user_id) as unique_users
+                SELECT tc.content,
+                       COUNT(*) as post_count,
+                       SUM(tc.likes) as total_likes,
+                       COUNT(DISTINCT tc.anon_user_id) as unique_users
                 FROM text_content tc
-                WHERE tc.publish_time > DATE_SUB(NOW(), INTERVAL 24 HOUR)
-                AND tc.content LIKE '#%#'
-                GROUP BY topic
-                HAVING topic IS NOT NULL
+                WHERE tc.content LIKE '%#%#%'
+                GROUP BY tc.content
                 ORDER BY post_count DESC, total_likes DESC
                 LIMIT :limit
             '''
-            
+
             results = session.execute(query, {'limit': limit}).fetchall()
-            
+
             session.close()
             self.db_manager.close()
-            
+
             # 构建热门话题列表
             trending_topics = []
             for r in results:
-                if r.topic:
+                # 从内容中提取话题标签
+                content = r.content or ''
+                import re
+                hashtags = re.findall(r'#([^#]+)#', content)
+                if hashtags:
+                    topic = f"#{hashtags[0]}#"  # 使用第一个话题标签
                     trending_topics.append({
-                        'topic': r.topic.strip(),
+                        'name': topic,
                         'post_count': r.post_count,
-                        'total_likes': r.total_likes,
+                        'total_likes': r.total_likes or 0,
                         'unique_users': r.unique_users,
-                        'heat_score': r.post_count * 2 + r.total_likes * 0.1 + r.unique_users * 5
+                        'heat_score': r.post_count * 2 + (r.total_likes or 0) * 0.1 + r.unique_users * 5
                     })
-            
+
             return trending_topics
-            
+
         except Exception as e:
             logger.error(f"获取热门话题失败: {str(e)}")
             self.db_manager.close()
-            return {'error': str(e)}
+            return []
 
 if __name__ == "__main__":
     # 测试话题分析器

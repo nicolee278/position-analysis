@@ -22,9 +22,10 @@ import config.config as config
 logging.basicConfig(
     level=logging.INFO,
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
+    # encoding='utf-8',
     handlers=[
-        logging.FileHandler(config.LOG_FILE),
-        logging.StreamHandler()
+        logging.FileHandler(config.LOG_FILE, encoding='utf-8'),
+        logging.StreamHandler(sys.stdout)
     ]
 )
 logger = logging.getLogger(__name__)
@@ -157,32 +158,53 @@ class DatabaseManager:
     
     def insert_user_info(self, user_data):
         """批量插入用户信息
-        
+
         Args:
             user_data: 用户数据列表
-            
+
         Returns:
             int: 插入成功的记录数
         """
         if not user_data:
             return 0
-        
+
+        from sqlalchemy.exc import IntegrityError
+
         session = self.Session()
         inserted_count = 0
-        
+
         try:
-            # 使用批量插入
+            # 先尝试批量插入
             session.bulk_insert_mappings(UserInfo, user_data)
             session.commit()
             inserted_count = len(user_data)
             logger.info(f"成功插入{inserted_count}条用户信息")
-            
+
+        except IntegrityError as e:
+            logger.warning(f"批量插入用户信息遇到重复键，尝试单条插入: {str(e)}")
+            session.rollback()
+
+            # 单条插入，跳过重复键
+            for user in user_data:
+                try:
+                    session.bulk_insert_mappings(UserInfo, [user])
+                    session.commit()
+                    inserted_count += 1
+                except IntegrityError:
+                    # 跳过重复记录
+                    session.rollback()
+                    logger.debug(f"跳过重复用户信息记录: {user.get('anon_user_id')}")
+                except Exception as single_e:
+                    # 跳过其他错误
+                    session.rollback()
+                    logger.debug(f"跳过用户信息记录: {user.get('anon_user_id')}, 错误: {str(single_e)}")
         except Exception as e:
-            logger.error(f"插入用户信息失败: {str(e)}")
+            logger.error(f"批量插入用户信息失败: {str(e)}")
             session.rollback()
         finally:
             session.close()
-        
+
+        logger.info(f"共成功插入{inserted_count}条用户信息")
         return inserted_count
     
     def insert_interaction_data(self, interaction_data):
@@ -234,9 +256,12 @@ class DatabaseManager:
             # 数据完整性校验
             valid_texts = []
             for text in text_data:
+                # 调试信息
+                logger.debug(f"校验文本数据: content_id={text.get('content_id')}, content长度={len(text.get('content', ''))}, content_type={text.get('content_type')}")
+
                 # 检查content_id和content是否为空
                 if not text.get('content_id'):
-                    logger.error("文本数据缺少content_id")
+                    logger.error(f"文本数据缺少content_id: {text}")
                     continue
                 if not text.get('content'):
                     logger.error(f"文本数据content_id={text.get('content_id')}缺少content")
@@ -245,6 +270,8 @@ class DatabaseManager:
                     logger.error(f"文本数据content_id={text.get('content_id')}content_type无效: {text.get('content_type')}")
                     continue
                 valid_texts.append(text)
+
+            logger.info(f"校验完成，有效文本数据: {len(valid_texts)}/{len(text_data)}")
             
             # 使用批量插入，处理重复键
             from sqlalchemy.exc import IntegrityError
